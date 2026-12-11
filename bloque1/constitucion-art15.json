@@ -1,0 +1,375 @@
+[
+    {
+      "id": "art15-01",
+      "topic": "Artículo 15 CE - Titularidad",
+      "statement": "Según el artículo 15 de la Constitución Española, ¿quién tiene derecho a la vida y a la integridad física y moral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Los españoles",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 15 dice 'Todos', sin limitar la titularidad a los españoles. Es un derecho de titularidad universal."
+        },
+        {
+          "id": "b",
+          "text": "Todos",
+          "isCorrect": true,
+          "reason": "Correcto. Texto literal del art. 15 CE: 'Todos tienen derecho a la vida y a la integridad física y moral'. En examen, 'todos' es la clave frente a 'los españoles' o 'los ciudadanos'."
+        },
+        {
+          "id": "c",
+          "text": "Los ciudadanos de la Unión Europea residentes en España",
+          "isCorrect": false,
+          "reason": "Incorrecto. Esa limitación no aparece en el art. 15. El precepto no distingue por nacionalidad ni por ciudadanía europea."
+        },
+        {
+          "id": "d",
+          "text": "Los españoles y los extranjeros con residencia legal",
+          "isCorrect": false,
+          "reason": "Incorrecto. Es un distractor plausible por el régimen de extranjería, pero el art. 15 no condiciona el derecho a la residencia legal."
+        }
+      ]
+    },
+    {
+      "id": "art15-02",
+      "topic": "Artículo 15 CE - Contenido: integridad",
+      "statement": "Según el artículo 15 CE, el derecho a la integridad protegida es:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Física y moral",
+          "isCorrect": true,
+          "reason": "Correcto. Texto literal: 'integridad física y moral'. En test, si falta 'moral' o se cambia por 'psíquica', la opción es falsa."
+        },
+        {
+          "id": "b",
+          "text": "Física y psíquica",
+          "isCorrect": false,
+          "reason": "Incorrecto. 'Psíquica' es el término que usa otra normativa y el lenguaje común, pero la CE de 1978 dice 'moral'. Trampa clásica de sustitución de un término."
+        },
+        {
+          "id": "c",
+          "text": "Física, moral y patrimonial",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 15 no protege la integridad patrimonial. Se añade un tercer elemento plausible para que la opción parezca más completa."
+        },
+        {
+          "id": "d",
+          "text": "Únicamente física",
+          "isCorrect": false,
+          "reason": "Incorrecto. Omitir 'moral' mutila el texto constitucional y convierte la opción en falsa en un examen literalista como el de GSI."
+        }
+      ]
+    },
+    {
+      "id": "art15-03",
+      "topic": "Artículo 15 CE - Prohibición de tortura y tratos",
+      "statement": "Según el artículo 15 CE, nadie puede ser sometido, en ningún caso, a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tortura ni a penas o tratos crueles e inhumanos",
+          "isCorrect": false,
+          "reason": "Incorrecto. 'Crueles' no es el término del art. 15. La CE dice 'inhumanos o degradantes'. Cambiar un adjetivo basta para invalidar la opción."
+        },
+        {
+          "id": "b",
+          "text": "Tortura ni a penas o tratos inhumanos o degradantes",
+          "isCorrect": true,
+          "reason": "Correcto. Texto literal del art. 15 CE. Son tres categorías: tortura, penas inhumanas o degradantes y tratos inhumanos o degradantes, prohibidas 'en ningún caso'."
+        },
+        {
+          "id": "c",
+          "text": "Tortura, salvo en los supuestos previstos en el artículo 55 CE",
+          "isCorrect": false,
+          "reason": "Incorrecto. La prohibición de tortura del art. 15 es absoluta ('en ningún caso') y el art. 15 no está entre los derechos suspendibles del art. 55.1."
+        },
+        {
+          "id": "d",
+          "text": "Penas o tratos degradantes, salvo autorización judicial",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 15 no prevé ninguna autorización judicial que legitime un trato degradante. El 'salvo' es inventado."
+        }
+      ]
+    },
+    {
+      "id": "art15-04",
+      "topic": "Artículo 15 CE - Pena de muerte: texto literal",
+      "statement": "Una pregunta de examen dice: 'Según el artículo 15 CE, la pena de muerte...'. ¿Cuál es la respuesta correcta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra",
+          "isCorrect": true,
+          "reason": "Correcto. Cuando la pregunta cita 'Según el artículo 15 CE', hay que responder el texto literal de 1978, incluida su excepción. Es la trampa principal del tema."
+        },
+        {
+          "id": "b",
+          "text": "Queda abolida en todo caso, sin ninguna excepción",
+          "isCorrect": false,
+          "reason": "Incorrecto como respuesta al art. 15 CE, aunque sea cierto en la legislación vigente por la LO 11/1995. El tribunal pregunta por el texto constitucional, no por la ley posterior."
+        },
+        {
+          "id": "c",
+          "text": "Queda abolida, salvo lo que dispongan las leyes penales ordinarias para tiempos de guerra",
+          "isCorrect": false,
+          "reason": "Incorrecto. La CE dice 'leyes penales militares', no ordinarias. Cambiar 'militares' por 'ordinarias' es un distractor de una sola palabra."
+        },
+        {
+          "id": "d",
+          "text": "No queda abolida, sino limitada a los delitos de terrorismo",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 15 sí proclama la abolición. No la limita al terrorismo ni la condiciona a ese tipo de delitos."
+        }
+      ]
+    },
+    {
+      "id": "art15-05",
+      "topic": "Comparación - LO 11/1995",
+      "statement": "¿Qué efecto tuvo la Ley Orgánica 11/1995, de 27 de noviembre, respecto a la excepción de pena de muerte del artículo 15 CE?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reformó el artículo 15 CE y eliminó su texto sobre la guerra",
+          "isCorrect": false,
+          "reason": "Incorrecto. La LO 11/1995 no reformó la Constitución. El texto del art. 15 CE sigue diciendo 'salvo lo que puedan disponer las leyes penales militares para tiempos de guerra'."
+        },
+        {
+          "id": "b",
+          "text": "Declaró abolida la pena de muerte en el Código Penal Militar, cerrando en la práctica la excepción que la CE dejaba abierta",
+          "isCorrect": true,
+          "reason": "Correcto. La LO 11/1995 abolió la pena de muerte en tiempo de guerra en el Código Penal Militar, único texto que la contemplaba. Por eso hoy está abolida bajo cualquier circunstancia, aunque el texto constitucional conserve la cláusula."
+        },
+        {
+          "id": "c",
+          "text": "Mantuvo la pena de muerte para tiempos de guerra en el Código Penal Militar",
+          "isCorrect": false,
+          "reason": "Incorrecto. Es justo lo contrario: la LO 11/1995 la abolió también para tiempos de guerra."
+        },
+        {
+          "id": "d",
+          "text": "Derogó el artículo 15 CE",
+          "isCorrect": false,
+          "reason": "Incorrecto. Una ley orgánica no puede derogar un precepto constitucional. Solo una reforma constitucional podría hacerlo."
+        }
+      ]
+    },
+    {
+      "id": "art15-06",
+      "topic": "Artículo 15 CE - Suspensión: artículo 55",
+      "statement": "¿Puede suspenderse el derecho reconocido en el artículo 15 CE en caso de declaración del estado de excepción o de sitio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sí, porque está en la Sección 1ª del Capítulo II del Título I",
+          "isCorrect": false,
+          "reason": "Incorrecto. Es el razonamiento-trampa. El art. 55.1 no suspende toda la Sección 1ª, sino una lista cerrada de artículos, y el 15 no está en ella."
+        },
+        {
+          "id": "b",
+          "text": "Sí, solo en el estado de sitio, pero no en el de excepción",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 15 no aparece en la lista del art. 55.1 para ninguno de los dos estados. La distinción excepción/sitio no lo incluye."
+        },
+        {
+          "id": "c",
+          "text": "No, en ningún caso. El artículo 15 no está entre los derechos suspendibles del artículo 55.1 CE",
+          "isCorrect": true,
+          "reason": "Correcto. El art. 55.1 enumera: 17, 18.2, 18.3, 19, 20.1 a) y d), 20.5, 21, 28.2 y 37.2. El 15 queda fuera, por lo que es un derecho no suspendible ni en excepción ni en sitio. Tampoco en alarma, que no suspende derechos."
+        },
+        {
+          "id": "d",
+          "text": "Sí, mediante la suspensión individual del artículo 55.2 CE para terrorismo",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 55.2 solo permite suspender el 17.2, 18.2 y 18.3 para investigaciones de bandas armadas o terrorismo. El 15 no está incluido."
+        }
+      ]
+    },
+    {
+      "id": "art15-07",
+      "topic": "Artículo 15 CE - Ubicación sistemática",
+      "statement": "¿Dónde se ubica sistemáticamente el artículo 15 CE?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Título I, Capítulo II, Sección 1ª: De los derechos fundamentales y de las libertades públicas",
+          "isCorrect": true,
+          "reason": "Correcto. Arts. 15 a 29 CE. Esa ubicación determina su protección reforzada: reserva de ley orgánica y recurso de amparo."
+        },
+        {
+          "id": "b",
+          "text": "Título I, Capítulo II, Sección 2ª: De los derechos y deberes de los ciudadanos",
+          "isCorrect": false,
+          "reason": "Incorrecto. La Sección 2ª comprende los arts. 30 a 38. El 15 está en la Sección 1ª, con mayor nivel de garantía."
+        },
+        {
+          "id": "c",
+          "text": "Título Preliminar",
+          "isCorrect": false,
+          "reason": "Incorrecto. El Título Preliminar es arts. 1 a 9. El art. 15 está en el Título I."
+        },
+        {
+          "id": "d",
+          "text": "Título I, Capítulo III: De los principios rectores de la política social y económica",
+          "isCorrect": false,
+          "reason": "Incorrecto. El Capítulo III es arts. 39 a 52 y tiene una protección distinta, mucho más débil, sin recurso de amparo directo."
+        }
+      ]
+    },
+    {
+      "id": "art15-08",
+      "topic": "Artículo 15 CE - Garantías: artículos 53 y 81",
+      "statement": "Por su ubicación, ¿qué garantías tiene el derecho del artículo 15 CE?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reserva de ley orgánica y recurso de amparo ante el Tribunal Constitucional",
+          "isCorrect": true,
+          "reason": "Correcto. Al estar en la Sección 1ª, su desarrollo exige ley orgánica (art. 81.1 CE) y es susceptible de recurso de amparo (art. 53.2 CE), además del procedimiento preferente y sumario ante los tribunales ordinarios."
+        },
+        {
+          "id": "b",
+          "text": "Solo puede regularse por ley ordinaria y no cabe recurso de amparo",
+          "isCorrect": false,
+          "reason": "Incorrecto. Esa es la garantía de la Sección 2ª (art. 53.1), no de la Sección 1ª."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente recurso de inconstitucionalidad, sin amparo",
+          "isCorrect": false,
+          "reason": "Incorrecto. El recurso de inconstitucionalidad es otra vía, pero el amparo del art. 53.2 sí protege expresamente al art. 15."
+        },
+        {
+          "id": "d",
+          "text": "Ninguna garantía especial, como los principios rectores",
+          "isCorrect": false,
+          "reason": "Incorrecto. Los principios rectores (Capítulo III) son los que tienen protección débil del art. 53.3. El art. 15 tiene protección reforzada."
+        }
+      ]
+    },
+    {
+      "id": "art15-09",
+      "topic": "Comparación - Artículo 17 CE",
+      "statement": "Un test pregunta por el plazo máximo de detención preventiva. ¿A qué artículo corresponde y por qué no es el 15?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Artículo 17 CE, 72 horas. El 15 protege vida e integridad, no la libertad y seguridad ni la detención",
+          "isCorrect": true,
+          "reason": "Correcto. El art. 17.2 CE fija 72 horas como plazo máximo de detención preventiva. Confundir 15 con 17 es habitual porque ambos están en la Sección 1ª y ambos protegen a la persona, pero su objeto es distinto."
+        },
+        {
+          "id": "b",
+          "text": "Artículo 15 CE, 72 horas",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 15 no establece ningún plazo. Atribuirle el plazo del 17 es una confusión de contenidos entre artículos vecinos."
+        },
+        {
+          "id": "c",
+          "text": "Artículo 18 CE, 72 horas",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 18 protege honor, intimidad e inviolabilidad del domicilio, no el plazo de detención."
+        },
+        {
+          "id": "d",
+          "text": "Artículo 24 CE, 72 horas",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 24 protege la tutela judicial efectiva. El plazo de detención es del art. 17."
+        }
+      ]
+    },
+    {
+      "id": "art15-10",
+      "topic": "Comparación - Artículo 18 CE",
+      "statement": "¿Cuál de estas afirmaciones distingue correctamente el artículo 15 del artículo 18 CE?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El 15 protege vida e integridad; el 18 protege honor, intimidad personal y familiar, propia imagen e inviolabilidad del domicilio",
+          "isCorrect": true,
+          "reason": "Correcto. Ambos están en la Sección 1ª, pero su objeto es distinto. En test, intercambiar sus contenidos es un distractor frecuente."
+        },
+        {
+          "id": "b",
+          "text": "El 15 protege el honor y la intimidad; el 18 protege la vida",
+          "isCorrect": false,
+          "reason": "Incorrecto. Es el intercambio exacto de contenidos: la opción invierte lo que protege cada artículo."
+        },
+        {
+          "id": "c",
+          "text": "Ambos protegen lo mismo y son intercambiables en examen",
+          "isCorrect": false,
+          "reason": "Incorrecto. No son intercambiables. El tribunal pregunta por el contenido literal de cada artículo."
+        },
+        {
+          "id": "d",
+          "text": "El 15 está en la Sección 1ª y el 18 en la Sección 2ª",
+          "isCorrect": false,
+          "reason": "Incorrecto. Ambos están en la Sección 1ª (arts. 15 a 29). La diferencia no es de ubicación, sino de contenido."
+        }
+      ]
+    },
+    {
+      "id": "art15-11",
+      "topic": "Comparación - CEDH y Carta UE",
+      "statement": "¿En qué se diferencia la formulación del artículo 15 CE sobre la pena de muerte de la Carta de Derechos Fundamentales de la UE (art. 2) y del Protocolo 13 del CEDH?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En nada, las tres dicen exactamente lo mismo",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 15 CE conserva la cláusula 'salvo lo que puedan disponer las leyes penales militares para tiempos de guerra'. La Carta UE y el Protocolo 13 la prohíben de forma absoluta, sin excepción."
+        },
+        {
+          "id": "b",
+          "text": "La CE conserva una excepción literal para guerra; la Carta UE ('Nadie podrá ser condenado a la pena de muerte ni ejecutado') y el Protocolo 13 la prohíben absolutamente",
+          "isCorrect": true,
+          "reason": "Correcto. Esa es la comparación clave: texto constitucional de 1978 con excepción literal frente a textos europeos posteriores con prohibición absoluta. En GSI, si la pregunta cita la CE, responde la CE; si cita la Carta o el Protocolo 13, responde la prohibición absoluta."
+        },
+        {
+          "id": "c",
+          "text": "La CE la prohíbe absolutamente y la Carta UE permite la excepción de guerra",
+          "isCorrect": false,
+          "reason": "Incorrecto. Es la inversión de la realidad. La excepción de guerra es de la CE, no de la Carta UE."
+        },
+        {
+          "id": "d",
+          "text": "El Protocolo 13 permite la pena de muerte en guerra y la CE no",
+          "isCorrect": false,
+          "reason": "Incorrecto. El Protocolo 13 abolió la pena de muerte en todas las circunstancias, incluida la guerra. Fue el Protocolo 6 el que aún admitía una excepción de guerra."
+        }
+      ]
+    },
+    {
+      "id": "art15-12",
+      "topic": "Comparación - Artículo 10.2 CE y Código Penal",
+      "statement": "¿Qué papel juegan el artículo 10.2 CE y el Código Penal de 1995 respecto al artículo 15 CE?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El 10.2 obliga a interpretar el 15 conforme a los tratados internacionales, y el Código Penal de 1995 no contempla la pena de muerte como pena",
+          "isCorrect": true,
+          "reason": "Correcto. Art. 10.2 CE: los derechos se interpretan de conformidad con la Declaración Universal y los tratados internacionales. Y el Código Penal de 1995 (LO 10/1995) no incluye la pena de muerte en su catálogo de penas. Son la vía interpretativa y la consecuencia penal, no una modificación del texto del art. 15."
+        },
+        {
+          "id": "b",
+          "text": "El 10.2 reformó el art. 15 y el Código Penal mantiene la pena de muerte",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 10.2 no reforma ningún artículo, solo fija un criterio interpretativo. Y el Código Penal de 1995 no contempla la pena de muerte."
+        },
+        {
+          "id": "c",
+          "text": "El 10.2 deroga el art. 15 cuando hay conflicto con un tratado",
+          "isCorrect": false,
+          "reason": "Incorrecto. El art. 10.2 es criterio de interpretación, no cláusula de derogación. No deroga el art. 15."
+        },
+        {
+          "id": "d",
+          "text": "Ninguno tiene relación con el art. 15",
+          "isCorrect": false,
+          "reason": "Incorrecto. El 10.2 es la puerta de entrada del CEDH para interpretar el 15, y el Código Penal es donde se verifica en la práctica que la pena de muerte no existe como pena."
+        }
+      ]
+    }
+  ]
+

@@ -1,0 +1,374 @@
+[
+  {
+    "id": "gsi-ce-art29-001",
+    "topic": "Artículo 29 CE - Texto literal 29.1",
+    "statement": "Conforme al artículo 29.1 de la Constitución Española, ¿cómo se reconoce el derecho de petición?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Todos los españoles tendrán el derecho de petición individual y colectiva, por escrito, en la forma y con los efectos que determine la ley.",
+        "isCorrect": true,
+        "reason": "Reproducción literal del art. 29.1 CE. Elementos clave que el tribunal exige: 'todos los españoles', 'individual y colectiva', 'por escrito' y remisión a la ley para forma y efectos."
+      },
+      {
+        "id": "b",
+        "text": "Toda persona tendrá el derecho de petición individual y colectiva, por escrito o verbalmente, en la forma que determine el reglamento.",
+        "isCorrect": false,
+        "reason": "Distractor que mezcla dos normas. 'Toda persona' es la titularidad amplia de la LO 4/2001, no del art. 29 CE. Además, la CE exige 'por escrito' y remite a la 'ley', no al reglamento."
+      },
+      {
+        "id": "c",
+        "text": "Todos los ciudadanos tendrán el derecho de petición individual, por escrito, en la forma y con los efectos que determine la ley.",
+        "isCorrect": false,
+        "reason": "La CE dice 'todos los españoles', no 'todos los ciudadanos', y reconoce la petición 'individual y colectiva', no solo individual. El cambio de un solo término invalida la opción en un test de literalidad."
+      },
+      {
+        "id": "d",
+        "text": "Todos los españoles tendrán el derecho de petición individual y colectiva, por escrito, en la forma y con los efectos que determine el Gobierno.",
+        "isCorrect": false,
+        "reason": "El art. 29.1 remite a 'la ley', no al Gobierno. Al ser derecho fundamental, su desarrollo exige ley orgánica conforme al art. 81 CE, que es la LO 4/2001."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-002",
+    "topic": "Artículo 29 CE - Titularidad",
+    "statement": "Según el texto constitucional del artículo 29.1 CE, ¿quiénes son titulares del derecho de petición?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Toda persona física o jurídica, prescindiendo de su nacionalidad.",
+        "isCorrect": false,
+        "reason": "Esta es la titularidad de la LO 4/2001, art. 1, que amplía el art. 29 CE. Es la trampa más frecuente: la opción es jurídicamente correcta en el desarrollo, pero no es lo que dice literalmente la Constitución."
+      },
+      {
+        "id": "b",
+        "text": "Todos los españoles.",
+        "isCorrect": true,
+        "reason": "Literal del art. 29.1 CE: 'Todos los españoles tendrán el derecho de petición'. En examen de la CE, hay que responder con el texto constitucional, no con la ampliación de la ley de desarrollo."
+      },
+      {
+        "id": "c",
+        "text": "Todos los españoles y los extranjeros residentes legalmente en España.",
+        "isCorrect": false,
+        "reason": "La CE no incluye esa precisión en el art. 29. La extensión a extranjeros se produce por vía de la LO 4/2001 y por la interpretación del derecho, pero no es el tenor literal del precepto constitucional."
+      },
+      {
+        "id": "d",
+        "text": "Solo los españoles mayores de edad.",
+        "isCorrect": false,
+        "reason": "El art. 29 CE no establece límite de edad. La LO 4/2001 regula el ejercicio por menores e incapaces a través de sus representantes, pero la Constitución no restringe la titularidad por edad."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-003",
+    "topic": "Artículo 29 CE - Forma del ejercicio",
+    "statement": "¿Qué forma de ejercicio exige el artículo 29.1 CE para el derecho de petición?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Por escrito.",
+        "isCorrect": true,
+        "reason": "El art. 29.1 CE exige expresamente que la petición se formule 'por escrito'. Es un requisito constitucional de forma, no una opción."
+      },
+      {
+        "id": "b",
+        "text": "Por escrito o verbalmente, a elección del peticionario.",
+        "isCorrect": false,
+        "reason": "La CE no admite la forma verbal. La posibilidad de otros medios puede aparecer en normas de desarrollo o en trámites administrativos generales, pero no es lo que establece el art. 29 CE."
+      },
+      {
+        "id": "c",
+        "text": "Por cualquier medio que permita dejar constancia, incluido el electrónico.",
+        "isCorrect": false,
+        "reason": "Aunque la administración electrónica admite medios electrónicos, el texto constitucional dice 'por escrito'. En un test de literalidad de la CE, esta formulación moderna es un distractor."
+      },
+      {
+        "id": "d",
+        "text": "Mediante comparecencia personal ante el órgano competente.",
+        "isCorrect": false,
+        "reason": "La comparecencia personal es una forma de actuación en procedimientos administrativos de la Ley 39/2015, no la forma exigida por el art. 29 CE para el derecho de petición."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-004",
+    "topic": "Artículo 29 CE - Militares y cuerpos disciplinados 29.2",
+    "statement": "Conforme al artículo 29.2 CE, los miembros de las Fuerzas o Institutos armados o de los Cuerpos sometidos a disciplina militar podrán ejercer el derecho de petición:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solo individualmente y con arreglo a lo dispuesto en su legislación específica.",
+        "isCorrect": true,
+        "reason": "Literal del art. 29.2 CE. Se les excluye la modalidad colectiva y se remite su ejercicio a su legislación específica por razones de disciplina y jerarquía."
+      },
+      {
+        "id": "b",
+        "text": "Individual y colectivamente, igual que el resto de españoles.",
+        "isCorrect": false,
+        "reason": "Falso. Precisamente el art. 29.2 establece una limitación específica para este colectivo: solo individualmente. Es la trampa más repetida de este apartado."
+      },
+      {
+        "id": "c",
+        "text": "Solo colectivamente, a través de sus asociaciones profesionales y con autorización previa del mando.",
+        "isCorrect": false,
+        "reason": "Invierte la regla constitucional. La CE prohíbe la modalidad colectiva para este colectivo en el ejercicio del art. 29, no la impone. Además, no exige autorización previa del mando en el texto del art. 29.2."
+      },
+      {
+        "id": "d",
+        "text": "Solo individualmente, pero con arreglo a la Ley Orgánica 4/2001 sin especialidad alguna.",
+        "isCorrect": false,
+        "reason": "El art. 29.2 remite a 'su legislación específica', no a la aplicación general y sin especialidades de la LO 4/2001. La LO 4/2001 respeta esa remisión."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-005",
+    "topic": "Artículo 29 CE - Ubicación sistemática y protección",
+    "statement": "El derecho de petición del artículo 29 CE se ubica en la Sección 1ª del Capítulo II del Título I de la Constitución. ¿Qué consecuencia tiene esta ubicación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Se desarrolla por ley ordinaria y se tutela por el procedimiento ordinario ante los tribunales.",
+        "isCorrect": false,
+        "reason": "Esa es la protección de los derechos de la Sección 2ª y del Capítulo III. La Sección 1ª tiene protección reforzada."
+      },
+      {
+        "id": "b",
+        "text": "Se desarrolla por ley orgánica y es susceptible de recurso de amparo ante el Tribunal Constitucional, conforme a los arts. 81 y 53.2 CE.",
+        "isCorrect": true,
+        "reason": "Al estar en la Sección 1ª del Capítulo II del Título I, el art. 29 CE es derecho fundamental con reserva de ley orgánica (art. 81 CE) y tutela reforzada: procedimiento preferente y sumario ante tribunales ordinarios y recurso de amparo (art. 53.2 CE). La LO 4/2001, art. 12, lo recoge expresamente."
+      },
+      {
+        "id": "c",
+        "text": "Solo vincula al legislador y no es directamente invocable ante los tribunales.",
+        "isCorrect": false,
+        "reason": "Esa es la naturaleza de los principios rectores del Capítulo III (art. 53.3 CE). Los derechos de la Sección 1ª vinculan a todos los poderes públicos y son directamente aplicables."
+      },
+      {
+        "id": "d",
+        "text": "Su reforma exige el procedimiento agravado del artículo 168 CE en todo caso.",
+        "isCorrect": false,
+        "reason": "El art. 168 CE se aplica a la reforma total o que afecte al Título Preliminar, al Capítulo II, Sección 1ª del Título I o al Título II. Es cierto que el art. 29 está en esa Sección, pero la pregunta pide la consecuencia de desarrollo y tutela, y esta opción confunde niveles: no toda afectación a la Sección 1ª exige siempre el 168 si no es reforma de esa Sección en sí. El tribunal suele usarla como distractor de reforma."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-006",
+    "topic": "Desarrollo - LO 4/2001",
+    "statement": "¿Qué ley orgánica desarrolla el derecho de petición reconocido en el artículo 29 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ley Orgánica 4/2001, de 12 de noviembre, reguladora del Derecho de Petición.",
+        "isCorrect": true,
+        "reason": "Es la ley de desarrollo del art. 29 CE. Por ser derecho fundamental, su desarrollo exigía ley orgánica (art. 81 CE). No confundir con la Ley 39/2015, que es ley ordinaria de procedimiento administrativo."
+      },
+      {
+        "id": "b",
+        "text": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales.",
+        "isCorrect": false,
+        "reason": "La LO 3/2018 desarrolla el art. 18.4 CE (protección de datos), no el art. 29 CE. Es un distractor por ser otra ley orgánica muy preguntada en GSI."
+      },
+      {
+        "id": "c",
+        "text": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común.",
+        "isCorrect": false,
+        "reason": "La Ley 39/2015 regula solicitudes, procedimientos y recursos administrativos, pero no es la ley de desarrollo del derecho fundamental de petición del art. 29 CE. La petición del art. 29 es residual y graciable, fuera de un procedimiento específico."
+      },
+      {
+        "id": "d",
+        "text": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.",
+        "isCorrect": false,
+        "reason": "La LOTC regula el recurso de amparo, que es una vía de tutela del art. 29, pero no es la ley que desarrolla su contenido, forma y efectos. El desarrollo es la LO 4/2001."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-007",
+    "topic": "LO 4/2001 - Contenido del derecho y obligación de la Administración",
+    "statement": "Conforme a la doctrina del Tribunal Supremo y a la LO 4/2001, el derecho de petición del art. 29 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conlleva el derecho a obtener lo solicitado, si la petición es razonable y fundada.",
+        "isCorrect": false,
+        "reason": "Falso. El derecho de petición no garantiza el éxito material de lo pedido. La Administración no está obligada a acoger la pretensión, solo a tramitarla y contestarla."
+      },
+      {
+        "id": "b",
+        "text": "Conlleva únicamente el derecho a que se acuse recibo de la petición y se comunique al peticionario la decisión adoptada, sin obligación de estimarla.",
+        "isCorrect": true,
+        "reason": "Es la configuración clásica del derecho de petición: derecho a formular la petición y a obtener acuse de recibo y una respuesta con la decisión adoptada, pero no derecho a que se conceda lo pedido. La petición es graciable y no se funda en un derecho subjetivo previo."
+      },
+      {
+        "id": "c",
+        "text": "Genera silencio administrativo positivo si la Administración no contesta en 3 meses.",
+        "isCorrect": false,
+        "reason": "El silencio administrativo positivo es una institución de la Ley 39/2015 para procedimientos administrativos. En el derecho de petición de la LO 4/2001 no opera ese régimen; la obligación es contestar, y el incumplimiento se tutela por otras vías."
+      },
+      {
+        "id": "d",
+        "text": "Exige acreditar un derecho subjetivo o interés legítimo para poder ejercitarlo.",
+        "isCorrect": false,
+        "reason": "Al contrario. Precisamente el derecho de petición se caracteriza por no exigir titularidad de un derecho o interés legítimo previo. Si ya tienes un derecho o un procedimiento específico para reclamarlo, no estás ante una petición del art. 29, sino ante una solicitud o recurso de la Ley 39/2015."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-008",
+    "topic": "LO 4/2001 - Plazo y tramitación",
+    "statement": "Según la LO 4/2001, ¿cuál es el plazo general para que la Administración conteste una petición?",
+    "options": [
+      {
+        "id": "a",
+        "text": "6 meses, como plazo máximo general de la Ley 39/2015.",
+        "isCorrect": false,
+        "reason": "Los 6 meses son el plazo máximo general de resolución en procedimientos de la Ley 39/2015. No es el plazo de la LO 4/2001 para peticiones."
+      },
+      {
+        "id": "b",
+        "text": "1 mes, como plazo para el acuse de recibo.",
+        "isCorrect": false,
+        "reason": "Confunde dos trámites. El acuse de recibo debe producirse con prontitud, pero el plazo de resolución y contestación de la petición en la LO 4/2001 es de 3 meses."
+      },
+      {
+        "id": "c",
+        "text": "3 meses desde su presentación.",
+        "isCorrect": true,
+        "reason": "La LO 4/2001 establece que la petición debe contestarse en el plazo de 3 meses desde su presentación, comunicando al peticionario la decisión adoptada. Es el dato numérico más preguntado de esta ley en test."
+      },
+      {
+        "id": "d",
+        "text": "20 días hábiles, como en el derecho de acceso a la información pública.",
+        "isCorrect": false,
+        "reason": "Los 20 días hábiles (ampliables) corresponden a la Ley 19/2013 de Transparencia para el acceso a la información pública, no a la LO 4/2001."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-009",
+    "topic": "LO 4/2001 - Inadmisión y exclusiones",
+    "statement": "Según la LO 4/2001, NO serán objeto del derecho de petición:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Las sugerencias y quejas sobre el funcionamiento de los servicios públicos.",
+        "isCorrect": false,
+        "reason": "Las sugerencias y quejas sí pueden canalizarse como peticiones, precisamente porque no hay un derecho previo. Lo que excluye la LO 4/2001 es lo que ya tiene procedimiento específico."
+      },
+      {
+        "id": "b",
+        "text": "Las peticiones para cuya satisfacción el ordenamiento jurídico establezca un procedimiento específico.",
+        "isCorrect": true,
+        "reason": "Exclusión central de la LO 4/2001. El derecho de petición es residual y subsidiario: si el ordenamiento prevé un procedimiento específico (solicitud, recurso, reclamación), debe usarse ese cauce, no el art. 29 CE."
+      },
+      {
+        "id": "c",
+        "text": "Las peticiones formuladas por personas jurídicas.",
+        "isCorrect": false,
+        "reason": "La LO 4/2001 reconoce expresamente como titulares a las personas jurídicas, prescindiendo de su nacionalidad. No están excluidas."
+      },
+      {
+        "id": "d",
+        "text": "Las peticiones dirigidas a cualquier institución pública sobre asuntos de su competencia.",
+        "isCorrect": false,
+        "reason": "Ese es precisamente el ámbito propio del derecho de petición: dirigir peticiones a instituciones públicas sobre asuntos de su competencia. No es una exclusión."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-010",
+    "topic": "Comparación - Art. 29 vs Art. 77 CE",
+    "statement": "¿Qué diferencia existe entre el derecho de petición del art. 29 CE y el del art. 77 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hay diferencia, ambos regulan el mismo derecho ante cualquier Administración.",
+        "isCorrect": false,
+        "reason": "Falso. Aunque ambos se refieren a peticiones, tienen destinatarios y régimen distintos. El tribunal usa esta equiparación como distractor."
+      },
+      {
+        "id": "b",
+        "text": "El art. 29 CE regula el derecho general de petición ante los poderes públicos, mientras que el art. 77 CE regula específicamente las peticiones dirigidas a las Cámaras (Congreso y Senado).",
+        "isCorrect": true,
+        "reason": "Distinción sistemática clave. Art. 29: derecho general. Art. 77: 'Las Cámaras pueden recibir peticiones individuales y colectivas, por escrito. Las Cámaras pueden remitir al Gobierno las peticiones que reciban.' El destinatario marca la diferencia."
+      },
+      {
+        "id": "c",
+        "text": "El art. 29 CE regula las peticiones a las Cámaras y el art. 77 CE el derecho general de petición.",
+        "isCorrect": false,
+        "reason": "Invierte los artículos. Es la trampa por intercambio: si memorizas solo 'petición' sin asociar el destinatario, caes."
+      },
+      {
+        "id": "d",
+        "text": "El art. 77 CE exige que las peticiones sean solo colectivas, mientras que el art. 29 CE solo admite las individuales.",
+        "isCorrect": false,
+        "reason": "Ambos artículos admiten peticiones individuales y colectivas. La diferencia no está en esa clasificación, sino en el destinatario: poderes públicos en general (29) vs Cámaras (77)."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-011",
+    "topic": "Comparación - Petición vs Solicitud / Recurso Ley 39/2015",
+    "statement": "Una persona presenta un escrito solicitando que se le reconozca una beca a la que cree tener derecho según la convocatoria, dentro del plazo y por el procedimiento previsto en las bases. ¿Estamos ante un ejercicio del derecho de petición del art. 29 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, porque toda solicitud a la Administración es derecho de petición.",
+        "isCorrect": false,
+        "reason": "Falso. No toda solicitud es petición del art. 29. Aquí la persona invoca un derecho derivado de la convocatoria y usa el procedimiento específico previsto para ello."
+      },
+      {
+        "id": "b",
+        "text": "No, porque existe un procedimiento específico para esa pretensión y se invoca un derecho, por lo que se aplica la Ley 39/2015, no la LO 4/2001.",
+        "isCorrect": true,
+        "reason": "La petición del art. 29 es graciable y residual: se ejerce cuando no existe otro cauce jurídico específico y no se funda en un derecho subjetivo o interés legítimo previo. Si hay procedimiento específico (beca), ese es el cauce. La LO 4/2001 excluye expresamente estos supuestos."
+      },
+      {
+        "id": "c",
+        "text": "Sí, pero solo si la solicitud se presenta por escrito y de forma colectiva.",
+        "isCorrect": false,
+        "reason": "La forma escrita y la modalidad colectiva no convierten una solicitud de procedimiento en petición del art. 29. El criterio decisivo es la existencia de procedimiento específico y de derecho previo, no la forma."
+      },
+      {
+        "id": "d",
+        "text": "No, porque el derecho de petición solo puede ejercerse ante las Cortes Generales.",
+        "isCorrect": false,
+        "reason": "Confunde con el art. 77 CE. El derecho de petición del art. 29 puede dirigirse a cualquier institución pública, no solo a las Cortes."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-art29-012",
+    "topic": "Comparación - Petición vs Denuncia / Queja / Reclamación",
+    "statement": "¿Cuál de las siguientes afirmaciones distingue correctamente el derecho de petición del art. 29 CE de una denuncia o de un recurso administrativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La petición del art. 29 exige acreditar la comisión de una infracción y persigue una sanción.",
+        "isCorrect": false,
+        "reason": "Eso es propio de la denuncia en un procedimiento sancionador. La petición del art. 29 no persigue sancionar, sino plantear una sugerencia, solicitud o propuesta graciable."
+      },
+      {
+        "id": "b",
+        "text": "El recurso administrativo impugna un acto administrativo concreto, mientras que la petición del art. 29 plantea una pretensión graciable sin impugnar un acto ni invocar un derecho previo.",
+        "isCorrect": true,
+        "reason": "Diferencia funcional clave para GSI. Recurso = impugnación de acto + interés legítimo. Denuncia = puesta en conocimiento de hechos posiblemente ilícitos. Petición art. 29 = cauce residual para sugerir, pedir o proponer, sin derecho previo y sin impugnar un acto."
+      },
+      {
+        "id": "c",
+        "text": "La petición del art. 29 y el recurso administrativo son idénticos, solo cambia el nombre del escrito.",
+        "isCorrect": false,
+        "reason": "Falso. Tienen naturaleza, efectos y régimen jurídico distintos. El Tribunal Constitucional y la LO 4/2001 distinguen expresamente petición de reclamación en vía administrativa."
+      },
+      {
+        "id": "d",
+        "text": "La petición del art. 29 siempre genera un procedimiento administrativo con silencio positivo si no se contesta.",
+        "isCorrect": false,
+        "reason": "La petición no genera un procedimiento de la Ley 39/2015 ni silencio administrativo en ese sentido. Su régimen es el de la LO 4/2001: acuse de recibo y contestación en 3 meses."
+      }
+    ]
+  }
+]

@@ -1,0 +1,498 @@
+[
+  {
+    "id": "gsi-ce-22-01",
+    "topic": "Artículo 22 CE - Reconocimiento",
+    "statement": "Según el artículo 22.1 de la Constitución Española, ¿cómo se reconoce el derecho de asociación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Se reconoce el derecho de asociación.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 22.1 CE. Es un derecho fundamental de la Sección 1ª del Capítulo II del Título I, con protección del art. 53.2 CE (recurso de amparo) y reserva de ley orgánica del art. 81 CE."
+      },
+      {
+        "id": "b",
+        "text": "Se reconoce el derecho de asociación previa autorización administrativa.",
+        "isCorrect": false,
+        "reason": "Trampa clásica. El art. 22 no exige autorización previa. El registro del art. 22.3 es a los solos efectos de publicidad, no autorizatorio."
+      },
+      {
+        "id": "c",
+        "text": "Se reconoce el derecho de asociación solo a los españoles.",
+        "isCorrect": false,
+        "reason": "El art. 22 no limita la titularidad a los españoles como sí hace el art. 23 CE para sufragio y acceso a cargos públicos. La LO 1/2002 regula su ejercicio por toda persona."
+      },
+      {
+        "id": "d",
+        "text": "Se garantiza el derecho de asociación mediante ley ordinaria.",
+        "isCorrect": false,
+        "reason": "Por ser derecho fundamental de la Sección 1ª, su desarrollo debe hacerse por ley orgánica (art. 81.1 CE): LO 1/2002, de 22 de marzo."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-02",
+    "topic": "Artículo 22.2 CE - Ilegalidad",
+    "statement": "Conforme al artículo 22.2 CE, ¿cuándo son ilegales las asociaciones?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cuando persigan fines ilícitos, aunque no sean delito.",
+        "isCorrect": false,
+        "reason": "Trampa de vocabulario. La CE no dice 'ilícitos', dice 'tipificados como delito'. Ilícito es más amplio (civil, administrativo) y no basta para la ilegalidad del art. 22.2."
+      },
+      {
+        "id": "b",
+        "text": "Cuando persigan fines o utilicen medios tipificados como delito.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 22.2 CE. Basta con que concurra uno de los dos supuestos: fines delictivos O medios delictivos. El tribunal suele omitir uno de ellos en el distractor."
+      },
+      {
+        "id": "c",
+        "text": "Cuando persigan fines y utilicen medios tipificados como delito, cumulativamente.",
+        "isCorrect": false,
+        "reason": "La CE usa 'o', no 'y'. No se exige que concurran fines y medios a la vez. Con uno solo ya es ilegal."
+      },
+      {
+        "id": "d",
+        "text": "Cuando no se inscriban en el registro de asociaciones.",
+        "isCorrect": false,
+        "reason": "La falta de inscripción no convierte a la asociación en ilegal por el art. 22.2. Afecta a la publicidad y a la oponibilidad frente a terceros, no a la calificación de ilegalidad por fines o medios delictivos."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-03",
+    "topic": "Artículo 22.3 CE - Registro",
+    "statement": "Según el artículo 22.3 CE, las asociaciones constituidas al amparo de este artículo deberán inscribirse en un registro:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A los solos efectos de publicidad.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 22.3 CE. El registro no autoriza ni convalida. Es un registro de publicidad, no de autorización previa ni de control de oportunidad."
+      },
+      {
+        "id": "b",
+        "text": "A efectos constitutivos y de autorización previa.",
+        "isCorrect": false,
+        "reason": "Distractor más frecuente en GSI. Si el registro fuera autorizatorio, el derecho quedaría a disposición de la Administración, lo que vulneraría su contenido esencial (art. 53.1 CE)."
+      },
+      {
+        "id": "c",
+        "text": "A los solos efectos de fiscalización tributaria.",
+        "isCorrect": false,
+        "reason": "La finalidad constitucional del registro es la publicidad, no la fiscalización. La fiscalidad se regula en normativa tributaria, no en el art. 22.3."
+      },
+      {
+        "id": "d",
+        "text": "Solo si tienen ánimo de lucro.",
+        "isCorrect": false,
+        "reason": "La LO 1/2002 regula las asociaciones sin ánimo de lucro. El art. 22.3 no condiciona la inscripción al ánimo de lucro; al contrario, el régimen general es para entidades sin fin lucrativo."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-04",
+    "topic": "Artículo 22.4 CE - Disolución",
+    "statement": "Conforme al artículo 22.4 CE, las asociaciones solo podrán ser disueltas o suspendidas en sus actividades:",
+    "options": [
+      {
+        "id": "a",
+        "text": "En virtud de resolución administrativa motivada del Ministerio del Interior.",
+        "isCorrect": false,
+        "reason": "Trampa grave. La Administración nunca puede disolver o suspender una asociación por sí misma. Eso sería control gubernativo previo, prohibido por el contenido esencial del derecho."
+      },
+      {
+        "id": "b",
+        "text": "En virtud de resolución judicial motivada.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 22.4 CE. Garantía jurisdiccional: solo el juez, con resolución motivada, puede disolver o suspender. Es la garantía frente a la Administración."
+      },
+      {
+        "id": "c",
+        "text": "Por acuerdo del Consejo de Ministros en caso de urgencia.",
+        "isCorrect": false,
+        "reason": "Ni siquiera el Consejo de Ministros puede hacerlo. La competencia es exclusivamente judicial. La urgencia no cambia el órgano competente."
+      },
+      {
+        "id": "d",
+        "text": "Por resolución judicial, sin necesidad de motivación si hay riesgo grave.",
+        "isCorrect": false,
+        "reason": "El art. 22.4 exige expresamente que sea 'motivada'. La motivación es garantía constitucional, no un formalismo prescindible."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-05",
+    "topic": "Artículo 22.5 CE - Prohibiciones",
+    "statement": "Según el artículo 22.5 CE, ¿qué asociaciones se prohíben?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Las asociaciones secretas y las de carácter paramilitar.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 22.5 CE. Son las dos únicas categorías prohibidas en ese apartado. La prohibición es expresa y cerrada."
+      },
+      {
+        "id": "b",
+        "text": "Las asociaciones secretas, las paramilitares y las que persigan fines tipificados como delito.",
+        "isCorrect": false,
+        "reason": "Trampa de mezcla de apartados. Las del 22.2 son 'ilegales', no 'prohibidas' en el sentido del 22.5. El tribunal mezcla 22.2 y 22.5 para que elijas la opción larga."
+      },
+      {
+        "id": "c",
+        "text": "Las asociaciones secretas y las asociaciones sin ánimo de lucro.",
+        "isCorrect": false,
+        "reason": "Las asociaciones sin ánimo de lucro son precisamente el objeto de la LO 1/2002. No están prohibidas, son el régimen general."
+      },
+      {
+        "id": "d",
+        "text": "Las asociaciones paramilitares y las asociaciones no inscritas.",
+        "isCorrect": false,
+        "reason": "La falta de inscripción no equivale a prohibición del art. 22.5. La no inscripción afecta a publicidad, no a prohibición constitucional."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-06",
+    "topic": "Artículo 22 vs Artículo 55 CE - Suspensión",
+    "statement": "En caso de declaración del estado de excepción o de sitio, ¿puede suspenderse el derecho de asociación del artículo 22 CE conforme al artículo 55.1 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, porque es un derecho de la Sección 1ª del Capítulo II.",
+        "isCorrect": false,
+        "reason": "Trampa de generalización. No todos los derechos de la Sección 1ª son suspendibles. El art. 55.1 contiene una lista cerrada y el 22 no está en ella."
+      },
+      {
+        "id": "b",
+        "text": "No, porque el artículo 22 no está incluido en la enumeración del artículo 55.1 CE.",
+        "isCorrect": true,
+        "reason": "El art. 55.1 CE enumera: 17, 18.2 y 18.3, 19, 20.1 a) y d) y 20.5, 21, 28.2 y 37.2. El 22 no aparece. Por tanto, no es suspendible en excepción ni sitio. Es una de las preguntas más rentables del tribunal."
+      },
+      {
+        "id": "c",
+        "text": "Sí, pero solo en estado de sitio, no en estado de excepción.",
+        "isCorrect": false,
+        "reason": "El art. 55.1 regula conjuntamente excepción y sitio con la misma lista. El 22 no está en ninguno de los dos casos."
+      },
+      {
+        "id": "d",
+        "text": "Sí, si lo acuerda el Congreso por mayoría absoluta.",
+        "isCorrect": false,
+        "reason": "La mayoría parlamentaria no puede ampliar la lista del art. 55.1. La suspensión solo cabe para los derechos expresamente enumerados en la Constitución."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-07",
+    "topic": "Artículo 22 vs Artículo 21 CE - Reunión",
+    "statement": "Un grupo de personas convoca una concentración pacífica y sin armas en una plaza, sin constituir ninguna entidad permanente ni dotarse de estatutos. ¿Qué derecho se ejerce principalmente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Derecho de asociación (art. 22 CE), porque hay varias personas unidas.",
+        "isCorrect": false,
+        "reason": "La mera concurrencia de personas no crea asociación. La asociación exige entidad estable, con organización y estatutos. Aquí hay un acto puntual."
+      },
+      {
+        "id": "b",
+        "text": "Derecho de reunión (art. 21 CE).",
+        "isCorrect": true,
+        "reason": "Art. 21 CE: derecho de reunión pacífica y sin armas, sin autorización previa. Es un acto puntual y no permanente. La clave es 'concentración' sin entidad permanente."
+      },
+      {
+        "id": "c",
+        "text": "Derecho de asociación (art. 22 CE), porque se inscribe en un registro.",
+        "isCorrect": false,
+        "reason": "En el supuesto no hay inscripción ni entidad. El registro es propio del art. 22.3, no del art. 21."
+      },
+      {
+        "id": "d",
+        "text": "Derecho de manifestación regulado en el artículo 22 CE.",
+        "isCorrect": false,
+        "reason": "La manifestación es una forma de ejercicio del derecho de reunión (art. 21), no del derecho de asociación (art. 22). Confundir 21 y 22 es la trampa."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-08",
+    "topic": "Artículo 22 vs Artículo 21 CE - Autorización previa",
+    "statement": "¿Cuál de las siguientes afirmaciones distingue correctamente el artículo 21 del artículo 22 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El ejercicio del derecho de reunión del art. 21 no necesitará autorización previa, mientras que el art. 22 exige inscripción a los solos efectos de publicidad.",
+        "isCorrect": true,
+        "reason": "Art. 21.1 CE: 'El ejercicio de este derecho no necesitará autorización previa'. Art. 22.3 CE: inscripción a los solos efectos de publicidad. Son garantías distintas para derechos distintos."
+      },
+      {
+        "id": "b",
+        "text": "Ambos derechos necesitan autorización previa de la autoridad gubernativa.",
+        "isCorrect": false,
+        "reason": "Ninguno necesita autorización previa. El 21 lo prohíbe expresamente y el 22 lo sustituye por registro de publicidad."
+      },
+      {
+        "id": "c",
+        "text": "El art. 21 exige registro y el art. 22 exige comunicación previa en lugares de tránsito público.",
+        "isCorrect": false,
+        "reason": "Está invertido. La comunicación previa en lugares de tránsito público (art. 21.2) es para reuniones/manifestaciones, no para asociaciones."
+      },
+      {
+        "id": "d",
+        "text": "El art. 21 se refiere a asociaciones secretas y el art. 22 a reuniones pacíficas.",
+        "isCorrect": false,
+        "reason": "Inversión total. Reunión pacífica y sin armas es art. 21.1; asociaciones secretas prohibidas es art. 22.5."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-09",
+    "topic": "Artículo 22 vs Artículo 28 CE - Sindicación",
+    "statement": "Un trabajador quiere crear un sindicato y afiliarse al de su elección. ¿Qué precepto constitucional ampara principalmente ese derecho y con qué ley se desarrolla?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 22 CE y LO 1/2002, reguladora del Derecho de Asociación.",
+        "isCorrect": false,
+        "reason": "Trampa de subsunción. Aunque el sindicato es una forma de asociación, tiene precepto y ley propios. Aplicar la LO 1/2002 general sería incorrecto para el examen."
+      },
+      {
+        "id": "b",
+        "text": "Art. 28.1 CE y Ley Orgánica 11/1985, de Libertad Sindical.",
+        "isCorrect": true,
+        "reason": "Art. 28.1 CE: 'Todos tienen derecho a sindicarse libremente'. Incluye fundar sindicatos, afiliarse, y que los sindicatos formen confederaciones. Su desarrollo es la LO 11/1985, no la LO 1/2002."
+      },
+      {
+        "id": "c",
+        "text": "Art. 28.2 CE y LO 1/2002, reguladora del Derecho de Asociación.",
+        "isCorrect": false,
+        "reason": "El art. 28.2 regula el derecho de huelga, no la sindicación. Además la ley citada no es la de libertad sindical."
+      },
+      {
+        "id": "d",
+        "text": "Art. 22 CE y LO 11/1985, de Libertad Sindical.",
+        "isCorrect": false,
+        "reason": "Mezcla precepto y ley. El 22 se desarrolla por LO 1/2002; la LO 11/1985 desarrolla el 28.1. El tribunal cruza los datos para detectar memorización superficial."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-10",
+    "topic": "Artículo 22 vs Artículo 6 CE - Partidos políticos",
+    "statement": "¿Qué norma regula los partidos políticos como forma cualificada de asociación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El artículo 22 CE y la LO 1/2002.",
+        "isCorrect": false,
+        "reason": "Los partidos no se rigen por la ley general de asociaciones. Tienen régimen especial por su función constitucional de concurrir a la formación de la voluntad popular."
+      },
+      {
+        "id": "b",
+        "text": "El artículo 6 CE y la LO 6/2002, de Partidos Políticos.",
+        "isCorrect": true,
+        "reason": "Art. 6 CE: los partidos expresan el pluralismo político y concurren a la formación y manifestación de la voluntad popular. Su desarrollo es la LO 6/2002. La LO 1/2002 excluye expresamente a los partidos de su ámbito."
+      },
+      {
+        "id": "c",
+        "text": "El artículo 23 CE y la LO 5/1985, del Régimen Electoral General.",
+        "isCorrect": false,
+        "reason": "La LOREG regula elecciones, no la creación y régimen de partidos. El art. 23 regula sufragio y acceso a cargos, no partidos."
+      },
+      {
+        "id": "d",
+        "text": "El artículo 28 CE y la LO 11/1985, de Libertad Sindical.",
+        "isCorrect": false,
+        "reason": "Esa combinación corresponde a sindicatos, no a partidos políticos."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-11",
+    "topic": "LO 1/2002 - Ámbito de aplicación",
+    "statement": "Según la LO 1/2002, de 22 de marzo, reguladora del Derecho de Asociación, ¿a qué asociaciones se aplica con carácter general?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A las asociaciones sin ánimo de lucro que no tengan régimen específico.",
+        "isCorrect": true,
+        "reason": "La LO 1/2002 es la ley general para asociaciones sin ánimo de lucro. Las que tienen régimen propio (partidos, sindicatos, organizaciones empresariales, confesiones, federaciones deportivas, etc.) quedan excluidas de su ámbito y se rigen por su ley específica."
+      },
+      {
+        "id": "b",
+        "text": "A todas las asociaciones, incluidos partidos, sindicatos y confesiones religiosas.",
+        "isCorrect": false,
+        "reason": "Error de ámbito. La propia LO 1/2002 excluye en su art. 1.3 a esas entidades por tener legislación específica."
+      },
+      {
+        "id": "c",
+        "text": "Solo a las asociaciones de consumidores y usuarios.",
+        "isCorrect": false,
+        "reason": "Las asociaciones de consumidores tienen normativa específica y no son el objeto general de la LO 1/2002. Es un ejemplo de régimen específico, no general."
+      },
+      {
+        "id": "d",
+        "text": "A las sociedades mercantiles con ánimo de lucro.",
+        "isCorrect": false,
+        "reason": "Las sociedades mercantiles no son asociaciones del art. 22 CE. Se rigen por la legislación mercantil y societaria, no por la LO 1/2002."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-12",
+    "topic": "LO 1/2002 - Constitución",
+    "statement": "Para constituir una asociación al amparo de la LO 1/2002, ¿cuál es el número mínimo de personas promotoras y qué documento es necesario?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Al menos 2 personas y autorización administrativa.",
+        "isCorrect": false,
+        "reason": "Doble error: el mínimo no es 2 y no se exige autorización administrativa. El sistema es de libertad, no de autorización."
+      },
+      {
+        "id": "b",
+        "text": "Al menos 3 personas, mediante acta fundacional y estatutos.",
+        "isCorrect": true,
+        "reason": "LO 1/2002, art. 5: la asociación se constituye mediante acuerdo de al menos tres personas físicas o jurídicas, que se formaliza en acta fundacional con aprobación de estatutos."
+      },
+      {
+        "id": "c",
+        "text": "Al menos 5 personas, mediante escritura pública obligatoria.",
+        "isCorrect": false,
+        "reason": "El mínimo no es 5. La escritura pública no es requisito general de constitución en la LO 1/2002; lo exigido es acta fundacional y estatutos."
+      },
+      {
+        "id": "d",
+        "text": "Al menos 3 personas, pero solo si son españolas.",
+        "isCorrect": false,
+        "reason": "La LO 1/2002 no exige nacionalidad española para ser promotor. Confundir con art. 23 CE es trampa habitual."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-13",
+    "topic": "Artículo 22 vs Artículo 34 CE - Fundaciones",
+    "statement": "Una entidad se crea afectando un patrimonio a un fin de interés general (por ejemplo, investigación), sin unión de personas asociadas. ¿Qué figura es?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Asociación del art. 22 CE.",
+        "isCorrect": false,
+        "reason": "La asociación es unión de personas para un fin común. Aquí no hay personas asociadas, sino patrimonio afectado."
+      },
+      {
+        "id": "b",
+        "text": "Fundación del art. 34 CE.",
+        "isCorrect": true,
+        "reason": "Art. 34 CE: 'Se reconoce el derecho de fundación para fines de interés general'. La fundación es patrimonio afectado a un fin. Su ley es la Ley 50/2002, de Fundaciones. Clave del examen: personas = asociación, patrimonio = fundación."
+      },
+      {
+        "id": "c",
+        "text": "Colegio profesional del art. 36 CE.",
+        "isCorrect": false,
+        "reason": "Los colegios profesionales son corporaciones de derecho público para la ordenación de una profesión, no patrimonios afectados a un fin general."
+      },
+      {
+        "id": "d",
+        "text": "Sindicato del art. 28 CE.",
+        "isCorrect": false,
+        "reason": "El sindicato es unión de trabajadores para defensa de intereses laborales, no patrimonio afectado."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-14",
+    "topic": "Artículo 22 - Garantías - Art. 53 CE",
+    "statement": "¿Qué nivel de protección tiene el derecho de asociación del art. 22 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Protección ordinaria por ley ordinaria y recurso contencioso-administrativo.",
+        "isCorrect": false,
+        "reason": "Por estar en la Sección 1ª del Capítulo II, tiene protección reforzada, no ordinaria."
+      },
+      {
+        "id": "b",
+        "text": "Reserva de ley orgánica (art. 81 CE), procedimiento preferente y sumario ante tribunales ordinarios y recurso de amparo ante el Tribunal Constitucional (art. 53.2 CE), y vincula a todos los poderes públicos (art. 53.1 CE).",
+        "isCorrect": true,
+        "reason": "Es la protección máxima: art. 53.1 (vincula a poderes públicos, solo por ley que respete contenido esencial), art. 53.2 (preferente y sumario + amparo) y art. 81.1 (ley orgánica). Por eso el tribunal pregunta tanto por 53 y 81 al hablar del 22."
+      },
+      {
+        "id": "c",
+        "text": "Solo se protege mediante recurso de inconstitucionalidad.",
+        "isCorrect": false,
+        "reason": "El recurso de inconstitucionalidad protege la Constitución frente a leyes, no es la vía de tutela individual del derecho. La vía es amparo y procedimiento preferente."
+      },
+      {
+        "id": "d",
+        "text": "Es un principio rector del Capítulo III, por lo que solo informa la legislación.",
+        "isCorrect": false,
+        "reason": "Trampa de ubicación. Los principios rectores están en el Capítulo III (arts. 39-52). El 22 está en el Capítulo II, Sección 1ª, es derecho fundamental, no principio rector."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-15",
+    "topic": "Artículo 22 vs Artículo 36 CE - Colegios profesionales",
+    "statement": "¿Cuál es la diferencia clave entre una asociación del art. 22 CE y un colegio profesional del art. 36 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hay diferencia; ambos son voluntarios y de derecho privado.",
+        "isCorrect": false,
+        "reason": "Error de equiparación. Tienen naturaleza jurídica distinta."
+      },
+      {
+        "id": "b",
+        "text": "La asociación es voluntaria y de base privada; el colegio profesional es una corporación de derecho público, con colegiación que puede ser obligatoria según su ley reguladora.",
+        "isCorrect": true,
+        "reason": "Art. 36 CE: 'La ley regulará las peculiaridades propias del régimen jurídico de los Colegios Profesionales'. Son corporaciones de derecho público. La asociación del art. 22 es voluntaria. El examen usa 'voluntario vs obligatorio' como marcador."
+      },
+      {
+        "id": "c",
+        "text": "La asociación es de derecho público y el colegio es de derecho privado.",
+        "isCorrect": false,
+        "reason": "Está invertido. Asociación = derecho privado / voluntaria. Colegio = derecho público."
+      },
+      {
+        "id": "d",
+        "text": "Ambos se disuelven por resolución administrativa.",
+        "isCorrect": false,
+        "reason": "La asociación solo por resolución judicial motivada (art. 22.4). Extender la disolución administrativa a ambos es falso."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-22-16",
+    "topic": "Artículo 22 - Caso práctico tipo test GSI",
+    "statement": "La Administración deniega la inscripción de una asociación por no estar de acuerdo con sus fines, que son lícitos y no delictivos, y ordena su suspensión. Según la Constitución, ¿es correcta la actuación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, porque el registro es autorizatorio y la Administración puede suspender.",
+        "isCorrect": false,
+        "reason": "Resume las dos trampas en una opción: registro autorizatorio + suspensión administrativa. Ambas son contrarias a los arts. 22.3 y 22.4."
+      },
+      {
+        "id": "b",
+        "text": "No. El registro es a los solos efectos de publicidad y solo un juez mediante resolución motivada puede suspenderla. Si los fines no son delictivos, no es ilegal por el art. 22.2.",
+        "isCorrect": true,
+        "reason": "Caso integrador: 22.2 (fines no delictivos = no ilegal), 22.3 (registro solo publicidad, la Administración no puede denegar por desacuerdo ideológico) y 22.4 (suspensión solo judicial motivada). Es el tipo de pregunta 'todo junto' que pone el tribunal de GSI."
+      },
+      {
+        "id": "c",
+        "text": "Sí, porque si no se inscribe, la asociación es secreta y está prohibida por el art. 22.5.",
+        "isCorrect": false,
+        "reason": "No inscrita no es igual a secreta. Secreta es la que oculta su existencia o fines para eludir la ley, no la que simplemente no se ha inscrito."
+      },
+      {
+        "id": "d",
+        "text": "No, pero solo porque debería haberlo hecho el Consejo de Ministros, no el Ministerio.",
+        "isCorrect": false,
+        "reason": "El problema no es qué órgano administrativo, sino que ningún órgano administrativo puede hacerlo. Solo el juez."
+      }
+    ]
+  }
+]

@@ -1,0 +1,374 @@
+[
+  {
+    "id": "ce-art23-01",
+    "topic": "Artículo 23 CE - Texto literal apartado 1",
+    "statement": "Según el artículo 23.1 CE, ¿quiénes tienen el derecho a participar en los asuntos públicos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los ciudadanos",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 23.1 CE: 'Los ciudadanos tienen el derecho a participar en los asuntos públicos, directamente o por medio de representantes, libremente elegidos en elecciones periódicas por sufragio universal'. Trampa GSI: el art. 23 dice 'ciudadanos', no 'todos' ni 'españoles'. En la práctica se interpreta vinculado a la nacionalidad española, salvo las excepciones del art. 13.2 CE para elecciones municipales."
+      },
+      {
+        "id": "b",
+        "text": "Todas las personas que se encuentren en territorio español",
+        "isCorrect": false,
+        "reason": "Incorrecto. Esa fórmula amplia es propia de otros derechos (por ejemplo, art. 17 CE: 'toda persona tiene derecho a la libertad'). El art. 23.1 restringe la titularidad a 'los ciudadanos'."
+      },
+      {
+        "id": "c",
+        "text": "Los españoles mayores de edad",
+        "isCorrect": false,
+        "reason": "Distractor plausible porque el sufragio activo exige en la LOREG ser español y mayor de edad, pero el texto constitucional del art. 23.1 no añade el requisito de edad. La edad es un requisito de desarrollo legal, no del enunciado constitucional."
+      },
+      {
+        "id": "d",
+        "text": "Los españoles y los extranjeros residentes",
+        "isCorrect": false,
+        "reason": "Incorrecto como regla general. Los extranjeros solo pueden participar en elecciones municipales y en los términos del art. 13.2 CE (tratados y reciprocidad), no en todos los asuntos públicos del art. 23.1."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-02",
+    "topic": "Artículo 23 CE - Formas de participación",
+    "statement": "El artículo 23.1 CE reconoce la participación en los asuntos públicos:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Directamente o por medio de representantes",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 23.1 CE. La participación directa se manifiesta, por ejemplo, en el referéndum (art. 92 CE) o en la iniciativa legislativa popular (art. 87.3 CE). La indirecta es la regla general a través de representantes elegidos."
+      },
+      {
+        "id": "b",
+        "text": "Solo por medio de representantes",
+        "isCorrect": false,
+        "reason": "Incorrecto. Esa sería una democracia exclusivamente representativa. La CE admite también la participación directa, aunque sea excepcional y tasada."
+      },
+      {
+        "id": "c",
+        "text": "Directamente, por medio de representantes o a través de los partidos políticos",
+        "isCorrect": false,
+        "reason": "Trampa de redacción: los partidos políticos aparecen en el art. 6 CE como instrumento de participación política, pero el art. 23.1 solo enumera dos vías: directamente o por medio de representantes. No hay una tercera vía constitucional en este artículo."
+      },
+      {
+        "id": "d",
+        "text": "Únicamente mediante referéndum",
+        "isCorrect": false,
+        "reason": "Incorrecto. El referéndum es solo una forma de participación directa (art. 92 CE). El art. 23.1 es mucho más amplio y cubre también las elecciones periódicas."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-03",
+    "topic": "Artículo 23 CE - Características de las elecciones",
+    "statement": "Según el artículo 23.1 CE, los representantes deben ser elegidos en elecciones:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Libremente elegidos en elecciones periódicas por sufragio universal",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 23.1 CE. Las tres notas son acumulativas: libremente elegidos, elecciones periódicas y sufragio universal. El tribunal suele eliminar una de ellas para crear el distractor."
+      },
+      {
+        "id": "b",
+        "text": "Libremente elegidos en elecciones periódicas por sufragio universal, igual, directo y secreto",
+        "isCorrect": false,
+        "reason": "Trampa clásica GSI: 'igual, directo y secreto' es la fórmula del art. 68.1 CE para el Congreso (y art. 69 para el Senado en parte), y del art. 5 LOREG. NO está en el art. 23.1 CE. Si la pregunta dice 'según el art. 23.1', no añadas características de otros artículos."
+      },
+      {
+        "id": "c",
+        "text": "En elecciones libres por sufragio censitario",
+        "isCorrect": false,
+        "reason": "Incorrecto. El sufragio censitario (por renta o propiedad) es incompatible con el sufragio universal del art. 23.1 CE y con el art. 68 CE."
+      },
+      {
+        "id": "d",
+        "text": "En elecciones convocadas cada cuatro años por sufragio universal",
+        "isCorrect": false,
+        "reason": "Incorrecto. La periodicidad de cuatro años es del Congreso (art. 68.4 CE), no del art. 23.1, que solo dice 'periódicas' sin fijar plazo."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-04",
+    "topic": "Artículo 23 CE - Texto literal apartado 2",
+    "statement": "Según el artículo 23.2 CE, los ciudadanos tienen derecho a acceder en condiciones de igualdad:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A las funciones y cargos públicos, con los requisitos que señalen las leyes",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 23.2 CE. Fíjate en dos detalles que el tribunal explota: dice 'funciones Y cargos públicos' (no solo cargos) y 'las leyes' en plural, no 'la ley'."
+      },
+      {
+        "id": "b",
+        "text": "A las funciones públicas, con los requisitos que señale la ley",
+        "isCorrect": false,
+        "reason": "Trampa doble: omite 'cargos públicos' y cambia 'las leyes' por 'la ley'. En GSI, un cambio de singular/plural o la omisión de un término invalida la opción si la pregunta pide el texto literal."
+      },
+      {
+        "id": "c",
+        "text": "A los cargos públicos representativos, con los requisitos que señalen las leyes",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 23.2 no limita a cargos representativos. Incluye tanto cargos representativos (diputados, concejales) como cargos y funciones no representativas (funcionarios, por ejemplo), aunque el acceso a la función pública se desarrolla en el art. 103.3 CE."
+      },
+      {
+        "id": "d",
+        "text": "A las funciones y cargos públicos, de acuerdo con los principios de mérito y capacidad",
+        "isCorrect": false,
+        "reason": "Trampa por comparación: mérito y capacidad son los principios del art. 103.3 CE para el acceso a la función pública. NO están en el art. 23.2 CE, que solo exige igualdad y remisión a 'los requisitos que señalen las leyes'."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-05",
+    "topic": "Artículo 23 CE vs Artículo 13 CE - Extranjeros",
+    "statement": "En relación con el derecho del art. 23 CE, ¿qué establece el art. 13.2 CE para los extranjeros?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solamente los españoles serán titulares de los derechos reconocidos en el art. 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 13.2 CE. Es la única excepción constitucional al art. 23. El tribunal pregunta mucho esta comparación: regla general = solo españoles; excepción = sufragio activo y pasivo en municipales, con reciprocidad y por tratado o ley."
+      },
+      {
+        "id": "b",
+        "text": "Los extranjeros tienen los mismos derechos del art. 23 que los españoles si residen legalmente en España",
+        "isCorrect": false,
+        "reason": "Incorrecto. La residencia legal no basta. Se exige reciprocidad y que lo establezca un tratado o ley, y solo para elecciones municipales."
+      },
+      {
+        "id": "c",
+        "text": "Los extranjeros pueden votar en todas las elecciones si hay reciprocidad",
+        "isCorrect": false,
+        "reason": "Incorrecto. La excepción del art. 13.2 se limita a las elecciones municipales, no a generales, autonómicas o europeas en los términos del art. 23. Para el Parlamento Europeo existe régimen específico en el Tratado de la UE, pero no es el art. 13.2."
+      },
+      {
+        "id": "d",
+        "text": "Los extranjeros solo tienen derecho de sufragio activo, nunca pasivo, en elecciones municipales",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 13.2 menciona expresamente 'sufragio activo y pasivo'. Es una trampa frecuente: recortar la excepción a solo votar, olvidando ser elegido."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-06",
+    "topic": "Artículo 23 CE vs Artículo 14 CE - Igualdad",
+    "statement": "¿Cuál es la relación correcta entre el art. 23.2 CE y el art. 14 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 23.2 es una concreción del principio de igualdad del art. 14 en el ámbito del acceso a funciones y cargos públicos",
+        "isCorrect": true,
+        "reason": "Doctrina consolidada del Tribunal Constitucional: el art. 23.2 especifica el art. 14 CE para este ámbito. Por eso una discriminación en el acceso a un cargo público puede vulnerar ambos, pero el cauce específico de amparo es el art. 23.2."
+      },
+      {
+        "id": "b",
+        "text": "El art. 23.2 sustituye al art. 14 en materia de acceso a cargos públicos",
+        "isCorrect": false,
+        "reason": "Incorrecto. No hay sustitución. El art. 14 sigue siendo aplicable como principio general de igualdad ante la ley, y el art. 23.2 lo concreta."
+      },
+      {
+        "id": "c",
+        "text": "El art. 14 prohíbe toda diferencia de trato, mientras que el art. 23.2 permite exigir requisitos distintos por ley",
+        "isCorrect": false,
+        "reason": "Distractor con base parcialmente cierta pero mal formulado: el art. 14 no prohíbe toda diferencia, sino las discriminatorias o sin justificación objetiva. El art. 23.2 permite que las leyes establezcan requisitos, siempre que sean iguales para todos y no discriminatorios."
+      },
+      {
+        "id": "d",
+        "text": "El art. 23.2 solo protege la igualdad entre españoles, el art. 14 protege también a extranjeros",
+        "isCorrect": false,
+        "reason": "Incorrecto como distinción general. La titularidad del art. 14 para extranjeros es matizada por la jurisprudencia, pero no es correcto oponer ambos artículos de esa forma. La clave GSI es: art. 23.2 = concreción del art. 14."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-07",
+    "topic": "Artículo 23 CE - Naturaleza y protección",
+    "statement": "El derecho reconocido en el art. 23 CE es un derecho fundamental que se ubica en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La Sección 1ª del Capítulo II del Título I (arts. 15 a 29), protegido por recurso de amparo",
+        "isCorrect": true,
+        "reason": "El art. 23 está en la Sección 1ª, 'De los derechos fundamentales y de las libertades públicas', del Capítulo II del Título I. Por ello goza de la máxima protección del art. 53.2 CE: reserva de ley orgánica, tutela reforzada y recurso de amparo ante el Tribunal Constitucional."
+      },
+      {
+        "id": "b",
+        "text": "La Sección 2ª del Capítulo II del Título I (arts. 30 a 38)",
+        "isCorrect": false,
+        "reason": "Incorrecto. La Sección 2ª recoge derechos y deberes de los ciudadanos (p. ej., art. 30 defensa, art. 31 tributos, art. 35 trabajo), sin recurso de amparo. El art. 23 está en la Sección 1ª."
+      },
+      {
+        "id": "c",
+        "text": "El Capítulo III del Título I, como principio rector de la política social",
+        "isCorrect": false,
+        "reason": "Incorrecto. El Capítulo III (arts. 39 a 52) recoge principios rectores, que solo informan la legislación y no son directamente exigibles por amparo. El art. 23 es derecho fundamental, no principio rector."
+      },
+      {
+        "id": "d",
+        "text": "El Título Preliminar, como valor superior del ordenamiento",
+        "isCorrect": false,
+        "reason": "Incorrecto. Los valores superiores (libertad, justicia, igualdad, pluralismo político) están en el art. 1.1 CE, Título Preliminar. El pluralismo político se relaciona con el art. 23, pero no es su ubicación."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-08",
+    "topic": "Artículo 23 CE vs Artículo 103.3 CE - Función pública",
+    "statement": "Un opositor impugna unas bases de convocatoria que exigen un requisito no previsto en la ley. ¿Qué artículos puede invocar principalmente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 23.2 CE (igualdad en el acceso) en relación con el art. 103.3 CE (mérito y capacidad)",
+        "isCorrect": true,
+        "reason": "Caso típico GSI: el acceso a la función pública se rige por la combinación art. 23.2 + art. 103.3 CE. El art. 23.2 garantiza igualdad y remisión a la ley; el art. 103.3 exige que la ley regule el acceso de acuerdo con mérito y capacidad. Las bases no pueden inventar requisitos fuera de la ley."
+      },
+      {
+        "id": "b",
+        "text": "Solo el art. 23.1 CE, porque regula la participación en asuntos públicos",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 23.1 regula participación política (votar, ser elegido). El acceso a un puesto de funcionario es art. 23.2, no 23.1."
+      },
+      {
+        "id": "c",
+        "text": "Solo el art. 35 CE, derecho al trabajo",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 35 CE (derecho al trabajo) está en la Sección 2ª y no es el cauce específico para impugnar bases de oposición. El cauce específico es art. 23.2 + 103.3."
+      },
+      {
+        "id": "d",
+        "text": "Art. 103.3 CE en exclusiva, porque el art. 23.2 solo se aplica a cargos representativos",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 23.2 cubre funciones Y cargos públicos, incluidos los no representativos. Por eso la jurisprudencia lo aplica junto al art. 103.3 a las oposiciones."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-09",
+    "topic": "Artículo 23 CE vs LOREG - Sufragio activo y pasivo",
+    "statement": "Según la LOREG, en desarrollo del art. 23 CE, ¿cuál es la diferencia entre sufragio activo y sufragio pasivo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Activo: derecho a votar. Pasivo: derecho a ser elegido",
+        "isCorrect": true,
+        "reason": "Distinción básica que el tribunal da por sabida pero que aparece en distractores invertidos. Ambos derivan del art. 23.1 CE (participar directamente o por medio de representantes) y se desarrollan en la LOREG (Ley Orgánica 5/1985)."
+      },
+      {
+        "id": "b",
+        "text": "Activo: derecho a ser elegido. Pasivo: derecho a votar",
+        "isCorrect": false,
+        "reason": "Incorrecto por inversión. Es la trampa más simple y más frecuente en preguntas rápidas de test."
+      },
+      {
+        "id": "c",
+        "text": "Activo: derecho a participar en referéndum. Pasivo: derecho a participar en elecciones",
+        "isCorrect": false,
+        "reason": "Incorrecto. Tanto el referéndum como las elecciones pueden implicar sufragio activo. La distinción activo/pasivo no es referéndum/elecciones, sino votar/ser elegido."
+      },
+      {
+        "id": "d",
+        "text": "Activo y pasivo son sinónimos en la LOREG",
+        "isCorrect": false,
+        "reason": "Incorrecto. La LOREG distingue claramente ambos derechos y sus requisitos (p. ej., edad, nacionalidad, incompatibilidades e inelegibilidades)."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-10",
+    "topic": "Artículo 23 CE vs Artículos 92, 87, 105 y 125 - Participación directa",
+    "statement": "¿Cuál de las siguientes NO es una manifestación de participación directa del art. 23.1 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La elección de diputados al Congreso por sufragio universal",
+        "isCorrect": true,
+        "reason": "La elección de diputados es participación INDIRECTA o por medio de representantes (art. 23.1 + art. 68 CE). Las formas directas son: referéndum (art. 92), iniciativa legislativa popular (art. 87.3), audiencia a los ciudadanos en el procedimiento de elaboración de disposiciones (art. 105.a) y jurado (art. 125)."
+      },
+      {
+        "id": "b",
+        "text": "El referéndum consultivo del art. 92 CE",
+        "isCorrect": false,
+        "reason": "Sí es participación directa. El art. 92 regula el referéndum consultivo convocado por el Rey a propuesta del Presidente del Gobierno, previa autorización del Congreso."
+      },
+      {
+        "id": "c",
+        "text": "La iniciativa legislativa popular del art. 87.3 CE",
+        "isCorrect": false,
+        "reason": "Sí es participación directa. Requiere no menos de 500.000 firmas acreditadas, según el art. 87.3 CE, y se desarrolla en la Ley Orgánica 3/1984."
+      },
+      {
+        "id": "d",
+        "text": "La institución del Jurado del art. 125 CE",
+        "isCorrect": false,
+        "reason": "Sí es participación directa. El art. 125 CE prevé que los ciudadanos puedan ejercer la acción popular y participar en la Administración de Justicia mediante el Jurado."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-11",
+    "topic": "Artículo 23 CE - Ley Orgánica y reserva de ley",
+    "statement": "La regulación del ejercicio del derecho del art. 23 CE exige, por el art. 53.1 y 81.1 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ley orgánica, porque desarrolla un derecho fundamental de la Sección 1ª",
+        "isCorrect": true,
+        "reason": "El art. 81.1 CE reserva a ley orgánica el desarrollo de los derechos fundamentales y libertades públicas. El art. 23 está en esa categoría, por eso su desarrollo electoral es la LOREG, Ley Orgánica 5/1985. Además, el art. 53.1 exige respeto al contenido esencial."
+      },
+      {
+        "id": "b",
+        "text": "Ley ordinaria, porque el art. 23.2 remite a 'las leyes'",
+        "isCorrect": false,
+        "reason": "Trampa: la remisión a 'las leyes' en el art. 23.2 se refiere a los requisitos de acceso, pero el desarrollo del derecho fundamental como tal exige ley orgánica (art. 81.1). Una cosa es la ley que fija requisitos y otra la norma que desarrolla el derecho."
+      },
+      {
+        "id": "c",
+        "text": "Decreto-ley, por ser materia electoral urgente",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 86.1 CE prohíbe que el decreto-ley afecte a los derechos, deberes y libertades de los ciudadanos regulados en el Título I. El art. 23 está en el Título I."
+      },
+      {
+        "id": "d",
+        "text": "Reglamento, porque el art. 23 es un principio rector",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 23 no es principio rector (Capítulo III), sino derecho fundamental (Sección 1ª). No puede desarrollarse por reglamento."
+      }
+    ]
+  },
+  {
+    "id": "ce-art23-12",
+    "topic": "Artículo 23 CE - Trampas de examen GSI",
+    "statement": "Señala la afirmación CORRECTA sobre el art. 23 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 23.1 exige elecciones periódicas por sufragio universal, pero no menciona que sean iguales, directas y secretas; y el art. 23.2 remite a 'las leyes' para los requisitos de acceso",
+        "isCorrect": true,
+        "reason": "Esta opción resume las dos trampas más rentables del tribunal: 1) No confundir art. 23.1 con art. 68.1 (igual, directo y secreto). 2) No confundir 'las leyes' (plural, art. 23.2) con 'la ley' (singular). Si dominas estas dos, evitas la mayoría de errores en este artículo."
+      },
+      {
+        "id": "b",
+        "text": "El art. 23 regula el derecho de reunión y manifestación",
+        "isCorrect": false,
+        "reason": "Incorrecto. Reunión es art. 21 CE y manifestación también se encuadra en el art. 21. El art. 23 es participación y acceso a funciones/cargos públicos."
+      },
+      {
+        "id": "c",
+        "text": "El art. 23.2 garantiza el acceso a cargos públicos sin ningún requisito legal",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 23.2 dice expresamente 'con los requisitos que señalen las leyes'. La igualdad no es acceso incondicionado, sino acceso en igualdad de condiciones cumpliendo los requisitos legales."
+      },
+      {
+        "id": "d",
+        "text": "El art. 23 solo se aplica a las elecciones generales al Congreso y al Senado",
+        "isCorrect": false,
+        "reason": "Incorrecto. El art. 23 es general: cubre toda participación en asuntos públicos y todo acceso a funciones y cargos públicos, incluidas elecciones autonómicas, locales y europeas, y acceso a la función pública."
+      }
+    ]
+  }
+]

@@ -1,0 +1,374 @@
+[
+  {
+    "id": "gsi-ce28-01",
+    "topic": "Artículo 28 CE - Ubicación y garantía",
+    "statement": "Según la Constitución Española, el derecho reconocido en el artículo 28 se ubica en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sección 1ª del Capítulo II del Título I (arts. 14 a 29), con protección reforzada del art. 53.2 CE.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 28 está en la Sección 1ª del Capítulo II del Título I, dedicada a los derechos fundamentales y libertades públicas. Por ello goza de la máxima protección: reserva de ley orgánica (art. 81.1), procedimiento preferente y sumario ante los tribunales ordinarios y recurso de amparo ante el Tribunal Constitucional (art. 53.2)."
+      },
+      {
+        "id": "b",
+        "text": "Sección 2ª del Capítulo II del Título I (arts. 30 a 38), con protección ordinaria del art. 53.3 CE.",
+        "isCorrect": false,
+        "reason": "Falsa. Esa es la ubicación de los derechos y deberes de los ciudadanos, como el art. 37 (negociación colectiva y conflicto colectivo). Esos derechos NO tienen recurso de amparo. El tribunal pone esta opción para confundir el 28 con el 37."
+      },
+      {
+        "id": "c",
+        "text": "Capítulo III del Título I (arts. 39 a 52), como principio rector de la política social y económica.",
+        "isCorrect": false,
+        "reason": "Falsa. El Capítulo III recoge principios rectores, que solo pueden alegarse conforme a las leyes que los desarrollen (art. 53.3). El art. 28 es un derecho fundamental directamente invocable, no un principio rector."
+      },
+      {
+        "id": "d",
+        "text": "Título Preliminar (arts. 1 a 9), como valor superior del ordenamiento jurídico.",
+        "isCorrect": false,
+        "reason": "Falsa. El Título Preliminar recoge valores, principios y la estructura del Estado, pero no el catálogo de derechos. El art. 28 está en el Título I."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-02",
+    "topic": "Artículo 28.1 CE - Titularidad de la libertad sindical",
+    "statement": "Según el art. 28.1 CE, ¿quién tiene derecho a sindicarse libremente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Todos tienen derecho a sindicarse libremente.",
+        "isCorrect": true,
+        "reason": "Correcta y literal. El art. 28.1 dice 'Todos', no 'los españoles' ni 'los trabajadores'. Es una de las trampas más repetidas: el tribunal cambia 'todos' por 'los trabajadores' y muchos caen porque asocian sindicato con trabajador."
+      },
+      {
+        "id": "b",
+        "text": "Solo los trabajadores por cuenta ajena.",
+        "isCorrect": false,
+        "reason": "Falsa. Esa es la titularidad del derecho de huelga en el 28.2 ('trabajadores'), no de la libertad sindical. Confundir la titularidad del 28.1 con la del 28.2 es un error clásico."
+      },
+      {
+        "id": "c",
+        "text": "Solo los españoles mayores de edad.",
+        "isCorrect": false,
+        "reason": "Falsa. El texto no limita por nacionalidad ni por edad. La ley de desarrollo puede regular peculiaridades, pero el reconocimiento constitucional es a 'todos'."
+      },
+      {
+        "id": "d",
+        "text": "Solo los funcionarios públicos y el personal laboral de las Administraciones Públicas.",
+        "isCorrect": false,
+        "reason": "Falsa. Los funcionarios son solo un colectivo para el que la ley 'regulará las peculiaridades' de su ejercicio, pero no son los únicos titulares. Esta opción invierte la lógica del precepto."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-03",
+    "topic": "Artículo 28.1 CE - Fuerzas Armadas y cuerpos militares",
+    "statement": "Respecto a las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar, el art. 28.1 CE establece que la ley podrá:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prohibir en todo caso el ejercicio del derecho de sindicación.",
+        "isCorrect": false,
+        "reason": "Falsa. El verbo constitucional no es 'prohibir'. El tribunal usa 'prohibir' como distractor absoluto. La Constitución habilita a la ley para algo más matizado."
+      },
+      {
+        "id": "b",
+        "text": "Limitar o exceptuar el ejercicio de este derecho.",
+        "isCorrect": true,
+        "reason": "Correcta y literal. 'La ley podrá limitar o exceptuar el ejercicio de este derecho a las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar'. Memoriza el binomio 'limitar o exceptuar': es lo que siempre preguntan."
+      },
+      {
+        "id": "c",
+        "text": "Regular las peculiaridades de su ejercicio, en los mismos términos que para los funcionarios públicos.",
+        "isCorrect": false,
+        "reason": "Falsa. 'Regular las peculiaridades' es lo que la ley hace para los funcionarios públicos, no para los militares. Para los militares la fórmula es 'limitar o exceptuar'. Intercambiar ambas fórmulas es la trampa principal de este apartado."
+      },
+      {
+        "id": "d",
+        "text": "Suspender el derecho sin necesidad de ley, por decisión del Gobierno.",
+        "isCorrect": false,
+        "reason": "Falsa. Cualquier limitación exige ley, y además ley orgánica por ser desarrollo de un derecho de la Sección 1ª. El Gobierno no puede suspenderlo por decisión propia fuera de los estados del art. 116 CE."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-04",
+    "topic": "Artículo 28.1 CE - Funcionarios públicos",
+    "statement": "En relación con los funcionarios públicos, el art. 28.1 CE dispone que la ley:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exceptuará el ejercicio del derecho de sindicación para todos los funcionarios.",
+        "isCorrect": false,
+        "reason": "Falsa. La excepción es para militares, no para funcionarios. Los funcionarios sí tienen libertad sindical."
+      },
+      {
+        "id": "b",
+        "text": "Regulará las peculiaridades de su ejercicio.",
+        "isCorrect": true,
+        "reason": "Correcta y literal. Los funcionarios no están excluidos, sino que su ejercicio tiene peculiaridades reguladas por ley. Esta es la concreción que luego desarrolla el EBEP para los empleados públicos."
+      },
+      {
+        "id": "c",
+        "text": "Podrá prohibir la afiliación a sindicatos de ámbito internacional.",
+        "isCorrect": false,
+        "reason": "Falsa. El 28.1 reconoce expresamente el derecho de los sindicatos a fundar organizaciones sindicales internacionales o afiliarse a las mismas. No hay prohibición para funcionarios en ese punto."
+      },
+      {
+        "id": "d",
+        "text": "No podrá establecer ninguna especialidad, por ser un derecho igual para todos.",
+        "isCorrect": false,
+        "reason": "Falsa. La propia Constitución prevé expresamente que la ley regule peculiaridades para los funcionarios. La igualdad en la titularidad no impide especialidades en el ejercicio."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-05",
+    "topic": "Artículo 28.1 CE - Contenido de la libertad sindical",
+    "statement": "La libertad sindical, según el art. 28.1 CE, comprende:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El derecho a fundar sindicatos y a afiliarse al de su elección, así como el derecho de los sindicatos a formar confederaciones y a fundar organizaciones sindicales internacionales o a afiliarse a las mismas.",
+        "isCorrect": true,
+        "reason": "Correcta y literal. Hay que memorizar los tres niveles: 1) fundar sindicatos, 2) afiliarse al de su elección, 3) sindicatos que forman confederaciones y fundan o se afilian a organizaciones internacionales. El tribunal suele omitir el tercer nivel para hacer la opción falsa."
+      },
+      {
+        "id": "b",
+        "text": "Únicamente el derecho a afiliarse al sindicato mayoritario en la empresa.",
+        "isCorrect": false,
+        "reason": "Falsa. No hay obligación de afiliarse al mayoritario, ni siquiera obligación de afiliarse. La libertad sindical incluye fundar y elegir, no solo afiliarse al que ya existe."
+      },
+      {
+        "id": "c",
+        "text": "El derecho a la negociación colectiva y a adoptar medidas de conflicto colectivo.",
+        "isCorrect": false,
+        "reason": "Falsa. Eso es el art. 37 CE (37.1 negociación colectiva, 37.2 conflicto colectivo), no el 28. Es la confusión más rentable para el tribunal: el 37 suena a sindicatos, pero está en otra Sección y no tiene amparo."
+      },
+      {
+        "id": "d",
+        "text": "El derecho a fundar sindicatos, pero no a afiliarse a organizaciones internacionales.",
+        "isCorrect": false,
+        "reason": "Falsa. El 28.1 incluye expresamente fundar organizaciones sindicales internacionales o afiliarse a las mismas. Negar ese extremo hace la opción incorrecta aunque el resto sea cierto."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-06",
+    "topic": "Artículo 28.1 CE - Sindicación negativa",
+    "statement": "Según el último inciso del art. 28.1 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nadie podrá ser obligado a afiliarse a un sindicato.",
+        "isCorrect": true,
+        "reason": "Correcta y literal. Es la llamada sindicación negativa o libertad sindical negativa: nadie puede ser obligado a afiliarse. El tribunal suele invertirla: 'todos deberán afiliarse' o 'podrá imponerse la afiliación por convenio'."
+      },
+      {
+        "id": "b",
+        "text": "Todos deberán afiliarse a un sindicato para ejercer el derecho de huelga.",
+        "isCorrect": false,
+        "reason": "Falsa. El derecho de huelga del 28.2 es de los trabajadores y no exige afiliación sindical previa. Condicionar la huelga a la afiliación contradice la sindicación negativa."
+      },
+      {
+        "id": "c",
+        "text": "La afiliación obligatoria podrá establecerse por ley orgánica para los funcionarios.",
+        "isCorrect": false,
+        "reason": "Falsa. Ni siquiera por ley orgánica se puede imponer la afiliación obligatoria, porque el precepto constitucional lo prohíbe expresamente: 'Nadie podrá ser obligado'. La ley orgánica desarrolla, no contradice la Constitución."
+      },
+      {
+        "id": "d",
+        "text": "La no afiliación solo se reconoce a los trabajadores autónomos.",
+        "isCorrect": false,
+        "reason": "Falsa. La garantía es general: 'nadie'. Limitarla a los autónomos es inventar una restricción que no está en el texto."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-07",
+    "topic": "Artículo 28.2 CE - Derecho de huelga",
+    "statement": "El art. 28.2 CE reconoce el derecho a la huelga:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A los trabajadores, para la defensa de sus intereses.",
+        "isCorrect": true,
+        "reason": "Correcta y literal. Titular: 'trabajadores'. Finalidad: 'para la defensa de sus intereses'. Cambiar 'intereses' por 'derechos' o 'intereses económicos' es la trampa típica de literalidad."
+      },
+      {
+        "id": "b",
+        "text": "A todos, para la defensa de sus derechos fundamentales.",
+        "isCorrect": false,
+        "reason": "Falsa. 'Todos' es el titular del 28.1 (sindicación), no del 28.2. Y la finalidad del 28.2 es 'sus intereses', no 'sus derechos fundamentales'. Mezcla los dos apartados."
+      },
+      {
+        "id": "c",
+        "text": "A los trabajadores y empresarios, para la defensa de sus intereses.",
+        "isCorrect": false,
+        "reason": "Falsa. Los empresarios aparecen en el art. 37.2 CE (medidas de conflicto colectivo), no en el 28.2. El derecho de huelga del 28.2 es solo de los trabajadores. Esta es la trampa 28 vs 37 más clásica."
+      },
+      {
+        "id": "d",
+        "text": "A los trabajadores, para la defensa de sus intereses económicos exclusivamente.",
+        "isCorrect": false,
+        "reason": "Falsa. El texto dice 'sus intereses' sin el calificativo 'económicos'. Añadir 'exclusivamente' o 'económicos' restringe un precepto que el constituyente redactó en términos amplios."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-08",
+    "topic": "Artículo 28.2 CE - Servicios esenciales",
+    "statement": "La ley que regule el ejercicio del derecho de huelga, según el art. 28.2 CE, establecerá las garantías precisas para asegurar:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El mantenimiento de los servicios esenciales de la comunidad.",
+        "isCorrect": true,
+        "reason": "Correcta y literal. Es la frase que más se pregunta en exámenes reales: 'el mantenimiento de los servicios esenciales de la comunidad'. No es 'servicios públicos', ni 'servicios mínimos', ni 'orden público'. Memoriza la fórmula exacta."
+      },
+      {
+        "id": "b",
+        "text": "El mantenimiento de los servicios mínimos establecidos por el Gobierno.",
+        "isCorrect": false,
+        "reason": "Falsa. Los 'servicios mínimos' son el instrumento con el que se garantizan los servicios esenciales, pero el bien que la Constitución manda asegurar son los 'servicios esenciales de la comunidad'. El tribunal cambia el fin por el medio."
+      },
+      {
+        "id": "c",
+        "text": "El mantenimiento del orden público y la seguridad ciudadana.",
+        "isCorrect": false,
+        "reason": "Falsa. El orden público y la seguridad ciudadana son fines del art. 104 CE para las Fuerzas y Cuerpos de Seguridad, no la garantía del art. 28.2. Es un distractor plausible porque suena a huelga."
+      },
+      {
+        "id": "d",
+        "text": "La continuidad de los servicios públicos esenciales del Estado.",
+        "isCorrect": false,
+        "reason": "Falsa por dos palabras: la Constitución dice 'servicios esenciales de la comunidad', no 'servicios públicos esenciales del Estado'. La comunidad es más amplia que el Estado y los servicios esenciales no son solo los públicos."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-09",
+    "topic": "Comparación - Art. 28 vs Art. 37 CE",
+    "statement": "¿Cuál de las siguientes afirmaciones distingue correctamente el art. 28 CE del art. 37 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 28 está en la Sección 1ª y tiene recurso de amparo; el art. 37 está en la Sección 2ª y no lo tiene.",
+        "isCorrect": true,
+        "reason": "Correcta. Esta es la diferencia estructural que el tribunal más valora. Art. 28: Sección 1ª (14-29), amparo + ley orgánica + procedimiento preferente y sumario. Art. 37: Sección 2ª (30-38), protección ordinaria del art. 53.3, sin amparo. Por eso el 28 y el 37 nunca deben confundirse aunque ambos hablen de sindicatos y conflicto."
+      },
+      {
+        "id": "b",
+        "text": "Ambos están en la Sección 1ª y ambos tienen recurso de amparo.",
+        "isCorrect": false,
+        "reason": "Falsa. Solo el 28 está en la Sección 1ª. El 37 está en la Sección 2ª. Esta opción es la que marca quien estudia de memoria el contenido sin la ubicación."
+      },
+      {
+        "id": "c",
+        "text": "El art. 28 regula la negociación colectiva y el art. 37 regula la libertad sindical.",
+        "isCorrect": false,
+        "reason": "Falsa e invertida. Es al revés: 28 = libertad sindical + huelga; 37 = negociación colectiva (37.1) + medidas de conflicto colectivo (37.2). Invertirlos es un fallo de concepto, no de literalidad."
+      },
+      {
+        "id": "d",
+        "text": "El art. 28 regula el conflicto colectivo y el art. 37 regula la huelga.",
+        "isCorrect": false,
+        "reason": "Falsa e invertida. La huelga es 28.2 y el conflicto colectivo genérico (trabajadores y empresarios) es 37.2. Si te preguntan '¿dónde está la huelga?', la respuesta siempre es 28.2, nunca 37.2."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-10",
+    "topic": "Desarrollo legislativo - LO 11/1985 y RDLRT 17/1977",
+    "statement": "¿Qué norma desarrolla la libertad sindical reconocida en el art. 28.1 CE y qué norma regula todavía en gran parte el ejercicio del derecho de huelga del art. 28.2 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Libertad sindical: Ley Orgánica 11/1985, de Libertad Sindical (LOLS). Huelga: Real Decreto-ley 17/1977, sobre Relaciones de Trabajo (RDLRT).",
+        "isCorrect": true,
+        "reason": "Correcta. La LOLS es la ley orgánica que desarrolla el 28.1, como exige el art. 81.1 CE. Para la huelga no existe una ley orgánica posterior de desarrollo, por lo que sigue aplicándose en gran parte el RDLRT 17/1977, norma preconstitucional. Esta asimetría es justo lo que pregunta el tribunal: muchos creen que hay una 'Ley Orgánica de Huelga' y no la hay."
+      },
+      {
+        "id": "b",
+        "text": "Libertad sindical: Estatuto de los Trabajadores. Huelga: Ley Orgánica 11/1985.",
+        "isCorrect": false,
+        "reason": "Falsa e invertida. El Estatuto de los Trabajadores regula relaciones laborales, no desarrolla la libertad sindical como derecho fundamental. Y la LOLS desarrolla la sindicación, no la huelga."
+      },
+      {
+        "id": "c",
+        "text": "Libertad sindical: EBEP. Huelga: Estatuto de los Trabajadores.",
+        "isCorrect": false,
+        "reason": "Falsa. El EBEP (RDLeg. 5/2015) concreta el derecho para los empleados públicos, pero no es la ley orgánica general de desarrollo del 28.1. El Estatuto de los Trabajadores tampoco es la norma general de la huelga."
+      },
+      {
+        "id": "d",
+        "text": "Libertad sindical: Ley Orgánica 2/1986, de Fuerzas y Cuerpos de Seguridad. Huelga: Ley 9/1987, de órganos de representación.",
+        "isCorrect": false,
+        "reason": "Falsa. Son normas sectoriales: la LO 2/1986 regula policía y la Ley 9/1987 (hoy derogada e integrada en el EBEP) regulaba representación de funcionarios. Ninguna es la ley general de desarrollo del 28. El tribunal usa normas sectoriales reales como distractores."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-11",
+    "topic": "Comparación - EBEP y empleados públicos",
+    "statement": "En relación con los empleados públicos, el art. 15 del Texto Refundido del EBEP (RDLeg. 5/2015) reconoce:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El derecho a la libertad sindical y el derecho a la huelga, con la garantía del mantenimiento de los servicios esenciales de la comunidad.",
+        "isCorrect": true,
+        "reason": "Correcta. El EBEP es la concreción del 'regulará las peculiaridades' del art. 28.1 CE para los funcionarios. Reconoce ambos derechos y reproduce la garantía del 28.2: servicios esenciales. Por eso en GSI te pueden preguntar si los funcionarios tienen huelga: sí, con peculiaridades y servicios esenciales, no están excluidos."
+      },
+      {
+        "id": "b",
+        "text": "Solo el derecho a la libertad sindical, quedando excluido el derecho de huelga para los funcionarios.",
+        "isCorrect": false,
+        "reason": "Falsa. Es la trampa más común sobre funcionarios. Ni la Constitución ni el EBEP excluyen a los funcionarios de la huelga. Lo que hacen es regular peculiaridades y garantizar servicios esenciales."
+      },
+      {
+        "id": "c",
+        "text": "El derecho a la negociación colectiva como sustituto de la huelga.",
+        "isCorrect": false,
+        "reason": "Falsa. La negociación colectiva es un derecho distinto (art. 37.1 CE y art. 31 EBEP), no un sustituto de la huelga. Un funcionario tiene ambos: negociación colectiva y huelga, cada uno con su régimen."
+      },
+      {
+        "id": "d",
+        "text": "El derecho de huelga sin ninguna limitación, por ser un derecho fundamental.",
+        "isCorrect": false,
+        "reason": "Falsa. Ningún derecho fundamental es ilimitado. La propia Constitución prevé en el 28.2 la garantía de los servicios esenciales, y el EBEP la concreta. Decir 'sin limitación' ignora el propio texto del 28.2."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce28-12",
+    "topic": "Artículo 28 CE - Suspensión y garantía",
+    "statement": "Respecto a la suspensión del derecho reconocido en el art. 28 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Puede suspenderse en los estados de excepción y de sitio, conforme al art. 55.1 CE y la LO 4/1981.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 55.1 CE permite suspender, entre otros, el art. 28 en los estados de excepción y sitio, con las garantías de la LO 4/1981. No puede suspenderse en estado de alarma. Esta es una pregunta de relación 28 + 55 + 116 que cae mucho en GSI."
+      },
+      {
+        "id": "b",
+        "text": "Puede suspenderse en el estado de alarma, pero no en el de excepción.",
+        "isCorrect": false,
+        "reason": "Falsa e invertida. En alarma no se suspenden derechos del Capítulo II, solo se limitan la circulación o se pueden requisar bienes, entre otras medidas. La suspensión del 28 es para excepción y sitio, no para alarma."
+      },
+      {
+        "id": "c",
+        "text": "No puede suspenderse en ningún caso, por ser un derecho fundamental de la Sección 1ª.",
+        "isCorrect": false,
+        "reason": "Falsa. La Sección 1ª tiene protección reforzada, pero no es intocable. El art. 55 CE prevé expresamente su suspensión en excepción y sitio. Confundir 'protección reforzada' con 'insuspendible' es un error de concepto."
+      },
+      {
+        "id": "d",
+        "text": "Solo puede suspenderse de forma individual, conforme al art. 55.2 CE, para bandas armadas y terrorismo.",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 55.2 CE prevé la suspensión individual para determinados delitos (bandas armadas, terrorismo) y afecta a los arts. 17.2, 18.2, 18.3 y 19, entre otros, pero no al art. 28. El 28 se suspende de forma general en excepción y sitio (55.1), no individual (55.2)."
+      }
+    ]
+  }
+]

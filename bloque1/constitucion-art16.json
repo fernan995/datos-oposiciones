@@ -1,0 +1,436 @@
+[
+  {
+    "id": "gsi-ce-16-001",
+    "topic": "Artículo 16 CE - 16.1 Verbo exacto",
+    "statement": "Según el artículo 16.1 de la Constitución Española, la libertad ideológica, religiosa y de culto:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Se reconoce a los individuos y a las comunidades",
+        "isCorrect": false,
+        "reason": "Trampa de verbo. El art. 16.1 CE dice literalmente 'Se garantiza', no 'Se reconoce'. En otros preceptos la CE sí usa 'se reconoce' (por ejemplo, art. 20 o art. 28), por eso el tribunal cambia el verbo para comprobar si conoces el texto literal."
+      },
+      {
+        "id": "b",
+        "text": "Se garantiza a los individuos y a las comunidades",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 16.1 CE: 'Se garantiza la libertad ideológica, religiosa y de culto de los individuos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley'."
+      },
+      {
+        "id": "c",
+        "text": "Se garantiza solo a los individuos, no a las comunidades",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 16.1 CE garantiza la libertad tanto a los individuos como a las comunidades. Omitir a las comunidades es una distorsión frecuente en los distractores."
+      },
+      {
+        "id": "d",
+        "text": "Se protege únicamente en su ejercicio individual",
+        "isCorrect": false,
+        "reason": "Falsa e incompleta. La CE protege la dimensión individual y la colectiva/comunitaria. Además, el verbo exacto del precepto es 'garantiza', no 'protege'."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-002",
+    "topic": "Artículo 16 CE - 16.1 Única limitación",
+    "statement": "Según el artículo 16.1 CE, ¿cuál es la única limitación prevista para las manifestaciones de la libertad ideológica, religiosa y de culto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La necesaria para el mantenimiento del orden público protegido por la ley",
+        "isCorrect": true,
+        "reason": "Correcta. Es el texto literal del art. 16.1 CE. La limitación recae solo sobre las manifestaciones, no sobre la libertad en sí misma, y exige que el orden público esté protegido por la ley."
+      },
+      {
+        "id": "b",
+        "text": "La necesaria para el mantenimiento de la seguridad ciudadana",
+        "isCorrect": false,
+        "reason": "Trampa de concepto parecido. 'Seguridad ciudadana' no es el término del art. 16.1 CE. El concepto constitucional es 'orden público protegido por la ley'. En test, la opción parecida pero no literal suele ser la distractora."
+      },
+      {
+        "id": "c",
+        "text": "Ninguna, se ejercen sin limitación alguna",
+        "isCorrect": false,
+        "reason": "Falsa. El propio art. 16.1 CE establece 'sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley'. Decir 'sin limitación alguna' contradice el texto."
+      },
+      {
+        "id": "d",
+        "text": "La establecida por los poderes públicos en cada caso",
+        "isCorrect": false,
+        "reason": "Falsa. La limitación no es discrecional ni casuística. Debe ser la necesaria para el orden público y estar protegida por la ley, lo que implica reserva legal y proporcionalidad."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-003",
+    "topic": "Artículo 16 CE - 16.2 No declarar",
+    "statement": "Según el artículo 16.2 CE, nadie podrá ser obligado a declarar sobre su:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ideología, religión o creencias",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 16.2 CE. Son exactamente tres objetos: ideología, religión y creencias. Es la formulación que debes memorizar."
+      },
+      {
+        "id": "b",
+        "text": "Ideología, religión, creencias o culto",
+        "isCorrect": false,
+        "reason": "Trampa clásica. 'Culto' aparece en el art. 16.1 CE (libertad ideológica, religiosa y de culto), pero NO aparece en el art. 16.2 CE. Si ves 'culto' en una pregunta del 16.2, es falsa."
+      },
+      {
+        "id": "c",
+        "text": "Religión o creencias, pero no sobre ideología",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 16.2 CE incluye expresamente la ideología. Omitirla es una de las formas habituales de hacer fallar al opositor que solo asocia este artículo con la religión."
+      },
+      {
+        "id": "d",
+        "text": "Ideología o religión, salvo requerimiento judicial",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 16.2 CE no prevé excepción por requerimiento judicial. Dice de forma categórica: 'Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias'."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-004",
+    "topic": "Artículo 16 CE - 16.3 Aconfesionalidad",
+    "statement": "Según el artículo 16.3 CE, respecto a las confesiones religiosas:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ninguna confesión tendrá carácter estatal",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del inicio del art. 16.3 CE. Esta es la formulación de la aconfesionalidad del Estado español."
+      },
+      {
+        "id": "b",
+        "text": "España es un Estado laico que no cooperará con ninguna confesión",
+        "isCorrect": false,
+        "reason": "Trampa terminológica y de contenido. La CE no usa la palabra 'laico' en el art. 16.3, usa 'ninguna confesión tendrá carácter estatal' (aconfesionalidad). Además, el mismo apartado obliga a mantener relaciones de cooperación, por lo que 'no cooperará' es falso."
+      },
+      {
+        "id": "c",
+        "text": "La Iglesia Católica tendrá carácter estatal",
+        "isCorrect": false,
+        "reason": "Falsa. Que el art. 16.3 CE mencione expresamente a la Iglesia Católica para la cooperación no le otorga carácter estatal. Ninguna confesión lo tendrá."
+      },
+      {
+        "id": "d",
+        "text": "Los poderes públicos ignorarán las creencias religiosas de la sociedad española",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 16.3 CE dice lo contrario: 'Los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad española y mantendrán las consiguientes relaciones de cooperación'."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-005",
+    "topic": "Artículo 16 CE - 16.3 Cooperación",
+    "statement": "Según el artículo 16.3 CE, los poderes públicos mantendrán relaciones de cooperación con:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La Iglesia Católica y las demás confesiones",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal: 'mantendrán las consiguientes relaciones de cooperación con la Iglesia Católica y las demás confesiones'. La mención expresa a la Iglesia Católica es un dato que el tribunal pregunta mucho."
+      },
+      {
+        "id": "b",
+        "text": "Únicamente con la Iglesia Católica",
+        "isCorrect": false,
+        "reason": "Falsa e incompleta. La cooperación es con la Iglesia Católica 'y las demás confesiones'. Limitarla a la Iglesia Católica es una trampa habitual."
+      },
+      {
+        "id": "c",
+        "text": "Únicamente con las confesiones con notorio arraigo",
+        "isCorrect": false,
+        "reason": "Falsa en el contexto del art. 16.3 CE. El 'notorio arraigo' es un concepto de la Ley Orgánica 7/1980 de Libertad Religiosa para los acuerdos de cooperación, pero el art. 16.3 CE habla de forma general de 'las demás confesiones'."
+      },
+      {
+        "id": "d",
+        "text": "Con ninguna confesión, por ser España un Estado aconfesional",
+        "isCorrect": false,
+        "reason": "Falsa. Aconfesional no significa no cooperar. El modelo español del art. 16.3 CE es aconfesionalidad + cooperación, no laicismo de separación estricta."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-006",
+    "topic": "Artículo 16 CE - Ubicación sistemática",
+    "statement": "El artículo 16 CE se encuentra en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Título I, Capítulo II, Sección 1ª: De los derechos fundamentales y de las libertades públicas",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 16 CE está en el Título I ('De los derechos y deberes fundamentales'), Capítulo II ('Derechos y libertades'), Sección 1ª (arts. 15 a 29), que es la de los derechos fundamentales y libertades públicas."
+      },
+      {
+        "id": "b",
+        "text": "Título I, Capítulo II, Sección 2ª: De los derechos y deberes de los ciudadanos",
+        "isCorrect": false,
+        "reason": "Falsa. La Sección 2ª comprende los arts. 30 a 38 (derechos y deberes de los ciudadanos). El art. 16 CE está en la Sección 1ª, que tiene protección reforzada."
+      },
+      {
+        "id": "c",
+        "text": "Título Preliminar de la Constitución",
+        "isCorrect": false,
+        "reason": "Falsa. El Título Preliminar es de los arts. 1 a 9 CE. El art. 16 CE ya está dentro del Título I."
+      },
+      {
+        "id": "d",
+        "text": "Título I, Capítulo III: De los principios rectores de la política social y económica",
+        "isCorrect": false,
+        "reason": "Falsa. El Capítulo III del Título I son los arts. 39 a 52 CE (principios rectores), con un nivel de protección distinto y sin recurso de amparo directo como el de la Sección 1ª."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-007",
+    "topic": "Artículo 16 CE - Protección reforzada",
+    "statement": "Por estar en la Sección 1ª del Capítulo II del Título I, el derecho del art. 16 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Se tutela mediante recurso de amparo ante el Tribunal Constitucional",
+        "isCorrect": true,
+        "reason": "Correcta. Conforme al art. 53.2 CE, los derechos de la Sección 1ª (arts. 15 a 29) pueden ser tutelados mediante recurso de amparo ante el Tribunal Constitucional, además del recurso ante los tribunales ordinarios por un procedimiento preferente y sumario."
+      },
+      {
+        "id": "b",
+        "text": "Solo puede ser regulado por ley ordinaria",
+        "isCorrect": false,
+        "reason": "Falsa. Por el art. 81 CE, el desarrollo de los derechos fundamentales y libertades públicas está reservado a ley orgánica. Por eso la libertad religiosa se desarrolla por la Ley Orgánica 7/1980."
+      },
+      {
+        "id": "c",
+        "text": "Se reforma por el procedimiento ordinario del art. 167 CE",
+        "isCorrect": false,
+        "reason": "Falsa. La Sección 1ª está incluida en el procedimiento agravado de reforma del art. 168 CE. La reforma del art. 16 CE exigiría disolución de Cortes, nuevas elecciones y mayorías reforzadas, no el procedimiento ordinario del art. 167 CE."
+      },
+      {
+        "id": "d",
+        "text": "No vincula a los poderes públicos",
+        "isCorrect": false,
+        "reason": "Falsa. Conforme al art. 53.1 CE, los derechos de la Sección 1ª vinculan a todos los poderes públicos y solo por ley, que en todo caso deberá respetar su contenido esencial, podrá regularse su ejercicio."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-008",
+    "topic": "Comparación - LO 7/1980 Libertad Religiosa",
+    "statement": "¿Qué norma desarrolla la libertad religiosa garantizada en el art. 16 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ley Orgánica 7/1980, de 5 de julio, de Libertad Religiosa",
+        "isCorrect": true,
+        "reason": "Correcta. La LO 7/1980 es la ley orgánica que desarrolla el art. 16 CE, conforme a la reserva de ley orgánica del art. 81 CE. Regula el ejercicio, los lugares de culto y el Registro de Entidades Religiosas."
+      },
+      {
+        "id": "b",
+        "text": "Ley 39/2015, del Procedimiento Administrativo Común",
+        "isCorrect": false,
+        "reason": "Falsa. La Ley 39/2015 regula el procedimiento administrativo común. No es la norma de desarrollo del art. 16 CE, aunque en GSI se estudia mucho y por eso se usa como distractora."
+      },
+      {
+        "id": "c",
+        "text": "Ley Orgánica 4/1981, de los estados de alarma, excepción y sitio",
+        "isCorrect": false,
+        "reason": "Falsa. La LO 4/1981 regula los estados excepcionales y sí tiene un art. 16, pero no desarrolla la libertad religiosa. Es la trampa por homonimia de número de artículo que más confunde."
+      },
+      {
+        "id": "d",
+        "text": "Ley Orgánica 3/2018, de Protección de Datos Personales",
+        "isCorrect": false,
+        "reason": "Falsa en este contexto. La LOPDGDD sí tiene relación con el art. 16.2 CE porque la religión es categoría especial de datos, pero la norma que desarrolla la libertad religiosa es la LO 7/1980, no la LOPDGDD."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-009",
+    "topic": "Trampa - Art. 16 LO 4/1981 vs Art. 16 CE",
+    "statement": "En estado de excepción, según el artículo 16.1 de la Ley Orgánica 4/1981, el plazo máximo de detención preventiva es de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "72 horas, como establece el art. 17.2 CE para la detención ordinaria",
+        "isCorrect": false,
+        "reason": "Trampa de norma. El plazo de 72 horas es el del art. 17.2 CE para la detención preventiva ordinaria. Pero la pregunta cita expresamente el art. 16.1 de la LO 4/1981, que es otra norma y otro régimen excepcional."
+      },
+      {
+        "id": "b",
+        "text": "10 días",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 16.1 de la LO 4/1981 permite que en estado de excepción la autoridad gubernativa detenga a cualquier persona si lo considera necesario para la conservación del orden público, con un plazo máximo de 10 días. Es la trampa clásica: ver 'artículo 16.1' y pensar en la CE."
+      },
+      {
+        "id": "c",
+        "text": "5 días, como en el estado de alarma",
+        "isCorrect": false,
+        "reason": "Falsa. El plazo de 10 días es específico del estado de excepción según el art. 16.1 LO 4/1981. No hay que confundirlo con otros plazos de otros estados excepcionales."
+      },
+      {
+        "id": "d",
+        "text": "No existe detención preventiva en estado de excepción",
+        "isCorrect": false,
+        "reason": "Falsa. La LO 4/1981 sí prevé esta medida excepcional en su art. 16. Por eso el tribunal la usa para comprobar si el opositor distingue la CE de la LO 4/1981."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-010",
+    "topic": "Comparación - Art. 14 CE Igualdad",
+    "statement": "¿Cuál es la diferencia clave entre el art. 16 CE y el art. 14 CE en materia religiosa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 16 garantiza la libertad religiosa; el art. 14 prohíbe la discriminación por religión",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 16 CE garantiza la libertad ideológica, religiosa y de culto (poder creer y practicar). El art. 14 CE establece la igualdad ante la ley y prohíbe la discriminación por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición personal o social."
+      },
+      {
+        "id": "b",
+        "text": "El art. 16 prohíbe discriminar y el art. 14 garantiza la libertad de culto",
+        "isCorrect": false,
+        "reason": "Falsa por intercambio. Es justo al revés: el 16 es la libertad, el 14 es la igualdad/no discriminación. El tribunal invierte los contenidos para comprobar si los distingues."
+      },
+      {
+        "id": "c",
+        "text": "Ambos garantizan exactamente lo mismo",
+        "isCorrect": false,
+        "reason": "Falsa. Aunque están relacionados y ambos están en la Sección 1ª, tienen contenido distinto: libertad (16) vs igualdad (14). En test, 'ambos dicen lo mismo' casi nunca es correcta."
+      },
+      {
+        "id": "d",
+        "text": "El art. 14 solo se aplica a españoles y el art. 16 a extranjeros",
+        "isCorrect": false,
+        "reason": "Falsa. Esta distinción no es la que separa a ambos artículos. La diferencia es de contenido (libertad vs igualdad), no de destinatarios."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-011",
+    "topic": "Comparación - Art. 20 CE Libertad de expresión",
+    "statement": "¿Cómo se distingue el art. 16 CE del art. 20 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 16 protege creer y practicar; el art. 20 protege expresar y difundir pensamientos, ideas y opiniones",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 16 CE es la libertad ideológica, religiosa y de culto (dimensión interna de creer y dimensión externa de practicar). El art. 20 CE es la libertad de expresión, de producción literaria, artística, científica, de cátedra y de información. Creer no es lo mismo que expresar."
+      },
+      {
+        "id": "b",
+        "text": "El art. 16 protege expresar y el art. 20 protege creer",
+        "isCorrect": false,
+        "reason": "Falsa por inversión. Es justo al revés. El tribunal suele invertir 16 y 20 porque ambos hablan de ideología/pensamiento."
+      },
+      {
+        "id": "c",
+        "text": "El art. 20 no tiene límites y el art. 16 sí",
+        "isCorrect": false,
+        "reason": "Falsa. Ambos tienen límites. El art. 20.4 CE establece que estas libertades tienen su límite en el respeto a los derechos reconocidos en el Título I, en los preceptos de las leyes que lo desarrollan y, especialmente, en el derecho al honor, a la intimidad, a la propia imagen y a la protección de la juventud y de la infancia."
+      },
+      {
+        "id": "d",
+        "text": "El art. 16 solo protege la religión y el art. 20 solo la ideología",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 16 CE protege ideología, religión y culto. El art. 20 CE protege la expresión de pensamientos, ideas y opiniones, sin limitarse a la ideología."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-012",
+    "topic": "Comparación - Art. 27 CE Educación",
+    "statement": "¿Qué relación tiene el art. 16 CE con el art. 27.3 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 27.3 CE concreta el art. 16 CE en educación: los poderes públicos garantizan el derecho de los padres a que sus hijos reciban la formación religiosa y moral acorde con sus convicciones",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 27.3 CE es la proyección del art. 16 CE en el ámbito educativo. El derecho a la libertad religiosa de los padres se concreta en poder elegir la formación religiosa y moral de sus hijos."
+      },
+      {
+        "id": "b",
+        "text": "Ninguna, el art. 27 CE no tiene nada que ver con la religión",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 27.3 CE menciona expresamente la formación religiosa y moral. Es uno de los cruces más preguntados entre artículos."
+      },
+      {
+        "id": "c",
+        "text": "El art. 27.3 CE obliga a los padres a elegir religión para sus hijos",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 27.3 CE garantiza un derecho de los padres, no una obligación. Garantizar el derecho a elegir no es obligar a elegir."
+      },
+      {
+        "id": "d",
+        "text": "El art. 27.3 CE solo se aplica a centros públicos",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 27.3 CE no hace esa distinción en su texto. La trampa es añadir una limitación que la CE no establece."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-013",
+    "topic": "Comparación - Art. 24 CE y Art. 17 CE",
+    "statement": "El art. 16.2 CE ('nadie podrá ser obligado a declarar sobre su ideología, religión o creencias') NO debe confundirse con:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 24.2 CE: derecho a no declarar contra sí mismo y a no confesarse culpable",
+        "isCorrect": true,
+        "reason": "Correcta como distractor a distinguir. El art. 16.2 CE protege no tener que declarar sobre creencias/ideología. El art. 24.2 CE, en el ámbito del proceso, protege el derecho a no declarar contra sí mismo, a no confesarse culpable y a la presunción de inocencia. Son garantías distintas, aunque ambas empiecen por 'no declarar'."
+      },
+      {
+        "id": "b",
+        "text": "La libertad de culto del art. 16.1 CE",
+        "isCorrect": false,
+        "reason": "Esta opción es del mismo artículo, no es la confusión que busca la pregunta. La confusión típica en examen es con el 24.2 CE (proceso) y con el 17.3 CE (detenido y asistencia letrada)."
+      },
+      {
+        "id": "c",
+        "text": "El art. 18 CE: derecho al honor, intimidad y propia imagen",
+        "isCorrect": false,
+        "reason": "Aunque el art. 18 CE está relacionado con la intimidad, la confusión más rentable en test es con el art. 24.2 CE, porque ambos usan la expresión 'no declarar'. El 18 CE no usa esa fórmula."
+      },
+      {
+        "id": "d",
+        "text": "El art. 53.2 CE: recurso de amparo",
+        "isCorrect": false,
+        "reason": "Falsa como confusión. El art. 53.2 CE regula la tutela de los derechos de la Sección 1ª, incluido el 16 CE, pero no es un derecho a no declarar. No es la norma con la que se confunde el 16.2 CE."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-16-014",
+    "topic": "Comparación GSI - RGPD y LOPDGDD",
+    "statement": "Desde la perspectiva de un Gestor de Sistemas e Informática, ¿qué consecuencia tiene el art. 16.2 CE en materia de datos personales?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La ideología, religión y creencias son categorías especiales de datos, con tratamiento prohibido salvo excepciones tasadas (art. 9 RGPD y art. 9 LOPDGDD)",
+        "isCorrect": true,
+        "reason": "Correcta. Es el cruce clave para GSI. El art. 16.2 CE (nadie puede ser obligado a declarar sobre ideología, religión o creencias) se proyecta en el RGPD: los datos que revelen ideología, religión o creencias son categorías especiales (art. 9 RGPD). Su tratamiento está prohibido salvo las excepciones tasadas del art. 9.2 RGPD y la regulación de la LOPDGDD."
+      },
+      {
+        "id": "b",
+        "text": "Se pueden tratar libremente porque son datos identificativos ordinarios",
+        "isCorrect": false,
+        "reason": "Falsa y peligrosa. No son datos ordinarios. Son categorías especiales con protección reforzada. Tratarlos como datos ordinarios sería una infracción grave en protección de datos."
+      },
+      {
+        "id": "c",
+        "text": "Solo la religión es categoría especial; la ideología no lo es",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 9.1 RGPD incluye tanto las opiniones políticas (ideología) como las creencias religiosas o filosóficas. Ambas están en la lista de categorías especiales."
+      },
+      {
+        "id": "d",
+        "text": "El art. 16 CE impide crear cualquier base de datos en la Administración",
+        "isCorrect": false,
+        "reason": "Falsa por exageración. El art. 16 CE no prohíbe toda base de datos. Prohíbe obligar a declarar sobre creencias y, en protección de datos, prohíbe tratar categorías especiales salvo excepciones tasadas y con garantías. No es una prohibición absoluta de bases de datos."
+      }
+    ]
+  }
+]

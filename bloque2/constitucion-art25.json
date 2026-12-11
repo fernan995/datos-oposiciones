@@ -1,0 +1,374 @@
+[
+  {
+    "id": "art25-01",
+    "topic": "Artículo 25 CE - Principio de legalidad penal y sancionadora (25.1)",
+    "statement": "Según el artículo 25.1 CE, nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delito, falta o infracción administrativa, según la legislación vigente en aquel momento.",
+        "isCorrect": true,
+        "reason": "Reproducción literal del art. 25.1 CE. Aunque la LO 1/2015 suprimió las faltas del Código Penal, la Constitución no se reformó y el texto sigue diciendo 'delito, falta o infracción administrativa'. En el test no hay que 'actualizar' la Constitución."
+      },
+      {
+        "id": "b",
+        "text": "Delito o infracción administrativa, según la legislación vigente en el momento del juicio.",
+        "isCorrect": false,
+        "reason": "Doble trampa: omite 'falta', que sí está en el texto constitucional, y cambia el momento relevante. El art. 25.1 exige la legislación vigente 'en el momento de producirse' la acción u omisión, no en el momento del juicio."
+      },
+      {
+        "id": "c",
+        "text": "Delito grave o infracción muy grave, según la legislación vigente en aquel momento.",
+        "isCorrect": false,
+        "reason": "El art. 25.1 no gradúa por gravedad. Cubre cualquier delito, falta o infracción administrativa. La graduación grave / muy grave es propia de la tipificación administrativa (Ley 40/2015), no del texto constitucional."
+      },
+      {
+        "id": "d",
+        "text": "Delito, falta o infracción administrativa, según la jurisprudencia vigente en aquel momento.",
+        "isCorrect": false,
+        "reason": "El art. 25.1 remite a la 'legislación vigente', no a la jurisprudencia. La legalidad penal exige ley previa: la jurisprudencia interpreta la ley, pero no puede crear el delito ni la infracción."
+      }
+    ]
+  },
+  {
+    "id": "art25-02",
+    "topic": "Artículo 25 CE - Irretroactividad y momento de valoración",
+    "statement": "Una conducta se realizó en enero, cuando no era infracción. En marzo entra en vigor una ley que la tipifica como infracción administrativa. Según el art. 25.1 CE, ¿puede sancionarse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, porque en el momento de producirse no constituía infracción según la legislación vigente entonces.",
+        "isCorrect": true,
+        "reason": "Aplicación directa del art. 25.1 CE y del principio de irretroactividad de la norma sancionadora desfavorable (art. 9.3 CE). El momento decisivo es el de la comisión del hecho, no el de la entrada en vigor de la nueva ley ni el del inicio del procedimiento."
+      },
+      {
+        "id": "b",
+        "text": "Sí, si el procedimiento sancionador se inicia después de la entrada en vigor de la nueva ley.",
+        "isCorrect": false,
+        "reason": "El inicio del procedimiento no subsana la falta de tipicidad en el momento del hecho. Admitirlo sería aplicar retroactivamente una norma sancionadora desfavorable, prohibido por el art. 25.1 CE y el art. 9.3 CE."
+      },
+      {
+        "id": "c",
+        "text": "Sí, porque la Administración puede aplicar la ley más reciente por seguridad jurídica.",
+        "isCorrect": false,
+        "reason": "La seguridad jurídica (art. 9.3 CE) exige precisamente lo contrario: que el ciudadano pueda prever la consecuencia de su conducta con la ley vigente cuando actuó. Aplicar la ley posterior desfavorable vulnera la seguridad jurídica."
+      },
+      {
+        "id": "d",
+        "text": "No, salvo que la nueva ley sea una ley orgánica.",
+        "isCorrect": false,
+        "reason": "El rango de la norma posterior no cambia la regla. Una ley orgánica tampoco puede aplicarse retroactivamente en perjuicio del ciudadano en materia sancionadora. El rango es relevante para la reserva de ley, no para salvar la irretroactividad desfavorable."
+      }
+    ]
+  },
+  {
+    "id": "art25-03",
+    "topic": "Artículo 25 CE - Orientación de las penas (25.2)",
+    "statement": "Según el artículo 25.2 CE, las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La reeducación y reinserción social y no podrán consistir en trabajos forzados.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 25.2 CE. El orden es 'reeducación y reinserción social'. Además, la orientación se predica tanto de las penas privativas de libertad como de las medidas de seguridad."
+      },
+      {
+        "id": "b",
+        "text": "La retribución y la prevención general, y podrán consistir en trabajos forzados si lo establece la ley penitenciaria.",
+        "isCorrect": false,
+        "reason": "Confunde fines de la pena en la dogmática penal con el mandato constitucional. El art. 25.2 CE prohíbe de forma absoluta que consistan en trabajos forzados; ninguna ley penitenciaria puede autorizar lo que la Constitución prohíbe."
+      },
+      {
+        "id": "c",
+        "text": "La reinserción y reeducación social, exclusivamente en el caso de las penas de prisión.",
+        "isCorrect": false,
+        "reason": "Doble error: invierte el orden literal ('reeducación y reinserción') y restringe el ámbito. El art. 25.2 CE abarca penas privativas de libertad Y medidas de seguridad, no solo la pena de prisión."
+      },
+      {
+        "id": "d",
+        "text": "La rehabilitación y resocialización del condenado, sin mención a los trabajos forzados.",
+        "isCorrect": false,
+        "reason": "'Rehabilitación' y 'resocialización' son sinónimos aproximados, pero no son las palabras de la Constitución. En un test de literalidad, la opción correcta usa 'reeducación y reinserción social' y añade la prohibición de trabajos forzados."
+      }
+    ]
+  },
+  {
+    "id": "art25-04",
+    "topic": "Artículo 25 CE - Derechos del condenado a prisión (25.2)",
+    "statement": "El condenado a pena de prisión que la esté cumpliendo gozará de los derechos fundamentales de este Capítulo, a excepción de los que se vean expresamente limitados por:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El contenido del fallo condenatorio, el sentido de la pena y la ley penitenciaria.",
+        "isCorrect": true,
+        "reason": "Enumeración cerrada y literal del art. 25.2 CE. Son exactamente tres límites. Memorizar la tríada es clave: fallo, sentido de la pena y ley penitenciaria. Cualquier otro límite que aparezca en las opciones es distractor."
+      },
+      {
+        "id": "b",
+        "text": "El contenido del fallo condenatorio, el reglamento penitenciario y la decisión de la Administración penitenciaria.",
+        "isCorrect": false,
+        "reason": "Sustituye dos de los tres límites. La Constitución dice 'ley penitenciaria', no 'reglamento penitenciario', y no menciona la decisión administrativa como límite autónomo. La reserva de ley impide que un reglamento limite derechos fundamentales por sí solo."
+      },
+      {
+        "id": "c",
+        "text": "El sentido de la pena y la ley penitenciaria, sin referencia al fallo condenatorio.",
+        "isCorrect": false,
+        "reason": "Omite el primer límite. El fallo condenatorio es esencial: es la sentencia la que concreta qué derechos quedan limitados (por ejemplo, la libertad deambulatoria). Sin él, la enumeración queda incompleta y la opción es falsa en un test literal."
+      },
+      {
+        "id": "d",
+        "text": "La gravedad del delito, la conducta en prisión y la ley penitenciaria.",
+        "isCorrect": false,
+        "reason": "Introduce criterios materiales (gravedad, conducta) que no están en el art. 25.2 CE. Esos criterios pueden influir en la ejecución penitenciaria (grados, permisos), pero no son los tres límites constitucionales de los derechos fundamentales del condenado."
+      }
+    ]
+  },
+  {
+    "id": "art25-05",
+    "topic": "Artículo 25 CE - Derechos garantizados en todo caso al preso (25.2)",
+    "statement": "Según el art. 25.2 CE, en todo caso el condenado a pena de prisión tendrá derecho a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un trabajo remunerado y a los beneficios correspondientes de la Seguridad Social, así como al acceso a la cultura y al desarrollo integral de su personalidad.",
+        "isCorrect": true,
+        "reason": "Texto literal de la última frase del art. 25.2 CE. Es un derecho garantizado 'en todo caso', es decir, aunque operen los límites del fallo, el sentido de la pena y la ley penitenciaria. La trampa es olvidar alguno de los tres elementos: trabajo remunerado, Seguridad Social y cultura / desarrollo integral."
+      },
+      {
+        "id": "b",
+        "text": "Un trabajo remunerado, pero sin beneficios de la Seguridad Social, que se suspenden durante el cumplimiento.",
+        "isCorrect": false,
+        "reason": "El art. 25.2 CE une expresamente trabajo remunerado Y beneficios de la Seguridad Social. Separarlos es falsear el precepto. La Ley General Penitenciaria desarrolla este derecho, no lo recorta."
+      },
+      {
+        "id": "c",
+        "text": "A realizar trabajos forzados a cambio de una remuneración simbólica.",
+        "isCorrect": false,
+        "reason": "Contradice dos veces el art. 25.2 CE: primero, las penas no pueden consistir en trabajos forzados; segundo, el trabajo penitenciario debe ser remunerado, no simbólico. Esta opción mezcla la prohibición con el derecho y los invierte."
+      },
+      {
+        "id": "d",
+        "text": "Al acceso a la cultura, pero solo si su conducta en prisión es favorable.",
+        "isCorrect": false,
+        "reason": "El art. 25.2 CE dice 'en todo caso', sin condicionar al buen comportamiento. La conducta puede condicionar beneficios penitenciarios (permisos, tercer grado), pero no el derecho constitucional al acceso a la cultura y al desarrollo integral de la personalidad."
+      }
+    ]
+  },
+  {
+    "id": "art25-06",
+    "topic": "Artículo 25 CE - Prohibición a la Administración civil (25.3)",
+    "statement": "Según el artículo 25.3 CE, la Administración civil no podrá imponer sanciones que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Directa o subsidiariamente, impliquen privación de libertad.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 25.3 CE. Las dos palabras clave son 'civil' y 'directa o subsidiariamente'. No basta con que la sanción no sea directamente prisión: tampoco puede llevar a prisión de forma subsidiaria, por ejemplo por impago de una multa."
+      },
+      {
+        "id": "b",
+        "text": "Directamente impliquen privación de libertad, salvo que la privación sea subsidiaria por impago.",
+        "isCorrect": false,
+        "reason": "Es la trampa clásica. La Constitución prohíbe tanto la privación directa como la subsidiaria. Admitir la subsidiaria por impago vaciaría de contenido la garantía: convertiría una multa administrativa en prisión encubierta."
+      },
+      {
+        "id": "c",
+        "text": "Impliquen privación de libertad, salvo que lo autorice una ley orgánica.",
+        "isCorrect": false,
+        "reason": "El art. 25.3 CE es una prohibición absoluta para la Administración civil. Ni siquiera una ley orgánica puede habilitar a la Administración civil para imponer una sanción privativa de libertad; eso corresponde en exclusiva a los jueces y tribunales."
+      },
+      {
+        "id": "d",
+        "text": "La Administración en general no podrá imponer sanciones que impliquen privación de libertad.",
+        "isCorrect": false,
+        "reason": "Omite 'civil'. En el test literal, omitir 'civil' hace la opción incorrecta, porque el precepto delimita expresamente a la Administración civil y deja fuera el ámbito disciplinario militar, que tiene su propio régimen y jurisprudencia del Tribunal Constitucional."
+      }
+    ]
+  },
+  {
+    "id": "art25-07",
+    "topic": "Trampa GSI - Art. 25 CE vs. Art. 25 Ley 40/2015",
+    "statement": "Un enunciado de examen dice: 'Según el artículo 25 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público...'. ¿A qué principio se refiere?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Al principio de legalidad de la potestad sancionadora: solo se ejerce cuando ha sido expresamente reconocida por una norma con rango de ley.",
+        "isCorrect": true,
+        "reason": "El art. 25 de la Ley 40/2015 es el principio de legalidad de la potestad sancionadora. Exige reconocimiento expreso por norma con rango de ley, aplicación del procedimiento previsto y sujeción a la Ley 40/2015 y a la Ley 39/2015. Es la trampa de número duplicado más repetida en GSI."
+      },
+      {
+        "id": "b",
+        "text": "Al principio de legalidad penal del art. 25.1 CE: nadie puede ser condenado por hechos que no fueran delito en el momento de producirse.",
+        "isCorrect": false,
+        "reason": "Ese es el art. 25.1 CE, no el art. 25 de la Ley 40/2015. Si el enunciado cita la Ley 40/2015, la respuesta constitucional es incorrecta aunque sea verdadera en abstracto. El tribunal premia leer la norma citada, no solo el número."
+      },
+      {
+        "id": "c",
+        "text": "Al principio de irretroactividad de las normas sancionadoras no favorables.",
+        "isCorrect": false,
+        "reason": "La irretroactividad es el art. 26 de la Ley 40/2015, no el 25. La secuencia 25-26-27 (legalidad, irretroactividad, tipicidad) es una de las series que más preguntan. Confundir 25 con 26 es caer en la trampa de vecindad."
+      },
+      {
+        "id": "d",
+        "text": "Al principio de tipicidad: solo son infracciones las conductas definidas como tales por la ley.",
+        "isCorrect": false,
+        "reason": "La tipicidad es el art. 27 de la Ley 40/2015. El art. 25 es legalidad (quién y con qué habilitación puede sancionar); el 27 es tipicidad (qué conductas están definidas como infracción). No intercambiarlos."
+      }
+    ]
+  },
+  {
+    "id": "art25-08",
+    "topic": "Comparación - Art. 25 CE vs. Art. 9.3 CE",
+    "statement": "¿Cuál es la relación correcta entre el art. 9.3 CE y el art. 25.1 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 9.3 CE garantiza en general el principio de legalidad y la irretroactividad de las disposiciones sancionadoras no favorables; el art. 25.1 CE es su concreción en materia penal y sancionadora.",
+        "isCorrect": true,
+        "reason": "El art. 9.3 CE está en el Título Preliminar y es un principio general del ordenamiento. El art. 25.1 CE está en la Sección 1ª del Capítulo II del Título I y es un derecho fundamental. Por eso el 25.1 tiene amparo constitucional y el 9.3, por sí solo, no genera el mismo régimen de protección."
+      },
+      {
+        "id": "b",
+        "text": "Son idénticos: ambos garantizan lo mismo y tienen la misma protección constitucional.",
+        "isCorrect": false,
+        "reason": "No tienen la misma ubicación ni la misma protección. El art. 25 CE es derecho fundamental (Sección 1ª, Capítulo II, Título I, con recurso de amparo). El art. 9.3 CE es un principio constitucional del Título Preliminar, sin amparo directo como derecho fundamental."
+      },
+      {
+        "id": "c",
+        "text": "El art. 25.1 CE es el principio general y el art. 9.3 CE es su desarrollo penal.",
+        "isCorrect": false,
+        "reason": "Invierte la relación. El general es el 9.3 CE. El específico y reforzado en materia penal y sancionadora es el 25.1 CE. En el test, invertir general / específico es una de las trampas de jerarquía más habituales."
+      },
+      {
+        "id": "d",
+        "text": "El art. 9.3 CE solo se aplica a la Administración y el art. 25.1 CE solo a los jueces.",
+        "isCorrect": false,
+        "reason": "Ambos vinculan a todos los poderes públicos (art. 9.1 CE). El 25.1 CE cubre tanto la condena penal (jueces) como la sanción administrativa (Administración): dice 'condenado o sancionado'. Restringirlo a los jueces deja fuera la mitad del precepto."
+      }
+    ]
+  },
+  {
+    "id": "art25-09",
+    "topic": "Comparación - Art. 25 CE vs. Arts. 17, 24 y 15 CE",
+    "statement": "¿Qué regula cada precepto? Identifica la asociación correcta.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 17 CE: privación de libertad solo en los casos y forma previstos en la ley. Art. 24 CE: tutela judicial y presunción de inocencia. Art. 25 CE: qué se puede castigar, fin de la pena y prohibición de sanción privativa de libertad por la Administración civil.",
+        "isCorrect": true,
+        "reason": "Esta es la distinción que el tribunal usa para construir distractores. Art. 17 = libertad personal y detención. Art. 24 = garantías procesales. Art. 25 = garantía sustantiva (legalidad, fin de la pena) + límite sancionador administrativo. No mezclarlos."
+      },
+      {
+        "id": "b",
+        "text": "Art. 17 CE: fin de las penas. Art. 24 CE: prohibición de trabajos forzados. Art. 25 CE: derecho a la tutela judicial efectiva.",
+        "isCorrect": false,
+        "reason": "Desplaza todos los contenidos un artículo. El fin de las penas y la prohibición de trabajos forzados son del art. 25.2 CE. La tutela judicial efectiva es del art. 24.1 CE. El art. 17 CE no regula fines de la pena."
+      },
+      {
+        "id": "c",
+        "text": "Art. 15 CE y art. 25 CE regulan lo mismo: prohibición de penas inhumanas.",
+        "isCorrect": false,
+        "reason": "El art. 15 CE prohíbe tortura y penas inhumanas o degradantes y la pena de muerte. El art. 25 CE regula legalidad, orientación de la pena y derechos del preso. Son complementarios, no idénticos: el 15 limita el contenido de la pena; el 25 regula su finalidad y su base legal."
+      },
+      {
+        "id": "d",
+        "text": "Art. 24 CE: la Administración civil no puede imponer privación de libertad.",
+        "isCorrect": false,
+        "reason": "Esa prohibición es del art. 25.3 CE, no del 24 CE. El art. 24 CE regula el proceso (juez predeterminado, defensa, presunción de inocencia, no declarar contra sí mismo). Atribuirle el 25.3 es la trampa de vecindad entre artículos de la misma Sección."
+      }
+    ]
+  },
+  {
+    "id": "art25-10",
+    "topic": "Comparación - Art. 25 CE vs. Código Penal (arts. 1 y 2)",
+    "statement": "¿Qué añade el Código Penal respecto al art. 25.1 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desarrolla la legalidad penal (art. 1 CP) y establece la retroactividad de la ley penal más favorable y la irretroactividad de la desfavorable (art. 2 CP).",
+        "isCorrect": true,
+        "reason": "El art. 1 CP ('no será castigada ninguna acción ni omisión que no esté prevista como delito por ley anterior a su perpetración') desarrolla el 25.1 CE. El art. 2 CP añade el matiz que la CE no formula así en el 25.1: la ley posterior favorable sí se aplica retroactivamente, incluso a sentencias firmes en ciertos casos."
+      },
+      {
+        "id": "b",
+        "text": "Nada: el Código Penal repite literalmente el art. 25.1 CE sin añadir la ley más favorable.",
+        "isCorrect": false,
+        "reason": "El CP no es una copia. El art. 2 CP introduce la retroactividad de la ley favorable, que es clave en oposiciones: es la excepción a la irretroactividad. Si una opción dice que no hay excepción, es falsa."
+      },
+      {
+        "id": "c",
+        "text": "Establece que la ley penal desfavorable sí puede aplicarse retroactivamente si lo autoriza el juez.",
+        "isCorrect": false,
+        "reason": "Ningún juez puede autorizar la retroactividad desfavorable en materia penal. Lo prohíben el art. 25.1 CE, el art. 9.3 CE y el art. 2 CP. La autorización judicial no subsana una prohibición constitucional."
+      },
+      {
+        "id": "d",
+        "text": "Sustituye el art. 25.1 CE, que queda derogado por la LO 1/2015.",
+        "isCorrect": false,
+        "reason": "Una ley orgánica no puede derogar un precepto constitucional. La LO 1/2015 reformó el Código Penal (supresión de faltas), pero no la Constitución. El art. 25.1 CE sigue vigente con la palabra 'falta' incluida."
+      }
+    ]
+  },
+  {
+    "id": "art25-11",
+    "topic": "Comparación - Art. 25 CE vs. Ley 40/2015 (arts. 25-31)",
+    "statement": "En la Ley 40/2015, ¿qué principio corresponde a cada artículo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 25: legalidad. Art. 26: irretroactividad. Art. 27: tipicidad. Art. 28: responsabilidad. Art. 29: proporcionalidad. Art. 30: prescripción.",
+        "isCorrect": true,
+        "reason": "Serie completa que hay que memorizar en orden: 25 legalidad, 26 irretroactividad, 27 tipicidad, 28 responsabilidad, 29 proporcionalidad, 30 prescripción (y 31, prescripción en sentido amplio / continuación). Es una de las preguntas de serie numérica más rentables de GSI."
+      },
+      {
+        "id": "b",
+        "text": "Art. 25: tipicidad. Art. 26: legalidad. Art. 27: irretroactividad.",
+        "isCorrect": false,
+        "reason": "Desordena la serie. Legalidad es 25, irretroactividad 26, tipicidad 27. El tribunal suele permutar dos artículos contiguos para que la opción 'suene' bien. Hay que memorizar el orden, no solo los nombres."
+      },
+      {
+        "id": "c",
+        "text": "Art. 25: proporcionalidad. Art. 29: legalidad. Art. 30: tipicidad.",
+        "isCorrect": false,
+        "reason": "Proporcionalidad es el art. 29 Ley 40/2015, que además recoge que las sanciones administrativas en ningún caso pueden implicar privación de libertad, en desarrollo del art. 25.3 CE. Legalidad no es 29 ni tipicidad es 30."
+      },
+      {
+        "id": "d",
+        "text": "Art. 25: responsabilidad. Art. 28: legalidad. Art. 29: irretroactividad.",
+        "isCorrect": false,
+        "reason": "Responsabilidad es el art. 28 Ley 40/2015 (solo responden quienes resulten responsables, principio de culpabilidad administrativa). Legalidad es 25 e irretroactividad es 26. Esta opción desplaza toda la serie tres puestos."
+      }
+    ]
+  },
+  {
+    "id": "art25-12",
+    "topic": "Ubicación, garantía y suspensión - Art. 25 CE en el sistema",
+    "statement": "¿Dónde se ubica el art. 25 CE y qué protección tiene?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Título I, Capítulo II, Sección 1ª (derechos fundamentales y libertades públicas). Tiene reserva de ley orgánica, recurso de amparo y procedimiento preferente y sumario.",
+        "isCorrect": true,
+        "reason": "Ubicación exacta: Título I 'De los derechos y deberes fundamentales', Capítulo II 'Derechos y libertades', Sección 1ª 'De los derechos fundamentales y de las libertades públicas'. Por eso se aplica el art. 53.1 y 53.2 CE: ley orgánica, amparo y tutela preferente y sumaria."
+      },
+      {
+        "id": "b",
+        "text": "Título Preliminar, junto al art. 9.3 CE. Se protege solo por el recurso de inconstitucionalidad.",
+        "isCorrect": false,
+        "reason": "El Título Preliminar es arts. 1 a 9 CE. El art. 25 está en el Título I. Confundir la ubicación es perder la protección: el Título Preliminar no tiene amparo como derecho fundamental. El art. 9.3 CE sí está en el Título Preliminar, el 25 no."
+      },
+      {
+        "id": "c",
+        "text": "Título I, Capítulo III (principios rectores). Solo puede alegarse ante la jurisdicción ordinaria según lo dispongan las leyes.",
+        "isCorrect": false,
+        "reason": "El Capítulo III (arts. 39 a 52 CE) son principios rectores, con la protección débil del art. 53.3 CE. El art. 25 CE es Sección 1ª del Capítulo II, con protección reforzada. Esta opción confunde dos niveles de protección opuestos."
+      },
+      {
+        "id": "d",
+        "text": "Título I, Capítulo II, Sección 1ª, pero puede suspenderse en cualquier estado de alarma.",
+        "isCorrect": false,
+        "reason": "El art. 55 CE permite suspender ciertos derechos en estado de excepción y de sitio, no en estado de alarma, y además con el procedimiento y límites que establece. El art. 25 CE no es suspendible en alarma. La trampa es mezclar los tres estados (alarma, excepción, sitio) del art. 116 CE."
+      }
+    ]
+  }
+]

@@ -1,0 +1,374 @@
+[
+  {
+    "id": "art14-01",
+    "topic": "Artículo 14 CE - Texto literal",
+    "statement": "Según el artículo 14 de la Constitución Española, ¿cómo comienza literalmente su texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Todos son iguales ante la ley, sin que pueda prevalecer discriminación alguna...",
+        "isCorrect": false,
+        "reason": "Trampa de literalidad. El art. 14 no dice 'todos', dice 'Los españoles son iguales ante la ley'. Aunque el TC extiende la igualdad a los extranjeros vía art. 13 CE, en el test manda la literalidad del precepto."
+      },
+      {
+        "id": "b",
+        "text": "Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna...",
+        "isCorrect": true,
+        "reason": "Correcta. Es el inicio literal del art. 14 CE: 'Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social'."
+      },
+      {
+        "id": "c",
+        "text": "Todos los ciudadanos son iguales ante la ley, sin que deba prevalecer discriminación alguna...",
+        "isCorrect": false,
+        "reason": "Falsa por dos motivos: el sujeto es 'los españoles', no 'todos los ciudadanos', y el verbo es 'pueda prevalecer', no 'deba prevalecer'. En los test GSI cambian una sola palabra para invalidar la opción."
+      },
+      {
+        "id": "d",
+        "text": "Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión y opinión.",
+        "isCorrect": false,
+        "reason": "Incompleta y por tanto incorrecta. Falta la cláusula abierta final: 'o cualquier otra condición o circunstancia personal o social'. Sin esa cláusula, la lista parecería cerrada, y no lo es."
+      }
+    ]
+  },
+  {
+    "id": "art14-02",
+    "topic": "Artículo 14 CE - Causas de discriminación",
+    "statement": "¿Cuál de las siguientes causas de discriminación NO aparece mencionada expresamente en el artículo 14 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nacimiento",
+        "isCorrect": false,
+        "reason": "Sí aparece expresamente. Es la primera causa de la lista: nacimiento, raza, sexo, religión, opinión."
+      },
+      {
+        "id": "b",
+        "text": "Religión",
+        "isCorrect": false,
+        "reason": "Sí aparece expresamente en el art. 14 CE."
+      },
+      {
+        "id": "c",
+        "text": "Opinión",
+        "isCorrect": false,
+        "reason": "Sí aparece expresamente. Es la quinta causa enumerada."
+      },
+      {
+        "id": "d",
+        "text": "Edad",
+        "isCorrect": true,
+        "reason": "Correcta. La edad NO está enumerada expresamente. Solo se enumeran nacimiento, raza, sexo, religión y opinión. La edad, la discapacidad o la orientación sexual quedan cubiertas por la cláusula abierta 'o cualquier otra condición o circunstancia personal o social', pero no están nombradas."
+      }
+    ]
+  },
+  {
+    "id": "art14-03",
+    "topic": "Artículo 14 CE - Cláusula abierta",
+    "statement": "Una Administración deniega una ayuda por razón de discapacidad. El afectado invoca el art. 14 CE. ¿Es correcta la invocación aunque la discapacidad no aparezca en la lista del artículo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, porque la lista del art. 14 es cerrada y solo protege nacimiento, raza, sexo, religión y opinión.",
+        "isCorrect": false,
+        "reason": "Falsa. Es la trampa más habitual. La lista no es cerrada. El art. 14 termina con una cláusula abierta que permite incluir otras causas como la discapacidad."
+      },
+      {
+        "id": "b",
+        "text": "Sí, porque la cláusula 'o cualquier otra condición o circunstancia personal o social' permite incluir la discapacidad.",
+        "isCorrect": true,
+        "reason": "Correcta. La cláusula abierta es la clave del art. 14. El TC ha admitido como causas la edad, la discapacidad, la orientación sexual, el estado civil, etc., siempre que la diferencia de trato carezca de justificación objetiva y razonable."
+      },
+      {
+        "id": "c",
+        "text": "No, en ese caso solo se puede invocar el art. 9.2 CE, nunca el art. 14 CE.",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 9.2 es el mandato a los poderes públicos para promover la igualdad real y efectiva, pero la prohibición de discriminar por discapacidad se invoca directamente vía art. 14 CE por su cláusula abierta."
+      },
+      {
+        "id": "d",
+        "text": "Solo si la discapacidad está reconocida en la LO 3/2007.",
+        "isCorrect": false,
+        "reason": "Falsa. La LO 3/2007 regula la igualdad efectiva entre mujeres y hombres por razón de sexo/género, no la discapacidad. La discapacidad se protege vía art. 14 CE y su legislación específica, no vía LO 3/2007."
+      }
+    ]
+  },
+  {
+    "id": "art14-04",
+    "topic": "Artículo 14 CE - Ubicación sistemática",
+    "statement": "¿Dónde se ubica sistemáticamente el artículo 14 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "En el Título I, Capítulo II, Sección 1ª, De los derechos fundamentales y de las libertades públicas.",
+        "isCorrect": false,
+        "reason": "Falsa. La Sección 1ª comprende los arts. 15 a 29. El art. 14 está antes, en el encabezamiento del Capítulo II, fuera de ambas secciones. Es la trampa de ubicación clásica en GSI."
+      },
+      {
+        "id": "b",
+        "text": "En el Título I, Capítulo II, Sección 2ª, De los derechos y deberes de los ciudadanos.",
+        "isCorrect": false,
+        "reason": "Falsa. La Sección 2ª comprende los arts. 30 a 38. El art. 14 no pertenece a ninguna sección."
+      },
+      {
+        "id": "c",
+        "text": "En el Título I, Capítulo II, en su encabezamiento, fuera de las Secciones 1ª y 2ª.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 14 está en el Capítulo II del Título I ('Derechos y libertades'), pero en su encabezamiento, como pórtico del capítulo, fuera de la Sección 1ª (15-29) y de la Sección 2ª (30-38)."
+      },
+      {
+        "id": "d",
+        "text": "En el Título Preliminar, junto a los valores superiores del art. 1.1 CE.",
+        "isCorrect": false,
+        "reason": "Falsa. El Título Preliminar abarca los arts. 1 a 9. El art. 14 ya está en el Título I. Confundir Título Preliminar con Título I es un error de estructura que el tribunal penaliza."
+      }
+    ]
+  },
+  {
+    "id": "art14-05",
+    "topic": "Artículo 14 CE - Garantía y amparo",
+    "statement": "A pesar de su ubicación, ¿qué garantía reforzada tiene el artículo 14 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solo reserva de ley orgánica, pero no recurso de amparo.",
+        "isCorrect": false,
+        "reason": "Falsa. Aunque no esté en la Sección 1ª, el art. 53.2 CE le otorga expresamente la misma protección que a los arts. 15-29, incluido el amparo."
+      },
+      {
+        "id": "b",
+        "text": "Tutela mediante procedimiento preferente y sumario ante los Tribunales ordinarios y recurso de amparo ante el Tribunal Constitucional, según el art. 53.2 CE.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 53.2 CE dice: 'Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo...'. Por tanto, el 14 tiene amparo aunque esté fuera de la Sección 1ª."
+      },
+      {
+        "id": "c",
+        "text": "Solo puede ser invocado ante el Tribunal Constitucional mediante recurso de inconstitucionalidad.",
+        "isCorrect": false,
+        "reason": "Falsa. El recurso de inconstitucionalidad lo interponen los legitimados del art. 162 CE (Presidente, Defensor del Pueblo, 50 Diputados, etc.), no cualquier ciudadano para tutelar su derecho. La garantía del 14 es el amparo del art. 53.2."
+      },
+      {
+        "id": "d",
+        "text": "Ninguna garantía reforzada, porque al estar fuera de la Sección 1ª solo tiene la protección del art. 53.3 CE como principio rector.",
+        "isCorrect": false,
+        "reason": "Falsa y muy peligrosa. El art. 53.3 es para los principios rectores del Capítulo III (arts. 39-52). El art. 14 es un derecho fundamental con la máxima protección del 53.2, no un principio rector."
+      }
+    ]
+  },
+  {
+    "id": "art14-06",
+    "topic": "Art. 14 vs Art. 9.2 CE",
+    "statement": "¿Cuál es la diferencia esencial entre el art. 14 CE y el art. 9.2 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 14 consagra la igualdad formal y el art. 9.2 consagra la igualdad material o real y efectiva.",
+        "isCorrect": true,
+        "reason": "Correcta. Art. 14 = igualdad formal: prohibición de discriminar, trato igual ante la ley. Art. 9.2 = igualdad material: mandato a los poderes públicos de promover las condiciones para que la libertad y la igualdad sean reales y efectivas y remover los obstáculos que impidan su plenitud."
+      },
+      {
+        "id": "b",
+        "text": "El art. 14 consagra la igualdad material y el art. 9.2 la igualdad formal.",
+        "isCorrect": false,
+        "reason": "Invertida. Es la trampa inversa que ponen siempre. Recuerda: 14 = formal (no discriminar), 9.2 = material (promover, actuar, remover obstáculos)."
+      },
+      {
+        "id": "c",
+        "text": "Ambos consagran la igualdad formal, pero el 9.2 solo se aplica a los extranjeros.",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 9.2 no se limita a extranjeros. Se aplica a 'el individuo y los grupos en que se integra' y obliga a los poderes públicos a promover la igualdad real y efectiva para todos."
+      },
+      {
+        "id": "d",
+        "text": "El art. 14 es un principio rector y el art. 9.2 es un derecho fundamental con amparo.",
+        "isCorrect": false,
+        "reason": "Falsa e invertida en garantías. El art. 14 SÍ tiene amparo vía 53.2. El art. 9.2, en cambio, es un mandato a los poderes públicos del Título Preliminar y NO tiene amparo directo como derecho subjetivo."
+      }
+    ]
+  },
+  {
+    "id": "art14-07",
+    "topic": "Art. 14 vs Art. 1.1 CE",
+    "statement": "La Constitución dice que 'España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político'. ¿A qué artículo corresponde esta afirmación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Al artículo 14 CE.",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 14 es el derecho a la igualdad y a la no discriminación. Esta frase es la definición de los valores superiores, que está en el art. 1.1 CE."
+      },
+      {
+        "id": "b",
+        "text": "Al artículo 1.1 CE.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 1.1 CE recoge la igualdad como VALOR SUPERIOR del ordenamiento jurídico. Diferencia clave para el test: 1.1 = valor, 9.2 = principio/mandato, 14 = derecho subjetivo."
+      },
+      {
+        "id": "c",
+        "text": "Al artículo 9.2 CE.",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 9.2 dice: 'Corresponde a los poderes públicos promover las condiciones para que la libertad y la igualdad... sean reales y efectivas'. No es la enumeración de valores superiores."
+      },
+      {
+        "id": "d",
+        "text": "Al artículo 10.1 CE.",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 10.1 habla de la dignidad de la persona y los derechos inviolables como fundamento del orden político y de la paz social. No enumera los valores superiores."
+      }
+    ]
+  },
+  {
+    "id": "art14-08",
+    "topic": "Art. 14 vs Art. 23 CE",
+    "statement": "Un aspirante a una oposición alega que se le ha excluido sin causa justificada del proceso selectivo, vulnerando su derecho a acceder en condiciones de igualdad a las funciones públicas. ¿Qué artículo invoca principalmente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 14 CE, porque es el único que habla de igualdad.",
+        "isCorrect": false,
+        "reason": "Incompleto. Aunque el art. 14 es la cláusula general de igualdad, el acceso a funciones y cargos públicos en condiciones de igualdad tiene su precepto específico: el art. 23.2 CE. En el test, si la pregunta es de acceso a cargos públicos, la respuesta esperada es 23, no 14."
+      },
+      {
+        "id": "b",
+        "text": "El art. 23.2 CE, en conexión con el art. 14 CE.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 23.2 CE reconoce el derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes. Es una concreción del principio general del art. 14 CE aplicado al empleo público, muy relevante en GSI."
+      },
+      {
+        "id": "c",
+        "text": "El art. 53.2 CE, porque es el que regula el acceso a la función pública.",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 53.2 regula las garantías (amparo, procedimiento preferente y sumario), no el contenido del derecho de acceso. Confundir garantía con contenido es una trampa típica."
+      },
+      {
+        "id": "d",
+        "text": "El art. 103.3 CE, porque regula el mérito y capacidad.",
+        "isCorrect": false,
+        "reason": "Plausible pero incompleta. El art. 103.3 sí dice que el acceso a la función pública será de acuerdo con los principios de mérito y capacidad, pero el derecho subjetivo a acceder en condiciones de igualdad es el art. 23.2 CE. El tribunal suele preguntar por el 23.2 en este supuesto."
+      }
+    ]
+  },
+  {
+    "id": "art14-09",
+    "topic": "Artículo 14 CE - Alcance",
+    "statement": "¿Prohíbe el art. 14 CE toda diferencia de trato entre personas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, exige un trato absolutamente idéntico en todos los casos.",
+        "isCorrect": false,
+        "reason": "Falsa. El TC (STC 22/1981) establece que el art. 14 no prohíbe toda diferencia, sino solo la que carece de justificación objetiva y razonable. Tratar igual situaciones desiguales también puede ser discriminatorio."
+      },
+      {
+        "id": "b",
+        "text": "No, solo prohíbe las diferencias de trato que carecen de justificación objetiva y razonable y no superan el juicio de proporcionalidad.",
+        "isCorrect": true,
+        "reason": "Correcta. Es la doctrina del TC: el art. 14 exige que las diferencias tengan una justificación objetiva y razonable, con una relación de proporcionalidad entre el medio empleado y el fin perseguido. Por eso las acciones positivas pueden ser constitucionales."
+      },
+      {
+        "id": "c",
+        "text": "Sí, salvo que la diferencia esté prevista en una ley orgánica.",
+        "isCorrect": false,
+        "reason": "Falsa. Que una diferencia esté en una ley no la hace automáticamente constitucional. La ley también debe superar el test de justificación objetiva, razonable y proporcional del art. 14."
+      },
+      {
+        "id": "d",
+        "text": "No, porque el art. 14 solo se aplica a los poderes públicos, nunca entre particulares.",
+        "isCorrect": false,
+        "reason": "Falsa. Aunque su eficacia principal es frente a los poderes públicos, el art. 14 tiene también eficacia horizontal (Drittwirkung) en relaciones entre particulares, por ejemplo en el ámbito laboral, a través de la legislación de desarrollo."
+      }
+    ]
+  },
+  {
+    "id": "art14-10",
+    "topic": "LO 3/2007 vs CE",
+    "statement": "¿Qué relación tiene la Ley Orgánica 3/2007, de 22 de marzo, con el art. 14 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es la ley que deroga el art. 14 CE y lo sustituye por la igualdad efectiva.",
+        "isCorrect": false,
+        "reason": "Falsa. Ninguna ley orgánica puede derogar un artículo de la Constitución. La LO 3/2007 desarrolla el art. 14 CE, no lo deroga ni lo sustituye."
+      },
+      {
+        "id": "b",
+        "text": "Desarrolla el art. 14 CE en su vertiente de igualdad efectiva entre mujeres y hombres por razón de sexo/género.",
+        "isCorrect": true,
+        "reason": "Correcta. La LO 3/2007 para la igualdad efectiva de mujeres y hombres es el desarrollo legislativo del art. 14 CE (y del art. 9.2 CE) limitado al ámbito de la no discriminación por razón de sexo. Por eso en el temario GSI aparecen juntos."
+      },
+      {
+        "id": "c",
+        "text": "Es la ley que desarrolla el art. 14 CE para todas las causas de discriminación: raza, religión, discapacidad, edad, etc.",
+        "isCorrect": false,
+        "reason": "Falsa. La LO 3/2007 solo regula la igualdad por razón de sexo/género. Para otras causas existen otras normas, como la Ley 15/2022 integral para la igualdad de trato y la no discriminación, que es la ley general contra la discriminación."
+      },
+      {
+        "id": "d",
+        "text": "No tiene ninguna relación, porque el art. 14 CE ya es directamente aplicable y no necesita desarrollo.",
+        "isCorrect": false,
+        "reason": "Falsa. Aunque el art. 14 es directamente aplicable por ser derecho fundamental, el legislador ha desarrollado su contenido con leyes como la LO 3/2007 para hacerlo efectivo, especialmente en materia de igualdad de género, planes de igualdad, etc."
+      }
+    ]
+  },
+  {
+    "id": "art14-11",
+    "topic": "Trampa de número de artículo",
+    "statement": "En un test te preguntan: 'Según el art. 14 de la LO 3/2007, ¿cuál es un criterio general de actuación de los poderes públicos?'. ¿Qué debes tener en cuenta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que es lo mismo que el art. 14 CE, porque el número coincide.",
+        "isCorrect": false,
+        "reason": "Trampa mortal. Mismo número, norma distinta. El art. 14 CE es igualdad ante la ley y no discriminación. El art. 14 LO 3/2007 es 'Criterios generales de actuación de los Poderes Públicos' en materia de igualdad de género."
+      },
+      {
+        "id": "b",
+        "text": "Que se refiere al art. 14 de la LO 3/2007, no al art. 14 CE, y su contenido es el compromiso con la efectividad de la igualdad, la integración del principio en las políticas, etc.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 14 LO 3/2007 enumera criterios como el compromiso con la efectividad de la igualdad entre mujeres y hombres, la integración del principio de igualdad en el conjunto de políticas económica, laboral, social, cultural y de salud, la colaboración entre Administraciones, etc. Siempre hay que leer si el enunciado dice CE o LO 3/2007."
+      },
+      {
+        "id": "c",
+        "text": "Que el art. 14 LO 3/2007 regula el recurso de amparo.",
+        "isCorrect": false,
+        "reason": "Falsa. El recurso de amparo está en el art. 53.2 CE y en la LOTC, no en la LO 3/2007. Confundir la norma es el objetivo de esta pregunta-trampa."
+      },
+      {
+        "id": "d",
+        "text": "Que no existe un art. 14 en la LO 3/2007, es un error del enunciado.",
+        "isCorrect": false,
+        "reason": "Falsa. Sí existe. La LO 3/2007 tiene más de 70 artículos. Su art. 14 es uno de los más preguntados en GSI precisamente porque comparte número con el art. 14 CE."
+      }
+    ]
+  },
+  {
+    "id": "art14-12",
+    "topic": "Artículo 14 CE - Eficacia y acciones positivas",
+    "statement": "¿Son constitucionales las medidas de acción positiva que establecen un trato preferente para las mujeres para corregir una desigualdad histórica, a la luz del art. 14 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, porque el art. 14 exige un trato idéntico y prohíbe cualquier trato preferente por razón de sexo.",
+        "isCorrect": false,
+        "reason": "Falsa. Es la lectura simplista del art. 14. El TC admite las acciones positivas si persiguen corregir una desigualdad real, son temporales, proporcionales y están justificadas objetivamente. Es la conexión entre el art. 14 (formal) y el art. 9.2 (material)."
+      },
+      {
+        "id": "b",
+        "text": "Sí, si son medidas temporales, proporcionales y justificadas para hacer real y efectiva la igualdad del art. 9.2 CE, sin vulnerar el art. 14 CE.",
+        "isCorrect": true,
+        "reason": "Correcta. La clave es la lectura conjunta 14 + 9.2. El art. 9.2 permite a los poderes públicos promover condiciones para que la igualdad sea real y efectiva. Las acciones positivas son constitucionales si no son automáticas, desproporcionadas o permanentes, y superan el test de proporcionalidad."
+      },
+      {
+        "id": "c",
+        "text": "Sí, siempre, sin ningún límite, porque el art. 9.2 deroga el art. 14 en materia de género.",
+        "isCorrect": false,
+        "reason": "Falsa. El art. 9.2 no deroga el art. 14. Ambos se interpretan conjuntamente. Una cuota automática e ilimitada que excluya por completo el mérito podría ser declarada inconstitucional por vulnerar el art. 14 y el art. 23.2."
+      },
+      {
+        "id": "d",
+        "text": "Solo si están previstas en la Constitución, nunca en una ley orgánica como la LO 3/2007.",
+        "isCorrect": false,
+        "reason": "Falsa. Precisamente la LO 3/2007 es la que regula y habilita muchas medidas de acción positiva (planes de igualdad, presencia equilibrada, etc.) como desarrollo de los arts. 9.2 y 14 CE."
+      }
+    ]
+  }
+]

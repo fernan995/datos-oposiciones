@@ -1,0 +1,374 @@
+[
+  {
+    "id": "gsi-ce20-01",
+    "topic": "Artículo 20.1.a CE - Libertad de expresión",
+    "statement": "Según el artículo 20.1.a) de la Constitución Española, se reconoce y protege el derecho a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expresar y difundir libremente los pensamientos, ideas y opiniones mediante la palabra, el escrito o cualquier otro medio de reproducción.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 20.1.a) CE. La palabra clave es 'reproducción', no 'producción'. La libertad de expresión protege la difusión de pensamientos, ideas y opiniones, sin exigencia de veracidad, porque se refiere a juicios de valor, no a hechos."
+      },
+      {
+        "id": "b",
+        "text": "Expresar y difundir libremente los pensamientos, ideas y opiniones mediante la palabra, el escrito o cualquier otro medio de producción.",
+        "isCorrect": false,
+        "reason": "Trampa clásica del tribunal: intercambia 'reproducción' por 'producción'. La 'producción y creación' corresponde al art. 20.1.b), no al 20.1.a). En examen, una sola palabra cambia la respuesta correcta."
+      },
+      {
+        "id": "c",
+        "text": "Comunicar o recibir libremente información veraz por cualquier medio de difusión.",
+        "isCorrect": false,
+        "reason": "Ese es el contenido del art. 20.1.d), no del 20.1.a). Además, la exigencia de veracidad solo se aplica a la libertad de información (hechos), no a la libertad de expresión (opiniones)."
+      },
+      {
+        "id": "d",
+        "text": "Expresar y difundir libremente los pensamientos, ideas y opiniones, siempre que la información difundida sea veraz.",
+        "isCorrect": false,
+        "reason": "Falso. La veracidad no se exige a la libertad de expresión. El Tribunal Constitucional distingue: expresión = opiniones e ideas (no se exige veracidad); información = narración de hechos (sí se exige veracidad y diligencia en su comprobación)."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-02",
+    "topic": "Artículo 20.1.b CE - Producción y creación",
+    "statement": "El artículo 20.1.b) de la Constitución reconoce y protege el derecho a la producción y creación:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Literaria, artística, científica y técnica.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 20.1.b) CE. La palabra final es 'técnica', no 'audiovisual'. Muchos opositores memorizan 'audiovisual' por influencia del lenguaje actual, y el tribunal lo usa como distractor."
+      },
+      {
+        "id": "b",
+        "text": "Literaria, artística, científica y audiovisual.",
+        "isCorrect": false,
+        "reason": "Trampa muy frecuente. La Constitución de 1978 dice 'técnica'. La palabra 'audiovisual' no aparece en el art. 20.1.b). Es el distractor que más cae en los test de GSI."
+      },
+      {
+        "id": "c",
+        "text": "Literaria, artística, científica y cultural.",
+        "isCorrect": false,
+        "reason": "La palabra 'cultural' no está en el texto constitucional. El listado es cerrado: literaria, artística, científica y técnica."
+      },
+      {
+        "id": "d",
+        "text": "Literaria, artística y científica, únicamente mediante medios de difusión autorizados por la Administración.",
+        "isCorrect": false,
+        "reason": "Falso por dos motivos: falta la creación 'técnica' y, además, el art. 20.2 prohíbe la censura previa, por lo que no se exige autorización administrativa previa para ejercer este derecho."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-03",
+    "topic": "Artículo 20.1.c y d CE - Cátedra e información veraz",
+    "statement": "Señale la afirmación correcta sobre el artículo 20.1 de la Constitución:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El apartado c) reconoce la libertad de cátedra y el apartado d) reconoce el derecho a comunicar o recibir libremente información veraz por cualquier medio de difusión.",
+        "isCorrect": true,
+        "reason": "Correcto y literal. 20.1.c) = libertad de cátedra (libertad del docente en su actividad académica). 20.1.d) = libertad de información, con la exigencia expresa de que la información sea veraz."
+      },
+      {
+        "id": "b",
+        "text": "El apartado c) reconoce la libertad de reunión pacífica y sin armas y el apartado d) reconoce la libertad de asociación.",
+        "isCorrect": false,
+        "reason": "Confusión de artículos que el tribunal repite mucho. La reunión pacífica es el art. 21 CE y la asociación es el art. 22 CE. Ninguno de los dos está en el art. 20.1."
+      },
+      {
+        "id": "c",
+        "text": "El apartado d) reconoce el derecho a comunicar información, sin que la Constitución exija que dicha información sea veraz.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 20.1.d) dice expresamente 'información veraz'. Omitir la palabra 'veraz' hace que la opción sea incompleta y, por tanto, incorrecta en un test literal."
+      },
+      {
+        "id": "d",
+        "text": "El apartado c) reconoce la libertad de cátedra, pero solo para la enseñanza universitaria.",
+        "isCorrect": false,
+        "reason": "La Constitución no limita la libertad de cátedra a la universidad. Se aplica a la actividad docente en general, aunque su contenido se module según el nivel educativo. La limitación a la universidad es un invento del distractor."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-04",
+    "topic": "Artículo 20.2 CE - Censura previa",
+    "statement": "Según el artículo 20.2 de la Constitución Española:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El ejercicio de estos derechos no puede restringirse mediante ningún tipo de censura previa.",
+        "isCorrect": true,
+        "reason": "Texto literal y prohibición absoluta. 'Ningún tipo' significa que no cabe censura previa administrativa, judicial previa al ejercicio del derecho, ni de ningún otro tipo. El control, si lo hay, es posterior (a posteriori) y por vía judicial."
+      },
+      {
+        "id": "b",
+        "text": "El ejercicio de estos derechos puede restringirse mediante censura previa cuando lo autorice una ley orgánica.",
+        "isCorrect": false,
+        "reason": "Falso. La prohibición de censura previa es absoluta y no admite excepción por ley orgánica. Lo que sí admite la Constitución es el secuestro judicial posterior (art. 20.5) y la responsabilidad posterior por el ejercicio abusivo del derecho."
+      },
+      {
+        "id": "c",
+        "text": "La censura previa solo está prohibida para la prensa escrita, pero sí puede aplicarse a radio y televisión.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 20.2 se refiere al ejercicio de 'estos derechos' en su conjunto, sin distinguir por medio de difusión. La prohibición abarca palabra, escrito o cualquier otro medio de reproducción."
+      },
+      {
+        "id": "d",
+        "text": "La censura previa está prohibida, salvo en estado de alarma.",
+        "isCorrect": false,
+        "reason": "Falso. El estado de alarma no permite suspender derechos fundamentales (art. 55 CE solo contempla excepción y sitio). Además, la censura previa no se 'suspende': en excepción o sitio se suspenden 20.1.a), 20.1.d) y 20.5, pero la técnica de la censura previa sigue prohibida como regla general."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-05",
+    "topic": "Artículo 20.3 CE - Medios de comunicación públicos",
+    "statement": "Conforme al artículo 20.3 de la Constitución, la ley regulará la organización y el control de los medios de comunicación social dependientes del Estado o de cualquier ente público. Dicho control será:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parlamentario, garantizando el acceso a dichos medios de los grupos sociales y políticos significativos, respetando el pluralismo de la sociedad y de las diversas lenguas de España.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 20.3 CE. La palabra clave es 'parlamentario'. La Constitución quiere evitar que el Gobierno controle directamente los medios públicos, por eso atribuye el control al Parlamento y garantiza el acceso plural."
+      },
+      {
+        "id": "b",
+        "text": "Gubernamental, garantizando el acceso a dichos medios de los grupos sociales y políticos significativos.",
+        "isCorrect": false,
+        "reason": "Trampa clásica. El control es parlamentario, no gubernamental. Si fuera gubernamental, el Gobierno controlaría los medios que dependen de él, lo que vulneraría el pluralismo que el propio artículo protege."
+      },
+      {
+        "id": "c",
+        "text": "Judicial, ejercido por el Tribunal Constitucional.",
+        "isCorrect": false,
+        "reason": "Falso. El Tribunal Constitucional no ejerce el control ordinario de los medios públicos. El art. 20.3 atribuye expresamente el control al Parlamento."
+      },
+      {
+        "id": "d",
+        "text": "Parlamentario, pero sin garantizar el acceso de los grupos sociales y políticos significativos.",
+        "isCorrect": false,
+        "reason": "Incompleta y por tanto falsa en test. El art. 20.3 tiene dos mandatos inseparables: control parlamentario Y garantía de acceso plural. Omitir la segunda parte invalida la opción."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-06",
+    "topic": "Artículo 20.4 CE - Límites",
+    "statement": "Según el artículo 20.4 de la Constitución, estas libertades tienen su límite en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El respeto a los derechos reconocidos en este Título, en los preceptos de las leyes que lo desarrollen y, especialmente, en el derecho al honor, a la intimidad, a la propia imagen y a la protección de la juventud y de la infancia.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 20.4 CE. Son tres niveles de límite: 1) los derechos del Título I, 2) las leyes de desarrollo, 3) especialmente honor, intimidad, propia imagen y protección de juventud e infancia. Una opción que solo cite honor/intimidad está incompleta."
+      },
+      {
+        "id": "b",
+        "text": "El respeto al orden público protegido por la ley.",
+        "isCorrect": false,
+        "reason": "Trampa de confusión entre artículos. El orden público es el límite de la libertad ideológica, religiosa y de culto del art. 16.1 CE, no del art. 20.4 CE. El tribunal pone esta opción para ver si mezclas el 16 con el 20."
+      },
+      {
+        "id": "c",
+        "text": "Únicamente en el derecho al honor, a la intimidad y a la propia imagen.",
+        "isCorrect": false,
+        "reason": "Incompleta. Falta la protección de la juventud y de la infancia, que el art. 20.4 cita expresamente como límite 'especial'. También falta la referencia a los derechos del Título I y a las leyes de desarrollo."
+      },
+      {
+        "id": "d",
+        "text": "El respeto a los derechos reconocidos en este Título, salvo el derecho a la educación.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 20.4 no excluye ningún derecho del Título I. La exclusión del derecho a la educación es un invento del distractor."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-07",
+    "topic": "Artículo 20.5 CE - Secuestro de publicaciones",
+    "statement": "Según el artículo 20.5 de la Constitución, el secuestro de publicaciones, grabaciones y otros medios de información:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sólo podrá acordarse en virtud de resolución judicial.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 20.5 CE. La palabra clave es 'sólo' y 'judicial'. La Administración no puede acordar el secuestro. Es una garantía frente a la censura administrativa encubierta: si se quiere retirar una publicación, debe decidirlo un juez."
+      },
+      {
+        "id": "b",
+        "text": "Podrá acordarse en virtud de resolución administrativa cuando lo exija la protección de la juventud y de la infancia.",
+        "isCorrect": false,
+        "reason": "Falso. Aunque la protección de la juventud y la infancia es un límite del art. 20.4, no habilita a la Administración para secuestrar. El único órgano que puede acordarlo es el judicial."
+      },
+      {
+        "id": "c",
+        "text": "Podrá acordarse en virtud de resolución judicial o administrativa, indistintamente.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 20.5 dice 'sólo' en virtud de resolución judicial. Admitir la vía administrativa vaciaría la garantía constitucional."
+      },
+      {
+        "id": "d",
+        "text": "Está prohibido en todo caso, incluso por resolución judicial.",
+        "isCorrect": false,
+        "reason": "Falso. Lo prohibido es la censura previa (20.2) y el secuestro administrativo. El secuestro judicial sí está permitido por el art. 20.5, como medida posterior y controlada por un juez."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-08",
+    "topic": "Cláusula de conciencia y secreto profesional - Art. 20.1 in fine",
+    "statement": "Respecto a la cláusula de conciencia y al secreto profesional en el ejercicio de las libertades del artículo 20, la Constitución establece que:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La ley regulará el derecho a la cláusula de conciencia y al secreto profesional en el ejercicio de estas libertades.",
+        "isCorrect": true,
+        "reason": "Texto literal del párrafo final del art. 20.1 CE. La Constitución no regula directamente su contenido, sino que remite a la ley su regulación. Es una remisión normativa, no un reconocimiento incondicionado."
+      },
+      {
+        "id": "b",
+        "text": "La Constitución reconoce directamente y sin remisión a la ley el derecho a la cláusula de conciencia y al secreto profesional.",
+        "isCorrect": false,
+        "reason": "Falso por el matiz de remisión. La Constitución dice 'la ley regulará', no 'se reconoce'. En test literal, esa diferencia es la que distingue la opción correcta de la incorrecta."
+      },
+      {
+        "id": "c",
+        "text": "Solo se reconoce el secreto profesional, pero no la cláusula de conciencia.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 20.1 in fine menciona ambos: 'el derecho a la cláusula de conciencia y al secreto profesional'. Omitir uno de ellos hace la opción incorrecta."
+      },
+      {
+        "id": "d",
+        "text": "El Gobierno regulará por reglamento la cláusula de conciencia y el secreto profesional.",
+        "isCorrect": false,
+        "reason": "Falso. La Constitución reserva la regulación a la 'ley', no al reglamento del Gobierno. Además, al tratarse de derechos fundamentales, la regulación debe hacerse por ley (y en lo esencial, por ley orgánica, art. 81 CE)."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-09",
+    "topic": "Comparación - Artículo 20 vs. Artículo 18 CE y LOPDGDD",
+    "statement": "Un organismo público va a publicar en su sede electrónica un listado con nombres, DNI y notas de opositores. Un opositor alega que eso vulnera su intimidad, mientras que la Administración alega libertad de información (art. 20 CE). ¿Qué ponderación es correcta en examen?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 20 no es ilimitado: tiene como límite especial el derecho al honor, a la intimidad y a la propia imagen del art. 18 CE, desarrollado por la LO 1/1982 y por la LO 3/2018 (LOPDGDD) en lo relativo al uso de la informática (art. 18.4 CE).",
+        "isCorrect": true,
+        "reason": "Correcto. El art. 20.4 cita expresamente como límite el honor, intimidad e imagen del art. 18. El art. 18.4 CE ordena limitar el uso de la informática para garantizar esos derechos. En el ámbito GSI, la LO 3/2018 y el RGPD son la concreción de ese límite: publicar datos personales debe superar el test de necesidad, proporcionalidad y minimización, no basta con invocar el art. 20."
+      },
+      {
+        "id": "b",
+        "text": "La libertad de información del art. 20 prevalece siempre sobre el derecho a la intimidad del art. 18, porque el art. 20 está antes en el orden de prelación de la Constitución.",
+        "isCorrect": false,
+        "reason": "Falso. No existe jerarquía entre derechos fundamentales por su número de artículo. Cuando chocan 18 y 20, se ponderan caso por caso (relevancia pública, veracidad, proporcionalidad). Ninguno prevalece siempre."
+      },
+      {
+        "id": "c",
+        "text": "El art. 18.4 CE obliga a usar la informática sin límite alguno para garantizar la transparencia.",
+        "isCorrect": false,
+        "reason": "Justo al contrario. El art. 18.4 dice: 'La ley limitará el uso de la informática para garantizar el honor y la intimidad personal y familiar'. Es un mandato de limitación, no de uso ilimitado. Es una de las conexiones más importantes para el GSI."
+      },
+      {
+        "id": "d",
+        "text": "La LO 1/1982 regula la libertad de expresión, por lo que no es aplicable a este conflicto.",
+        "isCorrect": false,
+        "reason": "Falso. La LO 1/1982 es de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. Es precisamente la ley que desarrolla el límite del art. 20.4 frente al art. 18."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-10",
+    "topic": "Comparación - Artículo 55 CE - Suspensión",
+    "statement": "En caso de declaración del estado de excepción o de sitio, ¿qué derechos del artículo 20 pueden ser suspendidos conforme al artículo 55.1 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los del art. 20, apartados 1.a) y d), y 5. Es decir: libertad de expresión, libertad de información y secuestro de publicaciones.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 55.1 CE: '...artículos 19, 20, apartados 1, a) y d), y 5...'. No se suspende todo el art. 20. Quedan fuera de la suspensión: 20.1.b) creación, 20.1.c) cátedra, 20.2 censura previa, 20.3 medios públicos y 20.4 límites. Esta es la pregunta más rentable del bloque."
+      },
+      {
+        "id": "b",
+        "text": "Todo el artículo 20 en su integridad.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 55.1 es selectivo y cita expresamente 'apartados 1, a) y d), y 5'. Si el tribunal quisiera suspender todo el artículo, lo diría sin especificar apartados. La especificación es la trampa."
+      },
+      {
+        "id": "c",
+        "text": "Solo el art. 20.1.a) y el art. 20.2.",
+        "isCorrect": false,
+        "reason": "Falso. El 20.2 (prohibición de censura previa) no está en la lista del 55.1, y falta el 20.1.d) y el 20.5, que sí están."
+      },
+      {
+        "id": "d",
+        "text": "Ningún derecho del art. 20 puede suspenderse, ni siquiera en estado de sitio.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 55.1 sí incluye expresamente el 20.1.a), 20.1.d) y 20.5 entre los derechos suspendibles en excepción o sitio. Lo que no se puede suspender en ningún caso es, por ejemplo, el derecho a la vida o a no ser torturado."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-11",
+    "topic": "Comparación - Artículo 53.2 CE - Garantías y amparo",
+    "statement": "¿Qué garantía especial tiene el derecho reconocido en el artículo 20 CE conforme al artículo 53.2 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Puede ser tutelado por procedimiento preferente y sumario ante los tribunales ordinarios y, en su caso, mediante recurso de amparo ante el Tribunal Constitucional.",
+        "isCorrect": true,
+        "reason": "Correcto. El art. 20 está en la Sección 1ª del Capítulo II del Título I (arts. 15 a 29), que es la que goza de la máxima protección del art. 53.2: procedimiento preferente y sumario + amparo. Es la misma protección que tienen, por ejemplo, los arts. 18, 21 o 22."
+      },
+      {
+        "id": "b",
+        "text": "Solo puede ser tutelado por procedimiento ordinario, sin preferencia ni sumariedad, porque no es un derecho fundamental.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 20 sí es un derecho fundamental de la Sección 1ª. Por eso tiene la protección reforzada del 53.2, no la ordinaria."
+      },
+      {
+        "id": "c",
+        "text": "Solo puede ser tutelado por el Defensor del Pueblo, sin acceso a los tribunales.",
+        "isCorrect": false,
+        "reason": "Falso. El Defensor del Pueblo (art. 54 CE) supervisa la actuación de la Administración, pero no sustituye a la tutela judicial. El art. 53.2 garantiza expresamente la vía judicial."
+      },
+      {
+        "id": "d",
+        "text": "Puede ser tutelado por amparo, pero no por procedimiento preferente y sumario, que solo se aplica al art. 14 CE.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 53.2 dice: 'Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo...'. Es decir: art. 14 + toda la Sección 1ª (donde está el 20), no solo el 14."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce20-12",
+    "topic": "Comparación con otras leyes - Rectificación y censura",
+    "statement": "Un medio publica una información inexacta sobre un funcionario. El funcionario quiere que se publique una rectificación, pero el medio alega que eso sería censura previa prohibida por el art. 20.2 CE. ¿Qué es correcto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No es censura previa. El derecho de rectificación, regulado por la LO 2/1984, permite exigir la publicación de la versión del afectado cuando la información publicada es inexacta y le perjudica, sin que ello suponga censura previa.",
+        "isCorrect": true,
+        "reason": "Correcto. La censura previa (20.2) es impedir publicar antes de publicar. La rectificación (LO 2/1984) actúa después de la publicación, para corregir información inexacta. Son momentos distintos: antes vs. después. El Tribunal Constitucional admite la rectificación como compatible con el art. 20."
+      },
+      {
+        "id": "b",
+        "text": "Es censura previa, por lo que el funcionario no puede exigir ninguna rectificación.",
+        "isCorrect": false,
+        "reason": "Falso. Confunde control previo con control posterior. La prohibición del 20.2 no impide la responsabilidad posterior ni el derecho de rectificación. Si fuera así, no existiría la LO 2/1984."
+      },
+      {
+        "id": "c",
+        "text": "El derecho de rectificación solo puede ejercerse mediante secuestro judicial de la publicación, conforme al art. 20.5 CE.",
+        "isCorrect": false,
+        "reason": "Falso. Son instituciones distintas. El secuestro (20.5) retira la publicación por orden judicial. La rectificación (LO 2/1984) publica la versión del afectado junto a la información rectificada. No son lo mismo ni se sustituyen."
+      },
+      {
+        "id": "d",
+        "text": "El derecho de rectificación está regulado en el art. 20.4 CE como límite a la libertad de información.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 20.4 establece los límites (honor, intimidad, imagen, juventud e infancia), pero no regula el derecho de rectificación. Este se regula en la LO 2/1984 y deriva del art. 20 y del derecho al honor del art. 18."
+      }
+    ]
+  }
+]

@@ -1,0 +1,250 @@
+[
+  {
+    "id": "art26-01",
+    "topic": "Artículo 26 CE - Texto literal",
+    "statement": "Según el artículo 26 de la Constitución Española de 1978, señale la respuesta correcta:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Se prohíben los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones profesionales.",
+        "isCorrect": true,
+        "reason": "Es la reproducción literal del art. 26 CE. La prohibición exige los dos ámbitos conjuntamente: Administración civil y organizaciones profesionales. Es la única opción que no altera ni añade ni omite ninguna palabra del texto constitucional."
+      },
+      {
+        "id": "b",
+        "text": "Se prohíben los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones sindicales.",
+        "isCorrect": false,
+        "reason": "Distractor clásico de GSI: cambia 'profesionales' por 'sindicales'. El art. 26 no menciona sindicatos. Los sindicatos se regulan en los arts. 7 y 28 CE, no en el 26."
+      },
+      {
+        "id": "c",
+        "text": "Se prohíben los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones civiles.",
+        "isCorrect": false,
+        "reason": "Distractor por proximidad léxica: 'civiles' suena a 'civil', pero el texto exige 'organizaciones profesionales'. La Administración civil ya está en el primer ámbito; el segundo es específicamente profesional, no civil en general."
+      },
+      {
+        "id": "d",
+        "text": "Se prohíben los Tribunales de Honor en toda la Administración pública, sin distinción de ámbito.",
+        "isCorrect": false,
+        "reason": "Generalización incorrecta. El art. 26 limita expresamente la prohibición a la Administración civil. No la extiende a toda la Administración pública ni menciona la Administración militar."
+      }
+    ]
+  },
+  {
+    "id": "art26-02",
+    "topic": "Artículo 26 CE - Trampa del ámbito militar",
+    "statement": "Respecto a los Tribunales de Honor, el artículo 26 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los prohíbe expresamente en el ámbito de la Administración militar.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 26 CE no menciona la Administración militar. La trampa consiste en añadir un ámbito que el texto no contiene. Que no esté prohibido en la CE no significa que exista hoy: el régimen militar se regula aparte."
+      },
+      {
+        "id": "b",
+        "text": "Los prohíbe en el ámbito de la Administración civil y de las organizaciones profesionales.",
+        "isCorrect": true,
+        "reason": "Correcto y literal. El silencio del art. 26 sobre lo militar es deliberado y es justo lo que preguntan los tribunales: hay que responder lo que dice el artículo, no lo que parece lógico o completo."
+      },
+      {
+        "id": "c",
+        "text": "Los permite en la Administración civil si lo autoriza una ley orgánica.",
+        "isCorrect": false,
+        "reason": "Falso. La prohibición del art. 26 es absoluta en su ámbito, no es una reserva de ley ni una prohibición condicionada. No cabe habilitación legal para crear Tribunales de Honor en la Administración civil."
+      },
+      {
+        "id": "d",
+        "text": "Los prohíbe en la Administración militar y en las organizaciones profesionales.",
+        "isCorrect": false,
+        "reason": "Mezcla los dos ámbitos de forma incorrecta: sustituye 'Administración civil' por 'Administración militar'. Es la variante más repetida en bancos de test porque solo cambia una palabra."
+      }
+    ]
+  },
+  {
+    "id": "art26-03",
+    "topic": "Artículo 26 CE vs Artículo 22.5 CE",
+    "statement": "¿Qué tipo de asociaciones prohíbe el artículo 22.5 de la Constitución Española?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los Tribunales de Honor.",
+        "isCorrect": false,
+        "reason": "Confusión inversa: los Tribunales de Honor son del art. 26 CE, no del art. 22. El tribunal suele cruzar ambas preguntas en el mismo examen para comprobar si el opositor memoriza el número del artículo o solo la frase 'se prohíben...'."
+      },
+      {
+        "id": "b",
+        "text": "Las asociaciones secretas y las de carácter paramilitar.",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 22.5 CE: 'Se prohíben las asociaciones secretas y las de carácter paramilitar'. Es la pareja de confusión más importante del art. 26 en GSI."
+      },
+      {
+        "id": "c",
+        "text": "Las asociaciones que persigan fines o utilicen medios tipificados como delito.",
+        "isCorrect": false,
+        "reason": "Esa es la definición del art. 22.2 CE, y ahí el verbo es 'son ilegales', no 'se prohíben'. La diferencia entre 'prohibidas' e 'ilegales' es una trampa fina que se pregunta mucho."
+      },
+      {
+        "id": "d",
+        "text": "Las asociaciones no inscritas en el registro correspondiente.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 22.3 CE establece que las asociaciones deberán inscribirse en un registro a los solos efectos de publicidad. La falta de inscripción no las convierte en prohibidas por el art. 22.5 ni por el art. 26."
+      }
+    ]
+  },
+  {
+    "id": "art26-04",
+    "topic": "Artículo 22.2 CE - Ilegales vs Prohibidas",
+    "statement": "Según la Constitución, ¿cuál es la diferencia entre asociaciones 'ilegales' y asociaciones 'prohibidas'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hay diferencia, ambos términos son sinónimos en la Constitución.",
+        "isCorrect": false,
+        "reason": "Falso y es la trampa conceptual del tema. La CE usa dos verbos distintos con dos consecuencias distintas. En test de oposiciones, 'sinónimo' casi nunca es la respuesta cuando hay dos artículos distintos."
+      },
+      {
+        "id": "b",
+        "text": "Son ilegales las del art. 22.2 (fines o medios delictivos) y están prohibidas las del art. 22.5 (secretas y paramilitares) y los Tribunales de Honor del art. 26.",
+        "isCorrect": true,
+        "reason": "Correcto. Art. 22.2 CE: 'Las asociaciones que persigan fines o utilicen medios tipificados como delito son ilegales'. Art. 22.5 CE: 'Se prohíben las asociaciones secretas y las de carácter paramilitar'. Art. 26 CE: 'Se prohíben los Tribunales de Honor...'. Tres artículos, tres supuestos."
+      },
+      {
+        "id": "c",
+        "text": "Son prohibidas las que persiguen fines delictivos y son ilegales las secretas y paramilitares.",
+        "isCorrect": false,
+        "reason": "Invierte los términos. Es el distractor que invierte la pareja correcta: el opositor que recuerda los dos conceptos pero no qué verbo va con cada uno cae aquí."
+      },
+      {
+        "id": "d",
+        "text": "Solo son ilegales las asociaciones secretas, y solo están prohibidos los Tribunales de Honor.",
+        "isCorrect": false,
+        "reason": "Mezcla incompleta: omite las paramilitares del art. 22.5 y las asociaciones de fines delictivos del art. 22.2. En GSI hay que dominar los tres supuestos, no solo uno."
+      }
+    ]
+  },
+  {
+    "id": "art26-05",
+    "topic": "Artículo 26 CE - Ubicación sistemática y garantías",
+    "statement": "¿Dónde se ubica sistemáticamente el artículo 26 CE y qué protección tiene?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Título Preliminar, sin protección reforzada.",
+        "isCorrect": false,
+        "reason": "Falso. El Título Preliminar abarca los arts. 1 a 9 CE (valores, soberanía, partidos, etc.). El art. 26 no está ahí."
+      },
+      {
+        "id": "b",
+        "text": "Título I, Capítulo II, Sección 1ª, con protección reforzada: recurso de amparo y reserva de ley orgánica.",
+        "isCorrect": true,
+        "reason": "Correcto. El art. 26 está en el Título I (De los derechos y deberes fundamentales), Capítulo II (Derechos y libertades), Sección 1ª (De los derechos fundamentales y de las libertades públicas), arts. 15 a 29. Por eso goza de la protección del art. 53.2 CE: amparo ante el Tribunal Constitucional y desarrollo por ley orgánica."
+      },
+      {
+        "id": "c",
+        "text": "Título I, Capítulo III, como principio rector de la política social y económica.",
+        "isCorrect": false,
+        "reason": "Falso. El Capítulo III (arts. 39 a 52) recoge principios rectores, que solo pueden alegarse conforme a las leyes que los desarrollen (art. 53.3 CE). El art. 26 es un derecho fundamental, no un principio rector."
+      },
+      {
+        "id": "d",
+        "text": "Título II, sobre la Corona.",
+        "isCorrect": false,
+        "reason": "Falso. El Título II (arts. 56 a 65) regula la Corona. Es un distractor de ubicación que solo funciona si el opositor no tiene claro el mapa del Título I."
+      }
+    ]
+  },
+  {
+    "id": "art26-06",
+    "topic": "Artículo 26 CE vs Ley Orgánica 1/2002",
+    "statement": "En relación con la Ley Orgánica 1/2002, reguladora del Derecho de Asociación, y el artículo 26 CE, señale la correcta:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La LO 1/2002 desarrolla el art. 26 CE y regula el procedimiento de los Tribunales de Honor.",
+        "isCorrect": false,
+        "reason": "Falso. La LO 1/2002 desarrolla el art. 22 CE (derecho de asociación), no el art. 26. Y no puede regular un procedimiento para algo que la Constitución prohíbe en su ámbito."
+      },
+      {
+        "id": "b",
+        "text": "La LO 1/2002 desarrolla el art. 22 CE; el art. 26 CE es una prohibición directamente aplicable sin ley de desarrollo.",
+        "isCorrect": true,
+        "reason": "Correcto. La LO 1/2002 es la ley de desarrollo del derecho de asociación del art. 22. El art. 26 no tiene ley de desarrollo porque no reconoce un derecho, sino que establece una prohibición que se aplica directamente desde la Constitución."
+      },
+      {
+        "id": "c",
+        "text": "El art. 26 CE necesita desarrollo reglamentario para ser aplicable.",
+        "isCorrect": false,
+        "reason": "Falso. La prohibición del art. 26 es directamente aplicable. No necesita reglamento ni ley que la active. Es una norma prohibitiva, no programática."
+      },
+      {
+        "id": "d",
+        "text": "La LO 1/2002 deroga el art. 26 CE al regular las organizaciones profesionales.",
+        "isCorrect": false,
+        "reason": "Imposible jurídicamente: una ley orgánica no puede derogar un precepto constitucional. La jerarquía normativa lo impide. La CE está por encima de cualquier ley."
+      }
+    ]
+  },
+  {
+    "id": "art26-07",
+    "topic": "Artículo 26 CE vs ámbito militar - LO 5/2005",
+    "statement": "Un opositor afirma: 'Como el art. 26 CE no prohíbe los Tribunales de Honor en el ámbito militar, hoy existen en las Fuerzas Armadas'. ¿Es correcto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, el silencio de la CE implica que siguen existiendo en el ámbito militar.",
+        "isCorrect": false,
+        "reason": "Falso. El silencio constitucional sobre lo militar no equivale a una autorización ni a su existencia actual. El opositor debe distinguir entre 'la CE no lo prohíbe' y 'existe en la actualidad'."
+      },
+      {
+        "id": "b",
+        "text": "No. El art. 26 CE los prohíbe también en el ámbito militar por interpretación extensiva.",
+        "isCorrect": false,
+        "reason": "Falso. No cabe interpretación extensiva de una prohibición constitucional para añadir un ámbito que el texto no contiene. En test hay que responder lo que dice el artículo, no interpretarlo."
+      },
+      {
+        "id": "c",
+        "text": "No. Aunque el art. 26 CE no los menciona, la LO 5/2005, de Defensa Nacional, determina su régimen en el ámbito militar.",
+        "isCorrect": true,
+        "reason": "Correcto. El art. 26 CE guarda silencio sobre lo militar. El régimen de los Tribunales de Honor en las Fuerzas Armadas se determina por la legislación específica, en particular la LO 5/2005, de Defensa Nacional, art. 21. Esta es la distinción que separa un 7 de un 9 en el test."
+      },
+      {
+        "id": "d",
+        "text": "Sí, porque el art. 26 CE solo se aplica a la Administración civil y la militar no es Administración.",
+        "isCorrect": false,
+        "reason": "Falso en la premisa: la Administración militar sí forma parte de la Administración, pero el art. 26 la excluye expresamente al decir 'Administración civil'. El error está en concluir que por eso existen hoy."
+      }
+    ]
+  },
+  {
+    "id": "art26-08",
+    "topic": "Artículo 26 CE vs régimen disciplinario actual",
+    "statement": "Hoy, un colegio profesional quiere sancionar a un colegiado por una falta contra el honor profesional. Según el marco vigente, ¿qué debe hacer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Constituir un Tribunal de Honor, porque el art. 26 CE solo prohíbe los de la Administración civil.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 26 CE prohíbe los Tribunales de Honor también en las organizaciones profesionales, y los colegios profesionales son organizaciones profesionales. No puede eludir la prohibición cambiando el nombre."
+      },
+      {
+        "id": "b",
+        "text": "Aplicar un procedimiento disciplinario con garantías (Ley 39/2015 y Ley 40/2015, y en el empleo público el EBEP), sin juzgar el honor mediante un tribunal corporativo.",
+        "isCorrect": true,
+        "reason": "Correcto. La lógica del art. 26 es eliminar una justicia corporativa sin garantías, heredada del franquismo. Hoy la sanción se tramita por procedimiento administrativo disciplinario con audiencia, motivación, proporcionalidad y control judicial. En el empleo público, el régimen disciplinario está en el EBEP (Real Decreto Legislativo 5/2015)."
+      },
+      {
+        "id": "c",
+        "text": "Acudir directamente a la jurisdicción penal, porque toda falta de honor es delito.",
+        "isCorrect": false,
+        "reason": "Falso. No toda falta disciplinaria o deontológica es delito. Confunde el orden disciplinario-administrativo con el orden penal. La mayoría de faltas colegiales no son delitos."
+      },
+      {
+        "id": "d",
+        "text": "No puede sancionar, porque el art. 26 CE prohíbe cualquier sanción en los colegios profesionales.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 26 prohíbe los Tribunales de Honor, no la potestad disciplinaria. Los colegios profesionales mantienen potestad disciplinaria, pero ejercida mediante procedimiento con garantías, no mediante un Tribunal de Honor."
+      }
+    ]
+  }
+]

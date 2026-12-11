@@ -1,0 +1,374 @@
+[
+  {
+    "id": "gsi-ce-17-01",
+    "topic": "Artículo 17 CE - Detención preventiva",
+    "statement": "Conforme al artículo 17.2 de la Constitución Española, la detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos y, en todo caso, en el plazo máximo de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "24 horas, debiendo el detenido ser puesto en libertad o a disposición de la autoridad judicial.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El plazo de 24 horas no está en el art. 17 CE. Es el plazo que la LO 6/1984, reguladora del Habeas Corpus, da al Juez para resolver la solicitud, no el plazo máximo de detención."
+      },
+      {
+        "id": "b",
+        "text": "48 horas, debiendo el detenido ser puesto en libertad o a disposición de la autoridad judicial.",
+        "isCorrect": false,
+        "reason": "Incorrecta. 48 horas es un plazo que aparece en otros contextos (por ejemplo, en la LECrim para ciertas diligencias), pero el art. 17.2 CE fija expresamente 72 horas como plazo máximo."
+      },
+      {
+        "id": "c",
+        "text": "72 horas, debiendo el detenido ser puesto en libertad o a disposición de la autoridad judicial.",
+        "isCorrect": true,
+        "reason": "Correcta. Literal del art. 17.2 CE: 'en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial'. Recuerda que convive con el límite material: el tiempo estrictamente necesario."
+      },
+      {
+        "id": "d",
+        "text": "5 días, debiendo el detenido ser puesto en libertad o a disposición de la autoridad judicial.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Los 5 días solo se aplican en el supuesto de suspensión individual del art. 55.2 CE para investigaciones de bandas armadas o elementos terroristas, con autorización judicial. No es el régimen general del art. 17.2."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-02",
+    "topic": "Artículo 17 CE - Límite material de la detención",
+    "statement": "Una persona es detenida y las averiguaciones policiales terminan a las 30 horas. ¿Puede la policía mantenerla detenida hasta cumplir las 72 horas del art. 17.2 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, porque la Constitución autoriza hasta 72 horas en todo caso.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Es la trampa clásica. El art. 17.2 establece DOS límites acumulativos: el tiempo estrictamente necesario Y, en todo caso, el máximo de 72 horas. Las 72 horas son un tope, no un derecho a agotar."
+      },
+      {
+        "id": "b",
+        "text": "No, debe ser puesta en libertad o a disposición judicial tan pronto como deje de ser estrictamente necesaria la detención.",
+        "isCorrect": true,
+        "reason": "Correcta. Si ya no es necesario mantener la detención para el esclarecimiento de los hechos, debe cesar inmediatamente, aunque no se hayan agotado las 72 horas."
+      },
+      {
+        "id": "c",
+        "text": "Sí, pero solo si el Juez de Instrucción lo autoriza expresamente.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La autorización judicial no convierte en constitucional una detención que ya no es estrictamente necesaria. El Juez podría, en su caso, acordar otra medida como la prisión provisional, pero no prolongar una detención preventiva innecesaria."
+      },
+      {
+        "id": "d",
+        "text": "No, debe ser puesta en libertad en un máximo de 24 horas en todo caso.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Confunde el plazo de resolución del Habeas Corpus (24h) con el plazo de detención. El plazo constitucional es de 72h como máximo, pero limitado por la necesidad."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-03",
+    "topic": "Artículo 17 CE - Derechos del detenido (17.3)",
+    "statement": "Según el artículo 17.3 CE, toda persona detenida debe ser informada de forma inmediata, y de modo que le sea comprensible, de sus derechos y de las razones de su detención. Además, según dicho precepto:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Podrá ser obligada a declarar si así lo requiere la autoridad judicial.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El art. 17.3 dice literalmente: 'no pudiendo ser obligada a declarar'. Es un derecho absoluto en el momento de la detención."
+      },
+      {
+        "id": "b",
+        "text": "No podrá ser obligada a declarar y se garantiza la asistencia de abogado al detenido en las diligencias policiales y judiciales, en los términos que la ley establezca.",
+        "isCorrect": true,
+        "reason": "Correcta. Literal del art. 17.3 CE. Los dos elementos clave son: no obligación de declarar y asistencia letrada en diligencias policiales y judiciales."
+      },
+      {
+        "id": "c",
+        "text": "Tiene derecho a un abogado de oficio gratuito en todo caso, sin necesidad de desarrollo legal.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La Constitución garantiza la asistencia de abogado, pero remite a la ley ('en los términos que la ley establezca') la concreción. No regula directamente la gratuidad ni el turno de oficio."
+      },
+      {
+        "id": "d",
+        "text": "Tiene derecho a no declarar, pero solo en las diligencias judiciales, no en las policiales.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El derecho a no declarar y a la asistencia letrada se garantiza tanto en diligencias policiales como judiciales. Limitarlo a las judiciales es una de las trampas habituales."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-04",
+    "topic": "Artículo 17 CE - Habeas Corpus",
+    "statement": "El artículo 17.4 CE establece que la ley regulará un procedimiento de «habeas corpus» para producir:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La inmediata puesta a disposición judicial de toda persona detenida ilegalmente.",
+        "isCorrect": true,
+        "reason": "Correcta. Literal del art. 17.4 CE. La finalidad es que un Juez controle de forma inmediata la legalidad de la detención."
+      },
+      {
+        "id": "b",
+        "text": "La inmediata puesta en libertad de toda persona detenida, aunque la detención sea legal.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El habeas corpus no libera automáticamente a todo detenido. Su objeto es ponerlo a disposición judicial para que el Juez decida si la detención es legal o no."
+      },
+      {
+        "id": "c",
+        "text": "La interposición de un recurso de amparo ante el Tribunal Constitucional.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Confunde dos garantías. El habeas corpus se plantea ante el Juez ordinario (Juez de Instrucción). El recurso de amparo es la garantía del art. 53.2 CE ante el Tribunal Constitucional."
+      },
+      {
+        "id": "d",
+        "text": "La suspensión de la detención preventiva durante 72 horas.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El habeas corpus no suspende plazos. Es un procedimiento para controlar la legalidad de la detención ya producida."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-05",
+    "topic": "Habeas Corpus - LO 6/1984 vs CE",
+    "statement": "¿Cuál de las siguientes afirmaciones sobre la Ley Orgánica 6/1984, reguladora del procedimiento de «habeas corpus», es CORRECTA en relación con el art. 17 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desarrolla el art. 17.4 CE y el Juez debe resolver la solicitud en un plazo máximo de 24 horas.",
+        "isCorrect": true,
+        "reason": "Correcta. La LO 6/1984 es la ley a la que remite el art. 17.4 CE. Establece que, una vez solicitada, el Juez debe resolver en 24 horas. Este es el origen de la confusión 24h / 72h."
+      },
+      {
+        "id": "b",
+        "text": "Desarrolla el art. 17.2 CE y fija el plazo máximo de detención en 24 horas.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La LO 6/1984 no modifica el plazo de detención del art. 17.2, que sigue siendo 72 horas. Las 24 horas son para la resolución judicial del habeas corpus."
+      },
+      {
+        "id": "c",
+        "text": "Solo puede ser solicitado por el propio detenido o por el Ministerio Fiscal.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La legitimación es amplia: detenido, cónyuge o persona unida por análoga relación de afectividad, descendientes, ascendientes, hermanos, Ministerio Fiscal, Defensor del Pueblo y abogado. Es una lista que suele caer en test."
+      },
+      {
+        "id": "d",
+        "text": "Se interpone ante el Tribunal Constitucional como paso previo al recurso de amparo.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Se interpone ante el Juez de Instrucción del lugar en que se encuentre la persona privada de libertad. No tiene nada que ver con el Tribunal Constitucional."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-06",
+    "topic": "Artículo 17 CE - Detención vs Prisión provisional",
+    "statement": "¿Cuál es la diferencia esencial entre la detención preventiva del art. 17.2 CE y la prisión provisional?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Son lo mismo, solo cambia el nombre según la autoridad que la acuerde.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Son medidas distintas. La detención es una privación de libertad provisional y breve, normalmente policial. La prisión provisional es una medida cautelar acordada por un Juez mediante auto motivado y puede durar meses."
+      },
+      {
+        "id": "b",
+        "text": "La detención preventiva tiene un máximo constitucional de 72 horas; la prisión provisional la decreta el Juez y no está sujeta a ese plazo de 72 horas.",
+        "isCorrect": true,
+        "reason": "Correcta. Esta es la distinción que busca el tribunal. Si el enunciado habla de 'prisión' y la opción habla de '72 horas', es trampa."
+      },
+      {
+        "id": "c",
+        "text": "La prisión provisional también tiene un máximo de 72 horas según la LECrim.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La LECrim regula la duración máxima de la prisión provisional en meses (hasta 1 año, 2 años en ciertos casos, prorrogables), nunca en 72 horas."
+      },
+      {
+        "id": "d",
+        "text": "La detención preventiva solo puede acordarla un Juez, mientras que la prisión provisional la puede acordar la policía.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Es al revés: la detención la practica la policía o incluso un particular en los casos previstos por la ley. La prisión provisional solo puede acordarla un Juez."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-07",
+    "topic": "Artículo 17 CE - Suspensión - Art. 55 CE",
+    "statement": "¿En cuál de los siguientes estados puede suspenderse el derecho a la libertad y seguridad del art. 17 CE conforme al art. 55.1 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "En estado de alarma, de excepción y de sitio.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Trampa clásica. En estado de alarma NO se suspenden derechos fundamentales, solo se limitan algunos derechos (como la circulación). La suspensión solo cabe en excepción y sitio."
+      },
+      {
+        "id": "b",
+        "text": "Únicamente en estado de sitio.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El art. 55.1 CE permite la suspensión en los estados de excepción y de sitio, en los términos de la LO 4/1981."
+      },
+      {
+        "id": "c",
+        "text": "En estado de excepción y de sitio.",
+        "isCorrect": true,
+        "reason": "Correcta. Literal del art. 55.1 CE. La LO 4/1981 desarrolla estos estados. En excepción, la detención puede prolongarse hasta 10 días con autorización judicial, lo que rompe la regla de las 72h."
+      },
+      {
+        "id": "d",
+        "text": "En ningún caso, porque es un derecho fundamental de la Sección 1ª y no se puede suspender.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Precisamente por ser de la Sección 1ª tiene una protección reforzada, pero el art. 55 CE prevé expresamente su suspensión en determinados supuestos."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-08",
+    "topic": "Artículo 17 CE - Suspensión individual - Terrorismo",
+    "statement": "Conforme al art. 55.2 CE, en relación con investigaciones de bandas armadas o elementos terroristas, la detención preventiva puede prolongarse:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hasta 10 días, sin necesidad de autorización judicial.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Mezcla dos regímenes. Los 10 días son del estado de excepción (LO 4/1981). Además, la prolongación del 55.2 siempre exige autorización judicial."
+      },
+      {
+        "id": "b",
+        "text": "Hasta 5 días en total, es decir, 48 horas adicionales sobre las 72 horas ordinarias, con autorización judicial.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 55.2 CE permite suspender el art. 17.2 para personas determinadas en estos casos. La ley de desarrollo fija el máximo en 5 días (72h + 48h) y exige intervención judicial."
+      },
+      {
+        "id": "c",
+        "text": "Hasta 72 horas, sin ninguna especialidad respecto al régimen general.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Si no hubiera especialidad, el art. 55.2 no tendría sentido. La especialidad es justamente la prolongación del plazo."
+      },
+      {
+        "id": "d",
+        "text": "Indefinidamente, mientras dure la investigación antiterrorista.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Nunca es indefinida. La Constitución exige siempre un plazo máximo y control judicial. La opción 'indefinidamente' es casi siempre falsa en test de derechos fundamentales."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-09",
+    "topic": "Artículo 17 CE - Garantías - Art. 53 y 81 CE",
+    "statement": "El derecho del art. 17 CE pertenece a la Sección 1ª del Capítulo II del Título I de la Constitución (arts. 15 a 29). ¿Qué consecuencia tiene esto en cuanto a sus garantías?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Su desarrollo debe hacerse por Ley Orgánica y su vulneración puede dar lugar a recurso de amparo ante el Tribunal Constitucional.",
+        "isCorrect": true,
+        "reason": "Correcta. Por ser Sección 1ª: reserva de Ley Orgánica (art. 81.1 CE) + tutela reforzada del art. 53.2 CE: recurso de amparo ante el TC y procedimiento preferente y sumario ante los tribunales ordinarios."
+      },
+      {
+        "id": "b",
+        "text": "Su desarrollo puede hacerse por Ley ordinaria y solo cabe recurso contencioso-administrativo.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La Ley ordinaria no basta para desarrollar un derecho de la Sección 1ª. Además, el recurso de amparo es la garantía específica del art. 53.2."
+      },
+      {
+        "id": "c",
+        "text": "No puede ser desarrollado por ley, porque la Constitución ya lo regula completamente.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La propia Constitución remite a la ley en varias ocasiones: art. 17.1 'en los casos y en la forma previstos en la ley', art. 17.3 'en los términos que la ley establezca', art. 17.4 'la ley regulará...'."
+      },
+      {
+        "id": "d",
+        "text": "Tiene la misma protección que los principios rectores del Capítulo III (arts. 39 a 52).",
+        "isCorrect": false,
+        "reason": "Incorrecta. Los principios rectores del Capítulo III (art. 53.3 CE) solo informan la legislación y no son directamente invocables ni amparables como los derechos de la Sección 1ª."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-10",
+    "topic": "Artículo 17 CE vs Art. 19 CE",
+    "statement": "¿Qué protege el art. 17 CE frente al art. 19 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 17 protege la libertad personal física (no ser privado de libertad sin garantías); el art. 19 protege la libertad de circulación y residencia (elegir residencia y circular por el territorio).",
+        "isCorrect": true,
+        "reason": "Correcta. Es la distinción conceptual que pide el tribunal. El 17 es no ser detenido ilegalmente. El 19 es poder moverte y residir libremente. Un confinamiento o un toque de queda afecta al 19, no al 17."
+      },
+      {
+        "id": "b",
+        "text": "Ambos protegen lo mismo: la libertad de movimiento.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Si fueran lo mismo, la Constitución no los habría separado. El 17 es la libertad frente a la detención; el 19 es la libertad de circulación."
+      },
+      {
+        "id": "c",
+        "text": "El art. 17 protege la libertad de circulación y el art. 19 la libertad personal.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Es la opción invertida, típica trampa de intercambio de contenidos entre artículos contiguos."
+      },
+      {
+        "id": "d",
+        "text": "El art. 17 protege la intimidad personal y el art. 19 la libertad personal.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La intimidad es el art. 18 CE, no el 17. Confundir 17-18-19 es otro error frecuente."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-11",
+    "topic": "Artículo 17 CE - Titularidad",
+    "statement": "Según el art. 17.1 CE, 'Toda persona tiene derecho a la libertad y a la seguridad'. ¿Quién es titular de este derecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solo los españoles mayores de edad.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El art. 17 dice 'toda persona', no 'todos los españoles'. Además, la edad no condiciona la titularidad del derecho, aunque sí su ejercicio."
+      },
+      {
+        "id": "b",
+        "text": "Toda persona, tanto españoles como extranjeros.",
+        "isCorrect": true,
+        "reason": "Correcta. A diferencia de otros derechos (por ejemplo, el art. 19, que dice 'los españoles'), el art. 17 utiliza la fórmula universal 'toda persona'. Es un derecho inherente a la persona."
+      },
+      {
+        "id": "c",
+        "text": "Solo los ciudadanos de la Unión Europea residentes en España.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Restringe indebidamente la titularidad. El art. 17 no distingue por nacionalidad."
+      },
+      {
+        "id": "d",
+        "text": "Solo las personas físicas españolas, excluyendo a las personas jurídicas.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Aunque el núcleo del art. 17 es la libertad física de la persona, la fórmula 'toda persona' es la que usa la Constitución. La opción falla por limitar a españoles."
+      }
+    ]
+  },
+  {
+    "id": "gsi-ce-17-12",
+    "topic": "Artículo 17 CE vs LECrim - Puesta a disposición",
+    "statement": "La Ley de Enjuiciamiento Criminal (LECrim) desarrolla el art. 17 CE en materia de detención. ¿Qué establece la LECrim sobre la puesta a disposición judicial?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que el detenido debe ser puesto a disposición judicial en el plazo más breve posible, y que la policía debe practicar sin demora las diligencias de identificación y esclarecimiento.",
+        "isCorrect": true,
+        "reason": "Correcta. La LECrim (art. 520 y ss.) concreta el mandato constitucional. El 'plazo más breve posible' es el desarrollo del 'tiempo estrictamente necesario' del art. 17.2. Por eso, aunque la CE diga 72h, la LECrim exige actuar sin demora."
+      },
+      {
+        "id": "b",
+        "text": "Que la policía puede retener al detenido 72 horas en todo caso, sin necesidad de practicar diligencias.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La LECrim obliga a practicar diligencias sin demora. No existe un derecho a 'agotar' las 72 horas sin hacer nada."
+      },
+      {
+        "id": "c",
+        "text": "Que solo el Juez puede detener, y la policía no puede practicar detenciones.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La LECrim prevé expresamente la detención por la policía e incluso por particulares en determinados supuestos (delito flagrante, fugados, etc.)."
+      },
+      {
+        "id": "d",
+        "text": "Que el plazo de 72 horas del art. 17 CE queda sustituido por un plazo de 24 horas en la LECrim.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Una ley ordinaria como la LECrim no puede sustituir un plazo constitucional. La LECrim desarrolla, no deroga, el art. 17 CE."
+      }
+    ]
+  }
+]

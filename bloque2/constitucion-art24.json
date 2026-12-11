@@ -1,0 +1,374 @@
+[
+  {
+    "id": "art24-01",
+    "topic": "Artículo 24 CE - Tutela judicial efectiva",
+    "statement": "Según el artículo 24.1 CE, todas las personas tienen derecho a obtener la tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos, sin que, en ningún caso, pueda producirse:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Indefensión",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 24.1 CE: 'sin que, en ningún caso, pueda producirse indefensión'. Es el núcleo del 24.1 y la clave que lo distingue del 24.2. En test, cualquier otra palabra (desamparo, desigualdad, indefensión procesal parcial) es distractor."
+      },
+      {
+        "id": "b",
+        "text": "Desamparo judicial",
+        "isCorrect": false,
+        "reason": "Distractor plausible porque 'desamparo' suena a falta de tutela, pero no es la palabra constitucional. La CE usa 'indefensión', un concepto técnico: privación de posibilidades de defensa con resultado material, no mera irregularidad formal."
+      },
+      {
+        "id": "c",
+        "text": "Dilaciones indebidas",
+        "isCorrect": false,
+        "reason": "Las dilaciones indebidas están en el art. 24.2 CE, dentro del derecho a un proceso público sin dilaciones indebidas y con todas las garantías. Es la trampa clásica 24.1 vs 24.2: colocar un derecho del 24.2 como respuesta al 24.1."
+      },
+      {
+        "id": "d",
+        "text": "Inseguridad jurídica",
+        "isCorrect": false,
+        "reason": "La seguridad jurídica está en el art. 9.3 CE como principio, no como contenido del art. 24.1. Aunque la tutela efectiva contribuye a ella, el tribunal no acepta la sustitución de términos."
+      }
+    ]
+  },
+  {
+    "id": "art24-02",
+    "topic": "Artículo 24 CE - Distinción 24.1 / 24.2",
+    "statement": "¿Cuál de los siguientes derechos se reconoce en el artículo 24.2 CE y NO en el 24.1 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Derecho a obtener la tutela efectiva de los jueces y tribunales",
+        "isCorrect": false,
+        "reason": "Ese es precisamente el contenido del art. 24.1 CE. Ponerlo como respuesta al 24.2 es la confusión más frecuente en los test de GSI."
+      },
+      {
+        "id": "b",
+        "text": "Derecho a la defensa y a la asistencia de letrado",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 24.2 CE: 'todos tienen derecho [...] a la defensa y a la asistencia de letrado'. El 24.1 solo contiene tutela efectiva e indefensión. La defensa técnica es contenido autónomo del 24.2."
+      },
+      {
+        "id": "c",
+        "text": "Derecho a que no se produzca indefensión",
+        "isCorrect": false,
+        "reason": "La prohibición de indefensión cierra el art. 24.1 CE. Si la opción aparece como derecho del 24.2, es falsa por ubicación, aunque materialmente esté conectada con la defensa."
+      },
+      {
+        "id": "d",
+        "text": "Derecho al ejercicio de los derechos e intereses legítimos",
+        "isCorrect": false,
+        "reason": "Esa expresión es del art. 24.1 CE ('en el ejercicio de sus derechos e intereses legítimos'). Describe el ámbito de la tutela, no un derecho del 24.2."
+      }
+    ]
+  },
+  {
+    "id": "art24-03",
+    "topic": "Artículo 24 CE - Juez ordinario predeterminado por la ley",
+    "statement": "Conforme al artículo 24.2 CE, todos tienen derecho al:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Juez natural predeterminado por la ley",
+        "isCorrect": false,
+        "reason": "'Juez natural' es una expresión doctrinal, no constitucional. La CE dice 'juez ordinario'. El tribunal penaliza la sustitución porque 'natural' no garantiza la prohibición de tribunales de excepción del art. 117.6 CE."
+      },
+      {
+        "id": "b",
+        "text": "Juez ordinario predeterminado por la ley",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 24.2 CE. Son tres requisitos acumulativos: ordinario (integrado en la jurisdicción ordinaria, no excepcional), predeterminado (creado con anterioridad al hecho) y por la ley (reserva de ley para su determinación)."
+      },
+      {
+        "id": "c",
+        "text": "Juez competente predeterminado por reglamento",
+        "isCorrect": false,
+        "reason": "Doble trampa: 'competente' no es 'ordinario', y 'reglamento' vulnera la reserva de ley. El juez debe estar predeterminado por la ley, no por norma reglamentaria ni por decisión gubernativa."
+      },
+      {
+        "id": "d",
+        "text": "Juez extraordinario predeterminado por la ley",
+        "isCorrect": false,
+        "reason": "'Extraordinario' es lo contrario de lo exigido. El art. 117.6 CE prohíbe los tribunales de excepción. Un juez extraordinario, aunque esté predeterminado por ley, vulneraría el 24.2."
+      }
+    ]
+  },
+  {
+    "id": "art24-04",
+    "topic": "Artículo 24 CE - Presunción de inocencia",
+    "statement": "La presunción de inocencia se reconoce expresamente en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El artículo 25.1 CE, junto al principio de legalidad penal",
+        "isCorrect": false,
+        "reason": "Trampa muy habitual por proximidad temática. El art. 25 CE regula legalidad penal, irretroactividad de sanciones desfavorables y derechos del condenado, pero NO menciona la presunción de inocencia."
+      },
+      {
+        "id": "b",
+        "text": "El artículo 24.2 CE, como derecho a la presunción de inocencia",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 24.2 CE, al final de la enumeración: 'y a la presunción de inocencia'. Implica que la carga de la prueba corresponde a la acusación y que la condena exige prueba de cargo suficiente, obtenida con garantías."
+      },
+      {
+        "id": "c",
+        "text": "El artículo 17.1 CE, junto al derecho a la libertad",
+        "isCorrect": false,
+        "reason": "El art. 17 CE protege la libertad personal y la seguridad, y regula la detención. No contiene la presunción de inocencia, aunque la detención preventiva debe ser compatible con ella."
+      },
+      {
+        "id": "d",
+        "text": "El artículo 18.1 CE, junto al derecho al honor",
+        "isCorrect": false,
+        "reason": "El art. 18 CE protege honor, intimidad y propia imagen. Una condena sin pruebas puede lesionar el honor, pero el fundamento constitucional de la presunción es el 24.2, no el 18."
+      }
+    ]
+  },
+  {
+    "id": "art24-05",
+    "topic": "Artículo 24 CE - No declarar contra sí mismo / no confesarse culpable",
+    "statement": "Según el artículo 24.2 CE, en relación con la autoincriminación, todos tienen derecho:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A no declarar contra sí mismos y a no confesarse culpables, como dos derechos distintos",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 24.2 CE: 'a no declarar contra sí mismos, a no confesarse culpables'. Son dos garantías distintas: la primera protege el silencio y la negativa a aportar datos incriminatorios; la segunda protege frente a la confesión obtenida sin voluntariedad o sin garantías."
+      },
+      {
+        "id": "b",
+        "text": "Únicamente a no declarar, que incluye implícitamente no confesarse culpable",
+        "isCorrect": false,
+        "reason": "Fusión indebida. El Tribunal Constitucional los trata como derechos autónomos aunque conectados. En test, reducir dos derechos a uno es incorrecto por no ser literal."
+      },
+      {
+        "id": "c",
+        "text": "A no declarar como testigo en ningún caso",
+        "isCorrect": false,
+        "reason": "El derecho es a no declarar CONTRA SÍ MISMO. No ampara la negativa general a declarar como testigo. El propio art. 24.2 in fine prevé excepciones por parentesco o secreto profesional, pero no una exención general testifical."
+      },
+      {
+        "id": "d",
+        "text": "A no declarar contra sí mismos solo en el proceso penal",
+        "isCorrect": false,
+        "reason": "El art. 24.2 no limita el derecho al proceso penal en su literalidad. Aunque su aplicación paradigmática es penal, la garantía frente a la autoincriminación se proyecta también a procedimientos sancionadores administrativos, como ha reconocido la jurisprudencia."
+      }
+    ]
+  },
+  {
+    "id": "art24-06",
+    "topic": "Artículo 24 CE - Prueba pertinente",
+    "statement": "El artículo 24.2 CE reconoce el derecho a utilizar:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los medios de prueba pertinentes para su defensa",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 24.2 CE. 'Pertinentes' es la palabra clave: la prueba debe tener relación con los hechos controvertidos. El juez puede inadmitir la impertinente o innecesaria sin vulnerar el 24, siempre que motive."
+      },
+      {
+        "id": "b",
+        "text": "Todos los medios de prueba que proponga el interesado",
+        "isCorrect": false,
+        "reason": "No existe un derecho ilimitado a que se practique toda la prueba propuesta. El derecho es a la prueba pertinente, no a la prueba indiscriminada. La admisión está sometida a juicio de pertinencia y legalidad."
+      },
+      {
+        "id": "c",
+        "text": "Los medios de prueba necesarios para su defensa",
+        "isCorrect": false,
+        "reason": "'Necesarios' no es 'pertinentes'. Es un distractor por sinonimia: parece equivalente, pero el texto constitucional dice 'pertinentes'. En GSI, la sinonimia no vale, vale la literalidad."
+      },
+      {
+        "id": "d",
+        "text": "Los medios de prueba admitidos en Derecho sin límite",
+        "isCorrect": false,
+        "reason": "La prueba debe ser además obtenida lícitamente y practicada con garantías. La expresión 'sin límite' contradice la propia configuración del derecho, que admite denegación motivada de prueba impertinente."
+      }
+    ]
+  },
+  {
+    "id": "art24-07",
+    "topic": "Artículo 24 CE - Proceso público, dilaciones, garantías",
+    "statement": "Según el artículo 24.2 CE, todos tienen derecho a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un proceso público sin dilaciones y con garantías",
+        "isCorrect": false,
+        "reason": "Falta la palabra clave 'indebidas' y el cuantificador 'todas'. El texto es 'sin dilaciones indebidas y con todas las garantías'. Omitir 'indebidas' convierte cualquier retraso en vulneración, lo que no es constitucionalmente exacto."
+      },
+      {
+        "id": "b",
+        "text": "Un proceso público sin dilaciones indebidas y con todas las garantías",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 24.2 CE. Tres elementos: publicidad (con excepciones legales), ausencia de dilaciones indebidas (retrasos no justificados e imputables al órgano judicial) y todas las garantías (contradicción, igualdad, defensa)."
+      },
+      {
+        "id": "c",
+        "text": "Un proceso secreto sin dilaciones indebidas y con todas las garantías",
+        "isCorrect": false,
+        "reason": "'Secreto' es lo contrario de 'público'. La publicidad es la regla general, aunque la ley puede limitarla (por ejemplo, protección de menores o de la moral). Invertir el término es trampa de antónimo."
+      },
+      {
+        "id": "d",
+        "text": "Un proceso público sin dilaciones indebidas y con algunas garantías",
+        "isCorrect": false,
+        "reason": "'Algunas' no es 'todas'. El 24.2 exige 'todas las garantías', no un mínimo discrecional. El cambio de cuantificador es una de las trampas más rentables para el tribunal."
+      }
+    ]
+  },
+  {
+    "id": "art24-08",
+    "topic": "Artículo 24 CE - Ser informado de la acusación y defensa",
+    "statement": "El derecho a ser informado de la acusación formulada contra ellos se reconoce en el artículo 24.2 CE y exige:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conocer los hechos imputados y su calificación para poder defenderse",
+        "isCorrect": true,
+        "reason": "Contenido del derecho según la jurisprudencia constitucional: información suficiente, clara y sin sorpresas sobre hechos y acusación, para permitir una defensa efectiva. Sin esa información, la defensa y la asistencia de letrado del mismo 24.2 quedarían vacías."
+      },
+      {
+        "id": "b",
+        "text": "Conocer solo la pena que se solicita",
+        "isCorrect": false,
+        "reason": "Conocer solo la pena es insuficiente. El acusado debe conocer los hechos y la acusación, no solo su consecuencia. El distractor reduce el derecho a su parte punitiva."
+      },
+      {
+        "id": "c",
+        "text": "Ser informado después de la sentencia",
+        "isCorrect": false,
+        "reason": "La información debe ser previa y oportuna para preparar la defensa. Informar tras la sentencia haría imposible la contradicción y vulneraría el 24.2 y la prohibición de indefensión del 24.1."
+      },
+      {
+        "id": "d",
+        "text": "Ser informado únicamente si lo solicita el letrado",
+        "isCorrect": false,
+        "reason": "Es un derecho del interesado, no una facultad condicionada a su petición. El órgano judicial debe garantizarlo de oficio. Condicionarlo a la solicitud es invertir la carga de la garantía."
+      }
+    ]
+  },
+  {
+    "id": "art24-09",
+    "topic": "Artículo 24 CE - Excepciones a declarar",
+    "statement": "El último párrafo del artículo 24.2 CE establece que la ley determinará los casos en que, por razón de parentesco o de secreto profesional, no se estará obligado a declarar sobre:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hechos presuntamente delictivos",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 24.2 CE in fine. Es una remisión a la ley: la Constitución no enumera los parientes ni las profesiones, deja que la ley procesal los determine. Por eso la respuesta correcta reproduce el objeto: hechos presuntamente delictivos."
+      },
+      {
+        "id": "b",
+        "text": "Hechos de carácter civil o administrativo",
+        "isCorrect": false,
+        "reason": "El párrafo final se limita a hechos presuntamente delictivos. Extenderlo a civil o administrativo es ampliar la excepción más allá de la literalidad constitucional."
+      },
+      {
+        "id": "c",
+        "text": "Cualquier hecho, sea o no delictivo",
+        "isCorrect": false,
+        "reason": "La excepción no es general. Está acotada a hechos presuntamente delictivos. Generalizarla es una trampa de ampliación indebida."
+      },
+      {
+        "id": "d",
+        "text": "Hechos presuntamente delictivos, salvo que lo ordene el juez",
+        "isCorrect": false,
+        "reason": "El art. 24.2 no añade esa salvedad. La ley determina los casos, pero la fórmula 'salvo que lo ordene el juez' no está en el texto constitucional y desnaturaliza la garantía."
+      }
+    ]
+  },
+  {
+    "id": "art24-10",
+    "topic": "Comparación - Artículo 24 vs Artículo 53.2 CE",
+    "statement": "El artículo 24 CE se protege, por estar incluido en la Sección 1ª del Capítulo II del Título I, mediante:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recurso de amparo ante el Tribunal Constitucional y tutela preferente y sumaria ante tribunales ordinarios",
+        "isCorrect": true,
+        "reason": "Art. 53.2 CE: los derechos de la Sección 1ª (arts. 14 a 29, incluido el 24) se tutelan por procedimiento basado en preferencia y sumariedad ante tribunales ordinarios y, en su caso, por recurso de amparo ante el Tribunal Constitucional. Es el régimen de garantía reforzada."
+      },
+      {
+        "id": "b",
+        "text": "Únicamente recurso de inconstitucionalidad",
+        "isCorrect": false,
+        "reason": "El recurso de inconstitucionalidad (art. 161 CE) impugna leyes, no protege derechos individuales vulnerados por actos concretos. No es la vía de tutela del 24."
+      },
+      {
+        "id": "c",
+        "text": "Únicamente cuestión de inconstitucionalidad",
+        "isCorrect": false,
+        "reason": "La cuestión de inconstitucionalidad la plantea un juez cuando duda de la constitucionalidad de una ley aplicable. No es un recurso del ciudadano para proteger su 24."
+      },
+      {
+        "id": "d",
+        "text": "Recurso de amparo ante el Tribunal Supremo",
+        "isCorrect": false,
+        "reason": "El amparo se interpone ante el Tribunal Constitucional, no ante el Tribunal Supremo. Confundir el órgano es una trampa clásica de sede."
+      }
+    ]
+  },
+  {
+    "id": "art24-11",
+    "topic": "Comparación - Artículo 24 CE vs Ley 39/2015",
+    "statement": "¿Cuál es la diferencia clave entre el derecho del art. 24 CE y los derechos del interesado en el procedimiento administrativo (Ley 39/2015)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 24 CE es derecho fundamental con amparo; los de la Ley 39/2015 son derechos legales de configuración ordinaria",
+        "isCorrect": true,
+        "reason": "El 24 es derecho fundamental (Sección 1ª, art. 53.2 CE, amparo). Los arts. 13 y 53 Ley 39/2015 (alegar, aportar documentos, conocer el estado, ser oído) son derechos de configuración legal en el procedimiento administrativo. No tienen amparo directo como tales, aunque su vulneración grave pueda proyectarse en el 24 si hay indefensión judicial."
+      },
+      {
+        "id": "b",
+        "text": "No hay diferencia: ambos tienen recurso de amparo",
+        "isCorrect": false,
+        "reason": "Falso. Solo los derechos de la Sección 1ª tienen amparo. Los derechos de la Ley 39/2015 se tutelan por vía administrativa y contencioso-administrativa ordinaria."
+      },
+      {
+        "id": "c",
+        "text": "El art. 24 CE solo se aplica al proceso penal y la Ley 39/2015 a todo proceso",
+        "isCorrect": false,
+        "reason": "El 24 se aplica a todo orden jurisdiccional (civil, penal, contencioso, social, militar), no solo al penal. La Ley 39/2015 se aplica al procedimiento administrativo, no al proceso judicial."
+      },
+      {
+        "id": "d",
+        "text": "La Ley 39/2015 deroga el art. 24 CE en vía administrativa",
+        "isCorrect": false,
+        "reason": "Una ley ordinaria no puede derogar la Constitución. La Ley 39/2015 desarrolla y complementa garantías administrativas, pero no sustituye ni deroga el 24 CE, que sigue siendo el parámetro constitucional."
+      }
+    ]
+  },
+  {
+    "id": "art24-12",
+    "topic": "Comparación - Artículo 24 CE vs Art. 47 CDFUE y Art. 6 CEDH",
+    "statement": "En un test GSI, te presentan la redacción del art. 47 de la Carta de Derechos Fundamentales de la UE como si fuera el art. 24 CE. ¿Cómo debes identificar el distractor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque el art. 47 CDFUE habla de tutela judicial efectiva y juez imparcial, pero no es el texto literal del 24.2 CE",
+        "isCorrect": true,
+        "reason": "El art. 47 CDFUE ('toda persona cuyos derechos garantizados por el Derecho de la Unión hayan sido violados tiene derecho a la tutela judicial efectiva...') y el art. 6 CEDH (proceso equitativo) son equivalentes funcionales, no el texto del 24 CE. En GSI, si la opción no reproduce la literalidad del 24.2 (juez ordinario predeterminado por la ley, no declarar contra sí mismos, etc.), es distractor aunque la idea sea correcta."
+      },
+      {
+        "id": "b",
+        "text": "Porque la CDFUE no reconoce la tutela judicial efectiva",
+        "isCorrect": false,
+        "reason": "Falso. La CDFUE sí la reconoce en su art. 47. Negarlo es un error material. La trampa no es que no exista, sino que no es el 24 CE."
+      },
+      {
+        "id": "c",
+        "text": "Porque el CEDH y la CDFUE no se aplican en España",
+        "isCorrect": false,
+        "reason": "Falso. Ambos se aplican en España: el CEDH por ratificación y la CDFUE por la pertenencia a la UE y el art. 10.2 CE (interpretación conforme). La diferencia es de fuente, no de inaplicabilidad."
+      },
+      {
+        "id": "d",
+        "text": "Porque el art. 24 CE y el art. 47 CDFUE tienen exactamente el mismo texto",
+        "isCorrect": false,
+        "reason": "Falso. Tienen contenido convergente pero redacción distinta. En test de literalidad, 'mismo sentido' no es 'mismo texto'. El tribunal exige la literalidad del 24 CE."
+      }
+    ]
+  }
+]

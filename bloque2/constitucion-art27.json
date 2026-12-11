@@ -1,0 +1,467 @@
+[
+  {
+    "id": "art27-q01",
+    "topic": "Artículo 27 CE - Apartado 1",
+    "statement": "Según el artículo 27.1 de la Constitución Española de 1978, ¿qué establece?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Todos tienen el derecho a la educación. Se reconoce la libertad de enseñanza.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.1 CE. Contiene dos derechos diferenciados: derecho a la educación (prestacional) y libertad de enseñanza (de no interferencia)."
+      },
+      {
+        "id": "b",
+        "text": "Todos los españoles tienen el derecho a la educación. Se reconoce la libertad de enseñanza.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Trampa clásica de tribunal. La CE dice 'todos', no 'todos los españoles'. El derecho a la educación es universal y no se restringe por nacionalidad en su enunciado constitucional."
+      },
+      {
+        "id": "c",
+        "text": "Todos tienen el deber de recibir educación. Se reconoce la libertad de cátedra.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El 27.1 habla de derecho, no de deber, y de libertad de enseñanza, no de libertad de cátedra. La libertad de cátedra está en el art. 20.1.c) CE."
+      },
+      {
+        "id": "d",
+        "text": "Todos tienen el derecho a la educación básica. Se reconoce la libertad de creación de centros.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Mezcla dos apartados. El derecho del 27.1 es a la educación en general, sin el adjetivo 'básica'. La libertad de creación de centros está en el 27.6, no en el 27.1."
+      }
+    ]
+  },
+  {
+    "id": "art27-q02",
+    "topic": "Artículo 27 CE - Apartado 2",
+    "statement": "Según el artículo 27.2 CE, ¿cuál es el objeto de la educación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.2 CE. Es la finalidad constitucional que orienta todo el sistema educativo."
+      },
+      {
+        "id": "b",
+        "text": "El pleno desarrollo de la personalidad humana en el respeto a los principios religiosos y morales de los padres.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Confunde el 27.2 con el 27.3. El respeto a las convicciones de los padres es para la formación religiosa y moral, no el objeto general de la educación."
+      },
+      {
+        "id": "c",
+        "text": "La formación profesional y la inserción laboral de los alumnos.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Es un objetivo plausible de política educativa y de leyes de desarrollo, pero no es el objeto que define el art. 27.2 CE."
+      },
+      {
+        "id": "d",
+        "text": "El desarrollo de la personalidad humana en el respeto a la libertad de cátedra.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Introduce un elemento del art. 20.1.c) que no aparece en el 27.2. El tribunal suele mezclar 27 y 20 para pillar al opositor que estudia de memoria sin distinguir artículos."
+      }
+    ]
+  },
+  {
+    "id": "art27-q03",
+    "topic": "Artículo 27 CE - Apartado 3",
+    "statement": "Según el artículo 27.3 CE, ¿a quién asiste el derecho a que sus hijos reciban la formación religiosa y moral de acuerdo con sus propias convicciones?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A los centros docentes.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Los centros no son titulares de este derecho. Los poderes públicos garantizan el derecho, pero el titular es otro sujeto."
+      },
+      {
+        "id": "b",
+        "text": "A las confesiones religiosas.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Las confesiones pueden colaborar, pero el art. 27.3 no les atribuye a ellas este derecho. Es una confusión con el art. 16 CE sobre libertad religiosa."
+      },
+      {
+        "id": "c",
+        "text": "A los padres.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal: 'Los poderes públicos garantizan el derecho que asiste a los padres para que sus hijos reciban la formación religiosa y moral que esté de acuerdo con sus propias convicciones'. Titular: padres. Garante: poderes públicos."
+      },
+      {
+        "id": "d",
+        "text": "Al Estado, que lo impartirá directamente.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El Estado garantiza, no imparte. Si el tribunal pone 'impartirá' en lugar de 'garantizarán', la opción es falsa aunque el resto suene bien."
+      }
+    ]
+  },
+  {
+    "id": "art27-q04",
+    "topic": "Artículo 27 CE - Apartado 4",
+    "statement": "Según el artículo 27.4 CE, la enseñanza básica es:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obligatoria y gratuita.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.4 CE. Es la pregunta más repetida del art. 27 en exámenes oficiales de AGE."
+      },
+      {
+        "id": "b",
+        "text": "Obligatoria, gratuita y universal hasta los 18 años.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La CE no fija edad ni duración. Que la enseñanza básica comprenda Primaria y ESO y su extensión temporal lo concreta la legislación de desarrollo, no el art. 27.4."
+      },
+      {
+        "id": "c",
+        "text": "Voluntaria y gratuita.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Cambia una sola palabra, 'obligatoria' por 'voluntaria', que es exactamente lo que busca el tribunal en el primer ejercicio GSI, donde se penaliza -0,33 por error."
+      },
+      {
+        "id": "d",
+        "text": "Obligatoria y de pago.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Contradice el segundo adjetivo del precepto. La gratuidad es parte esencial del 27.4."
+      }
+    ]
+  },
+  {
+    "id": "art27-q05",
+    "topic": "Artículo 27 CE - Apartado 5",
+    "statement": "Según el artículo 27.5 CE, los poderes públicos garantizan el derecho de todos a la educación mediante:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Una programación general de la enseñanza, con participación efectiva de todos los sectores afectados y la creación de centros docentes.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.5 CE. Son tres instrumentos: programación general, participación efectiva y creación de centros."
+      },
+      {
+        "id": "b",
+        "text": "Una programación general de la enseñanza, con participación exclusiva de los profesores y la creación de centros públicos.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Restringe dos elementos: la participación es de 'todos los sectores afectados', no solo profesores, y la creación es de centros docentes en general, no solo públicos."
+      },
+      {
+        "id": "c",
+        "text": "La inspección y homologación del sistema educativo.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Eso es el art. 27.8 CE, no el 27.5. El tribunal suele intercambiar los apartados 5 y 8 porque ambos empiezan por 'los poderes públicos'."
+      },
+      {
+        "id": "d",
+        "text": "La ayuda a los centros docentes que reúnan los requisitos que la ley establezca.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Eso es el art. 27.9 CE, fundamento de los conciertos educativos, no el mecanismo de garantía del 27.5."
+      }
+    ]
+  },
+  {
+    "id": "art27-q06",
+    "topic": "Artículo 27 CE - Apartado 6",
+    "statement": "Según el artículo 27.6 CE, ¿a quién se reconoce la libertad de creación de centros docentes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solo a las personas jurídicas.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Es la trampa más habitual de este apartado. El 27.6 no limita a personas jurídicas."
+      },
+      {
+        "id": "b",
+        "text": "Solo a las personas físicas de nacionalidad española.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Añade dos restricciones que no existen en la CE: ni solo físicas, ni solo españolas. El precepto dice 'personas físicas y jurídicas' sin exigir nacionalidad."
+      },
+      {
+        "id": "c",
+        "text": "A las personas físicas y jurídicas, dentro del respeto a los principios constitucionales.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.6 CE. El límite es el respeto a los principios constitucionales, no una autorización previa ni una nacionalidad."
+      },
+      {
+        "id": "d",
+        "text": "A las personas físicas y jurídicas, dentro del respeto al ideario del centro.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El límite constitucional es el respeto a los principios constitucionales, no al ideario. El ideario es un concepto de desarrollo, no del 27.6."
+      }
+    ]
+  },
+  {
+    "id": "art27-q07",
+    "topic": "Artículo 27 CE - Apartado 7",
+    "statement": "Según el artículo 27.7 CE, los profesores, los padres y, en su caso, los alumnos intervendrán en el control y gestión de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Todos los centros educativos sin excepción.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Es la trampa clásica. El 27.7 no se aplica a todos los centros, solo a una categoría concreta."
+      },
+      {
+        "id": "b",
+        "text": "Solo los centros públicos.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Es demasiado restrictiva. Incluye también a los concertados, porque ambos están sostenidos con fondos públicos."
+      },
+      {
+        "id": "c",
+        "text": "Todos los centros sostenidos por la Administración con fondos públicos, en los términos que la ley establezca.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.7 CE. Incluye públicos y concertados, pero excluye los privados no sostenidos con fondos públicos."
+      },
+      {
+        "id": "d",
+        "text": "Solo los centros concertados.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Confunde una parte con el todo. Los concertados están incluidos, pero no son los únicos."
+      }
+    ]
+  },
+  {
+    "id": "art27-q08",
+    "topic": "Artículo 27 CE - Apartado 8",
+    "statement": "Según el artículo 27.8 CE, ¿qué funciones corresponden a los poderes públicos respecto al sistema educativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inspeccionarlo y homologarlo para garantizar el cumplimiento de las leyes.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.8 CE. Dos verbos clave: inspeccionarán y homologarán."
+      },
+      {
+        "id": "b",
+        "text": "Inspeccionarlo y financiarlo en su totalidad.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La financiación total no está en el 27.8. La ayuda económica está en el 27.9 y condicionada a requisitos legales."
+      },
+      {
+        "id": "c",
+        "text": "Programarlo y gestionarlo directamente.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La programación general es del 27.5 y la gestión participada es del 27.7. El 27.8 es control de legalidad, no gestión directa."
+      },
+      {
+        "id": "d",
+        "text": "Homologarlo y autorizar su ideario.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La homologación sí es del 27.8, pero la autorización del ideario no aparece. Es un distractor que suena a derecho educativo pero no es texto constitucional."
+      }
+    ]
+  },
+  {
+    "id": "art27-q09",
+    "topic": "Artículo 27 CE - Apartado 9",
+    "statement": "Según el artículo 27.9 CE, los poderes públicos ayudarán a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los centros docentes que reúnan los requisitos que la ley establezca.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.9 CE. Es el fundamento constitucional de los conciertos educativos: ayuda condicionada a requisitos legales, no ayuda indiscriminada."
+      },
+      {
+        "id": "b",
+        "text": "Todos los centros docentes, sin requisitos.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Elimina la condición clave 'que reúnan los requisitos que la ley establezca'. Sin esa condición, la opción es falsa."
+      },
+      {
+        "id": "c",
+        "text": "Las Universidades, en los términos que la ley establezca.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Las Universidades y su autonomía están en el 27.10, no en el 27.9. Intercambiar 9 y 10 es una de las trampas más repetidas."
+      },
+      {
+        "id": "d",
+        "text": "Los centros sostenidos con fondos públicos para garantizar su gratuidad.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Mezcla el 27.9 con el 27.4 y el 27.7. La gratuidad es del 27.4 y la categoría 'sostenidos con fondos públicos' es del 27.7, no del 27.9."
+      }
+    ]
+  },
+  {
+    "id": "art27-q10",
+    "topic": "Artículo 27 CE - Apartado 10",
+    "statement": "Según el artículo 27.10 CE, ¿qué se reconoce?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La autonomía de las Universidades, en los términos que la ley establezca.",
+        "isCorrect": true,
+        "reason": "Correcta. Texto literal del art. 27.10 CE. Es el último apartado y el que cierra el artículo."
+      },
+      {
+        "id": "b",
+        "text": "La autonomía de las Universidades, en los términos que establezca su estatuto.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El texto dice 'en los términos que la ley establezca', no su estatuto. Cambiar 'ley' por 'estatuto' es una trampa de literalidad típica de tribunal."
+      },
+      {
+        "id": "c",
+        "text": "La autonomía de todos los centros docentes.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La autonomía que reconoce el 27.10 es solo de las Universidades, no de todos los centros."
+      },
+      {
+        "id": "d",
+        "text": "La libertad de creación de centros universitarios.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La libertad de creación de centros está en el 27.6. El 27.10 es autonomía, no creación."
+      }
+    ]
+  },
+  {
+    "id": "art27-q11",
+    "topic": "Artículo 27 CE - Protección y garantías - Art. 53.2",
+    "statement": "El derecho a la educación del artículo 27 CE, al estar en la Sección 1ª del Capítulo II del Título I, goza de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recurso de amparo ante el Tribunal Constitucional y tutela por procedimiento preferente y sumario ante los tribunales ordinarios, según el art. 53.2 CE.",
+        "isCorrect": true,
+        "reason": "Correcta. El art. 53.2 CE otorga esa doble tutela a los derechos de los arts. 14 a 29, entre los que está el 27. Por eso en GSI 2025 se preguntó por esta garantía."
+      },
+      {
+        "id": "b",
+        "text": "Solo tutela judicial ordinaria, sin recurso de amparo, por ser un derecho prestacional.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Aunque el derecho a la educación tiene dimensión prestacional, su ubicación en la Sección 1ª le da la máxima protección, incluido el amparo. La naturaleza prestacional no le quita el amparo."
+      },
+      {
+        "id": "c",
+        "text": "La misma protección que los principios rectores del Capítulo III, como la salud y la vivienda.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Salud y vivienda son principios rectores del Capítulo III (arts. 39-52), que informan la legislación pero no tienen amparo. El 27 sí lo tiene."
+      },
+      {
+        "id": "d",
+        "text": "La misma protección que la propiedad privada del art. 33 CE.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El art. 33 está en la Sección 2ª del Capítulo II. Vincula a los poderes públicos, pero queda fuera del procedimiento preferente y sumario y del amparo del art. 53.2."
+      }
+    ]
+  },
+  {
+  "id": "art27-q12",
+  "topic": "Artículo 27 CE - Comparación - Art. 55 y suspensión",
+  "statement": "En relación con la suspensión de derechos del artículo 55.1 CE en estado de excepción o de sitio, ¿cuál de las siguientes afirmaciones es correcta?",
+  "options": [
+    {
+      "id": "a",
+      "text": "El derecho a la educación del art. 27 CE puede suspenderse en estado de excepción.",
+      "isCorrect": false,
+      "reason": "Incorrecta. Trampa clásica. El art. 55.1 CE enumera de forma cerrada los derechos suspendibles: 17, 18.2 y 18.3, 19, 20.1.a) y d) y 20.5, 21, 28.2 y 37.2. El art. 27 NO está en esa lista, por lo que no es suspendible por esta vía aunque esté en la Sección 1ª."
+    },
+    {
+      "id": "b",
+      "text": "El derecho de huelga del art. 28.2 CE puede suspenderse en estado de excepción o de sitio.",
+      "isCorrect": true,
+      "reason": "Correcta. El art. 28.2 CE sí está expresamente incluido en el art. 55.1 CE. Esta fue la respuesta correcta en la pregunta INAP GSI 2022 sobre qué derecho podía suspenderse en estado de excepción."
+    },
+    {
+      "id": "c",
+      "text": "El art. 27 CE puede suspenderse en estado de alarma.",
+      "isCorrect": false,
+      "reason": "Incorrecta por dos motivos: 1) el estado de alarma (art. 116 CE) no permite suspender derechos fundamentales, solo limitarlos; 2) el 27 ni siquiera está en la lista del 55.1 para excepción/sitio."
+    },
+    {
+      "id": "d",
+      "text": "Todos los derechos de la Sección 1ª pueden suspenderse en estado de excepción.",
+      "isCorrect": false,
+      "reason": "Incorrecta. Es la generalización que busca el tribunal. Que un derecho esté en la Sección 1ª le da amparo del art. 53.2, pero NO implica que sea suspendible. La suspensión del 55.1 es una lista cerrada, no toda la Sección 1ª. Por ejemplo, el 27, el 15 o el 16 no están en ella."
+    }
+  ]
+},
+  {
+    "id": "art27-q13",
+    "topic": "Artículo 27 CE - Comparación - Art. 20 y Art. 16",
+    "statement": "¿Cuál de las siguientes afirmaciones NO está recogida en el artículo 27 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los poderes públicos garantizan el derecho que asiste a los padres para que sus hijos reciban la formación religiosa y moral que esté de acuerdo con sus propias convicciones.",
+        "isCorrect": false,
+        "reason": "Incorrecta como respuesta a 'NO está'. Esta afirmación SÍ está en el art. 27.3 CE. Si marcas esta opción, caes en la trampa de no leer el enunciado 'NO'."
+      },
+      {
+        "id": "b",
+        "text": "A expresar y difundir libremente los pensamientos, ideas y opiniones mediante la palabra, el escrito o cualquier otro medio de reproducción.",
+        "isCorrect": true,
+        "reason": "Correcta. Es la opción que NO está en el 27. Es el art. 20.1.a) CE, libertad de expresión. Es el distractor favorito del tribunal en preguntas '¿cuál NO está recogido en el 27?'."
+      },
+      {
+        "id": "c",
+        "text": "La enseñanza básica es obligatoria y gratuita.",
+        "isCorrect": false,
+        "reason": "Incorrecta como respuesta a 'NO está'. SÍ está en el art. 27.4 CE."
+      },
+      {
+        "id": "d",
+        "text": "Se reconoce la autonomía de las Universidades, en los términos que la ley establezca.",
+        "isCorrect": false,
+        "reason": "Incorrecta como respuesta a 'NO está'. SÍ está en el art. 27.10 CE."
+      }
+    ]
+  },
+  {
+    "id": "art27-q14",
+    "topic": "Artículo 27 CE - Comparación - Art. 20.1.c y Art. 16",
+    "statement": "Señale la opción correcta sobre la distinción entre el art. 27 y otros derechos:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La libertad de cátedra se reconoce en el art. 27.1 CE.",
+        "isCorrect": false,
+        "reason": "Incorrecta. La libertad de cátedra está en el art. 20.1.c) CE. El 27.1 reconoce libertad de enseñanza, que no es lo mismo. En GSI esta confusión es un clásico."
+      },
+      {
+        "id": "b",
+        "text": "La libertad ideológica, religiosa y de culto se reconoce en el art. 27.3 CE.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Esa libertad está en el art. 16 CE. El 27.3 es el derecho de los padres a la formación religiosa y moral de sus hijos, una manifestación concreta, no la libertad religiosa general."
+      },
+      {
+        "id": "c",
+        "text": "La libertad de enseñanza del art. 27.1 y la libertad de cátedra del art. 20.1.c) son derechos distintos, aunque relacionados.",
+        "isCorrect": true,
+        "reason": "Correcta. El 27.1 protege la libertad de enseñanza como derecho a organizar y desarrollar actividad educativa sin interferencia. El 20.1.c) protege la libertad de cátedra del docente en el ejercicio de su función. Distinguirlos es lo que evalúa el tribunal."
+      },
+      {
+        "id": "d",
+        "text": "La limitación del uso de la informática para garantizar el honor y la intimidad está en el art. 27.8 CE.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Esa limitación está en el art. 18.4 CE, fundamento de la protección de datos y muy preguntado en GSI. El 27.8 es inspección y homologación del sistema educativo."
+      }
+    ]
+  },
+  {
+    "id": "art27-q15",
+    "topic": "Artículo 27 CE - Comparación - Leyes de desarrollo y reforma",
+    "statement": "¿Cuál de las siguientes afirmaciones sobre el desarrollo y reforma del art. 27 CE es correcta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 27 se desarrolla por ley ordinaria, porque es un derecho prestacional.",
+        "isCorrect": false,
+        "reason": "Incorrecta. Al estar en la Sección 1ª, su desarrollo está reservado a ley orgánica según el art. 81.1 CE. Por eso LODE, LOE, LOMLOE y LOSU son leyes orgánicas."
+      },
+      {
+        "id": "b",
+        "text": "La LOMLOE (LO 3/2020) es ley orgánica porque modifica la LOE y desarrolla el derecho fundamental del art. 27 CE.",
+        "isCorrect": true,
+        "reason": "Correcta. La LOMLOE es LO 3/2020, de modificación de la LO 2/2006 de Educación. Su carácter orgánico deriva de desarrollar el art. 27, derecho fundamental de la Sección 1ª."
+      },
+      {
+        "id": "c",
+        "text": "La reforma del art. 27 se hace por el procedimiento ordinario del art. 167 CE.",
+        "isCorrect": false,
+        "reason": "Incorrecta. El art. 27 está en la Sección 1ª del Capítulo II del Título I, por lo que su reforma exige el procedimiento agravado del art. 168 CE, no el ordinario del 167."
+      },
+      {
+        "id": "d",
+        "text": "La LODE y la LOSU son leyes ordinarias porque regulan centros y universidades.",
+        "isCorrect": false,
+        "reason": "Incorrecta. LODE es LO 8/1985 y LOSU es LO 2/2023. Ambas son orgánicas precisamente porque desarrollan el art. 27 CE."
+      }
+    ]
+  }
+]

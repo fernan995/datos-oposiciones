@@ -1,0 +1,436 @@
+[
+  {
+    "id": "art18-01",
+    "topic": "Artículo 18.1 CE - Contenido",
+    "statement": "Según el artículo 18.1 de la Constitución Española, se garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen. ¿Cuál de las siguientes redacciones reproduce EXACTAMENTE el contenido del precepto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Se garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen.",
+        "isCorrect": true,
+        "reason": "Es la reproducción literal del art. 18.1 CE. Las tres notas son esenciales: honor, intimidad personal Y familiar, y propia imagen. Si falta 'familiar' o 'propia', la opción es incorrecta en examen."
+      },
+      {
+        "id": "b",
+        "text": "Se garantiza el derecho al honor, a la intimidad personal y a la imagen.",
+        "isCorrect": false,
+        "reason": "Trampa clásica: omite 'familiar' en la intimidad y 'propia' en la imagen. En test de literalidad, una omisión convierte la opción en falsa aunque parezca correcta."
+      },
+      {
+        "id": "c",
+        "text": "Se garantiza el derecho al honor, a la intimidad personal y familiar y a la protección de datos.",
+        "isCorrect": false,
+        "reason": "La protección de datos es un derecho autónomo que deriva del art. 18.4 CE según el Tribunal Constitucional, no del art. 18.1 CE. Confundir 18.1 con 18.4 es un error frecuente en GSI."
+      },
+      {
+        "id": "d",
+        "text": "Se garantiza el derecho al honor, a la intimidad y a la propia imagen, salvo resolución judicial.",
+        "isCorrect": false,
+        "reason": "El art. 18.1 no establece la excepción de la resolución judicial. Esa excepción es propia del art. 18.2 (domicilio) y del art. 18.3 (secreto de las comunicaciones). Mezclar apartados es una trampa habitual."
+      }
+    ]
+  },
+  {
+    "id": "art18-02",
+    "topic": "Artículo 18.2 CE - Inviolabilidad del domicilio",
+    "statement": "Según el art. 18.2 CE, el domicilio es inviolable. ¿En qué supuestos puede realizarse una entrada o registro en él?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Con consentimiento del titular, con resolución judicial o en caso de flagrante delito.",
+        "isCorrect": true,
+        "reason": "Son los tres únicos supuestos del art. 18.2 CE. Hay que memorizar el sujeto exacto: 'titular', no propietario ni morador, y el tipo de resolución: judicial, no administrativa."
+      },
+      {
+        "id": "b",
+        "text": "Con consentimiento del propietario, con resolución administrativa o en caso de flagrante delito.",
+        "isCorrect": false,
+        "reason": "Doble trampa: el texto dice 'titular', no 'propietario' (el titular puede ser arrendatario, usufructuario, etc.), y exige 'resolución judicial', no administrativa. Una resolución administrativa no habilita la entrada."
+      },
+      {
+        "id": "c",
+        "text": "Con consentimiento del titular o con resolución judicial, salvo que exista autorización policial motivada.",
+        "isCorrect": false,
+        "reason": "La autorización policial no aparece en el art. 18.2 CE. La policía puede actuar en flagrante delito, pero no puede autorizarse a sí misma una entrada. La garantía es judicial."
+      },
+      {
+        "id": "d",
+        "text": "Únicamente con resolución judicial, sin excepciones.",
+        "isCorrect": false,
+        "reason": "Olvida las otras dos excepciones constitucionales: consentimiento del titular y flagrante delito. En GSI suelen poner la versión absolutista para que parezca más garantista y, por tanto, correcta."
+      }
+    ]
+  },
+  {
+    "id": "art18-03",
+    "topic": "Artículo 18.3 CE - Secreto de las comunicaciones",
+    "statement": "Según el art. 18.3 CE, se garantiza el secreto de las comunicaciones y, en especial, de las postales, telegráficas y telefónicas, salvo:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resolución judicial.",
+        "isCorrect": true,
+        "reason": "Es la única excepción del art. 18.3 CE. A diferencia del art. 18.2, aquí NO existe la excepción de flagrante delito ni la del consentimiento del titular."
+      },
+      {
+        "id": "b",
+        "text": "Resolución judicial o flagrante delito.",
+        "isCorrect": false,
+        "reason": "Trampa de contaminación entre apartados: el flagrante delito solo está en el art. 18.2 CE (domicilio). No se puede trasladar al art. 18.3 CE."
+      },
+      {
+        "id": "c",
+        "text": "Resolución judicial o autorización del 【entity-Ministerio del Interior¦canonical_name=Ministerio del Interior】 en casos urgentes.",
+        "isCorrect": false,
+        "reason": "La Constitución no prevé autorización ministerial o gubernativa para interceptar comunicaciones. La garantía es estrictamente judicial, aunque la LECr regule supuestos de urgencia con posterior convalidación judicial."
+      },
+      {
+        "id": "d",
+        "text": "Consentimiento del titular de la línea o resolución judicial.",
+        "isCorrect": false,
+        "reason": "El consentimiento no está en el art. 18.3 CE. Es una confusión con el art. 18.2 CE. En el secreto de las comunicaciones la única salvedad constitucional es la resolución judicial."
+      }
+    ]
+  },
+  {
+    "id": "art18-04",
+    "topic": "Artículo 18.3 CE - Ámbito de las comunicaciones",
+    "statement": "En el art. 18.3 CE, la mención a las comunicaciones 'postales, telegráficas y telefónicas' debe entenderse como:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Una enumeración ejemplificativa, porque el texto dice 'y, en especial'.",
+        "isCorrect": true,
+        "reason": "El inciso 'y, en especial' indica que la lista no es cerrada. Por interpretación del Tribunal Constitucional, cubre también correo electrónico, mensajería instantánea, videollamadas y cualquier forma de comunicación privada."
+      },
+      {
+        "id": "b",
+        "text": "Una enumeración cerrada y taxativa, limitada a esos tres medios.",
+        "isCorrect": false,
+        "reason": "Si fuera cerrada, el correo electrónico quedaría fuera de la garantía constitucional, lo cual es contrario a la jurisprudencia. La trampa está en leer la lista sin el 'en especial'."
+      },
+      {
+        "id": "c",
+        "text": "Una enumeración que excluye las comunicaciones por internet por ser posteriores a 1978.",
+        "isCorrect": false,
+        "reason": "La Constitución se interpreta de forma evolutiva. El hecho de que internet no existiera en 1978 no excluye su protección. El art. 18.3 protege el secreto, no la tecnología concreta."
+      },
+      {
+        "id": "d",
+        "text": "Una enumeración que solo protege el contenido, no los metadatos.",
+        "isCorrect": false,
+        "reason": "Aunque en test se distingue contenido y metadatos (Ley 25/2007), el art. 18.3 CE protege la comunicación en su conjunto. La distinción contenido/metadatos es de legislación de desarrollo, no del texto constitucional."
+      }
+    ]
+  },
+  {
+    "id": "art18-05",
+    "topic": "Artículo 18.4 CE - Uso de la informática",
+    "statement": "Según el art. 18.4 CE, la ley limitará el uso de la informática para garantizar:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El honor y la intimidad personal y familiar de los ciudadanos y el pleno ejercicio de sus derechos.",
+        "isCorrect": true,
+        "reason": "Es la fórmula completa del art. 18.4 CE. La segunda parte ('y el pleno ejercicio de sus derechos') se suele omitir en las opciones falsas para hacerlas parecer correctas."
+      },
+      {
+        "id": "b",
+        "text": "El honor y la intimidad personal y familiar de los ciudadanos.",
+        "isCorrect": false,
+        "reason": "Está incompleta. Falta 'y el pleno ejercicio de sus derechos'. En preguntas de literalidad, una opción incompleta es falsa aunque lo que dice sea cierto."
+      },
+      {
+        "id": "c",
+        "text": "La seguridad nacional y el secreto de las comunicaciones.",
+        "isCorrect": false,
+        "reason": "Mezcla fines: la seguridad nacional no está en el 18.4 y el secreto de las comunicaciones es el 18.3. El 18.4 es un mandato al legislador para limitar la informática como garantía de derechos."
+      },
+      {
+        "id": "d",
+        "text": "El uso de internet y de las redes sociales por las Administraciones Públicas.",
+        "isCorrect": false,
+        "reason": "El texto dice 'el uso de la informática', no 'el uso de internet', y no lo limita a las Administraciones Públicas. La limitación es general y habilita la legislación de protección de datos."
+      }
+    ]
+  },
+  {
+    "id": "art18-06",
+    "topic": "Art. 18 CE - Ubicación sistemática y protección",
+    "statement": "El artículo 18 CE se encuentra en la Sección 1ª del Capítulo II del Título I (arts. 14 a 29). ¿Qué consecuencias tiene esa ubicación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Protección reforzada: reserva de ley orgánica, recurso de amparo y procedimiento preferente y sumario.",
+        "isCorrect": true,
+        "reason": "Los derechos de la Sección 1ª tienen el máximo nivel de protección: art. 53.2 CE (amparo y procedimiento preferente y sumario) y art. 81 CE (reserva de ley orgánica para su desarrollo). Es clave para GSI."
+      },
+      {
+        "id": "b",
+        "text": "Protección ordinaria: solo pueden desarrollarse por ley ordinaria y no cabe recurso de amparo.",
+        "isCorrect": false,
+        "reason": "Eso corresponde a los derechos de la Sección 2ª (arts. 30 a 38) o a los principios rectores del Capítulo III. El art. 18 está en la Sección 1ª, con protección reforzada."
+      },
+      {
+        "id": "c",
+        "text": "Pueden ser suspendidos en estado de alarma, excepción y sitio sin límites.",
+        "isCorrect": false,
+        "reason": "El art. 55 CE permite suspender ciertos derechos en excepción y sitio, pero con límites y procedimiento. Además, el estado de alarma por sí solo no suspende el art. 18. No es una suspensión libre."
+      },
+      {
+        "id": "d",
+        "text": "Solo son invocables ante la jurisdicción ordinaria si una ley los desarrolla, sin amparo directo.",
+        "isCorrect": false,
+        "reason": "Es al revés: por estar en la Sección 1ª, son directamente invocables y amparables. La necesidad de desarrollo legal no elimina su eficacia directa como derechos fundamentales."
+      }
+    ]
+  },
+  {
+    "id": "art18-07",
+    "topic": "Art. 18.4 vs LOPDGDD y RGPD",
+    "statement": "¿Qué relación existe entre el art. 18.4 CE, el RGPD y la LO 3/2018 (LOPDGDD)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 18.4 es el anclaje constitucional; el RGPD es la norma europea directamente aplicable y la LOPDGDD adapta y completa su aplicación en España, incluyendo los derechos digitales.",
+        "isCorrect": true,
+        "reason": "Es la arquitectura correcta para GSI: Constitución (18.4) -> Reglamento (UE) 2016/679 -> LO 3/2018. La LOPDGDD no sustituye al RGPD, lo desarrolla y añade el Título X sobre derechos digitales."
+      },
+      {
+        "id": "b",
+        "text": "La LOPDGDD deroga el RGPD en España y desarrolla directamente el art. 18.1 CE.",
+        "isCorrect": false,
+        "reason": "Doble error: un reglamento europeo no puede ser derogado por una ley nacional, y la LOPDGDD desarrolla principalmente el art. 18.4 CE, no el 18.1 CE (que desarrolla la LO 1/1982)."
+      },
+      {
+        "id": "c",
+        "text": "El RGPD desarrolla el art. 18.1 CE y la LOPDGDD desarrolla el art. 20 CE.",
+        "isCorrect": false,
+        "reason": "Confusión de anclajes: el RGPD y la LOPDGDD se anclan en el art. 18.4 CE (limitación de la informática y protección de datos). El art. 20 CE es libertad de expresión e información."
+      },
+      {
+        "id": "d",
+        "text": "El art. 18.4 CE fue derogado por la LOPDGDD al entrar en vigor el RGPD.",
+        "isCorrect": false,
+        "reason": "La Constitución no se deroga por una ley orgánica ni por un reglamento europeo. El art. 18.4 sigue vigente y es la base constitucional de toda la normativa de protección de datos."
+      }
+    ]
+  },
+  {
+    "id": "art18-08",
+    "topic": "Art. 18.1 vs Protección de datos",
+    "statement": "Según la jurisprudencia del Tribunal Constitucional, ¿cómo se relacionan el derecho a la intimidad (art. 18.1 CE) y el derecho a la protección de datos (art. 18.4 CE)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Son derechos autónomos: la intimidad protege un ámbito reservado frente a intromisiones; la protección de datos otorga un poder de control sobre los datos personales, aunque no sean íntimos.",
+        "isCorrect": true,
+        "reason": "Es la doctrina de las SSTC 292/2000 y 94/1998. La clave para GSI: un dato puede no ser íntimo (ej. nombre, DNI) y aun así estar protegido por el derecho a la protección de datos. No son el mismo derecho."
+      },
+      {
+        "id": "b",
+        "text": "Son el mismo derecho: la protección de datos es solo una manifestación de la intimidad del art. 18.1 CE.",
+        "isCorrect": false,
+        "reason": "Es la tesis superada. El TC distingue ambos derechos precisamente para proteger datos no íntimos. Si fueran lo mismo, el art. 18.4 sería redundante."
+      },
+      {
+        "id": "c",
+        "text": "La protección de datos solo protege datos íntimos o sensibles.",
+        "isCorrect": false,
+        "reason": "Error frecuente: el RGPD protege cualquier dato personal que identifique a una persona, no solo datos sensibles (art. 9 RGPD). Un email profesional también es dato personal."
+      },
+      {
+        "id": "d",
+        "text": "La intimidad protege datos, y la protección de datos protege el honor y la imagen.",
+        "isCorrect": false,
+        "reason": "Invierte los objetos: honor e imagen están en el 18.1, junto con la intimidad. La protección de datos (18.4) tiene como objeto el control sobre los datos personales."
+      }
+    ]
+  },
+  {
+    "id": "art18-09",
+    "topic": "Art. 18.1 vs LO 1/1982",
+    "statement": "Una persona publica en redes sociales la fotografía de otra sin su consentimiento, en un contexto que afecta a su imagen. ¿Qué norma desarrolla civilmente la protección del art. 18.1 CE en este caso?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La Ley Orgánica 1/1982, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen.",
+        "isCorrect": true,
+        "reason": "La LO 1/1982 es el desarrollo civil del art. 18.1 CE: define intromisiones ilegítimas, consentimiento, y la tutela civil (incluida indemnización). Es la ley que hay que citar, no la Constitución directamente, cuando se pregunta por la vía civil."
+      },
+      {
+        "id": "b",
+        "text": "La LO 3/2018, de Protección de Datos y Garantía de los Derechos Digitales.",
+        "isCorrect": false,
+        "reason": "La LOPDGDD desarrolla el art. 18.4 CE y puede aplicarse si la foto es un dato personal tratado, pero la protección civil del derecho a la propia imagen es LO 1/1982. En examen, si preguntan por 'honor, intimidad e imagen' en vía civil, es LO 1/1982."
+      },
+      {
+        "id": "c",
+        "text": "El Código Penal, artículos 197 y siguientes.",
+        "isCorrect": false,
+        "reason": "El CP protege penalmente la intimidad (descubrimiento y revelación de secretos), pero la pregunta plantea tutela civil por la imagen. Confundir vía civil y vía penal es una trampa típica."
+      },
+      {
+        "id": "d",
+        "text": "La Ley 34/2002, de Servicios de la Sociedad de la Información (LSSI).",
+        "isCorrect": false,
+        "reason": "La LSSI regula prestadores de servicios y comercio electrónico, no la protección civil del honor y la imagen. Es un distractor plausible por ser 'ley de internet', pero no es la ley de desarrollo del 18.1."
+      }
+    ]
+  },
+  {
+    "id": "art18-10",
+    "topic": "Art. 18.2 vs LECr - Entrada y registro",
+    "statement": "La Ley de Enjuiciamiento Criminal (LECr) regula la entrada y registro en domicilio. ¿Cuál es la relación entre la LECr y el art. 18.2 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 18.2 CE fija CUÁNDO se puede entrar (consentimiento, resolución judicial o flagrante delito); la LECr regula CÓMO se practica la diligencia (auto motivado, procedimiento, garantías).",
+        "isCorrect": true,
+        "reason": "Distinción clave para GSI: Constitución = garantía y supuestos habilitantes; LECr = procedimiento. No hay que confundir el fundamento constitucional con el trámite procesal."
+      },
+      {
+        "id": "b",
+        "text": "La LECr puede ampliar los supuestos del art. 18.2 CE y permitir entradas con autorización administrativa.",
+        "isCorrect": false,
+        "reason": "Una ley ordinaria no puede ampliar ni recortar una garantía constitucional. Los supuestos son los del art. 18.2 CE. La LECr los desarrolla procedimentalmente, no los sustituye."
+      },
+      {
+        "id": "c",
+        "text": "El art. 18.2 CE regula el procedimiento y la LECr regula los supuestos habilitantes.",
+        "isCorrect": false,
+        "reason": "Invierte los papeles. La Constitución no regula el procedimiento detallado de la diligencia; esa es función de la LECr."
+      },
+      {
+        "id": "d",
+        "text": "En caso de flagrante delito, la LECr exige siempre auto judicial previo.",
+        "isCorrect": false,
+        "reason": "El flagrante delito es precisamente la excepción que permite entrar sin auto previo. Exigir auto en flagrante delito anula la excepción constitucional."
+      }
+    ]
+  },
+  {
+    "id": "art18-11",
+    "topic": "Art. 18.3 vs LO 13/2015 y Ley 25/2007",
+    "statement": "En materia de secreto de las comunicaciones (art. 18.3 CE), ¿cuál es la diferencia entre interceptar el contenido de una comunicación y conservar datos de tráfico?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interceptar el contenido requiere resolución judicial (LO 13/2015 que modifica la LECr); conservar datos de tráfico es una obligación de los operadores regulada por la Ley 25/2007, distinta de la interceptación.",
+        "isCorrect": true,
+        "reason": "Es la distinción que más preguntan en GSI: contenido vs metadatos. Interceptar = conocer lo que se dice (18.3, resolución judicial). Conservar = guardar quién, cuándo, dónde y duración (Ley 25/2007). No son lo mismo."
+      },
+      {
+        "id": "b",
+        "text": "Ambas son lo mismo y ambas requieren flagrante delito.",
+        "isCorrect": false,
+        "reason": "Ni son lo mismo ni requieren flagrante delito. El flagrante delito no está en el 18.3. Mezclar contenido y metadatos es un error de concepto."
+      },
+      {
+        "id": "c",
+        "text": "Conservar datos de tráfico requiere resolución judicial y la interceptación solo requiere autorización administrativa.",
+        "isCorrect": false,
+        "reason": "Invierte las garantías: la interceptación es la más intrusiva y exige resolución judicial. La conservación es una obligación legal general de los operadores, no una medida individual autorizada caso a caso."
+      },
+      {
+        "id": "d",
+        "text": "La Ley 25/2007 regula la interceptación de comunicaciones telefónicas.",
+        "isCorrect": false,
+        "reason": "La Ley 25/2007 regula la conservación de datos generados o tratados en la prestación de servicios de comunicaciones electrónicas. La interceptación se regula en la LECr tras la reforma de la LO 13/2015."
+      }
+    ]
+  },
+  {
+    "id": "art18-12",
+    "topic": "Art. 18.1 vs Art. 20 CE - Conflicto de derechos",
+    "statement": "Un medio publica datos veraces sobre la vida privada de una persona sin relevancia pública. La persona invoca el art. 18.1 CE y el medio el art. 20.1.d) CE. ¿Cómo se resuelve el conflicto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hay jerarquía automática: se pondera caso a caso, valorando veracidad, relevancia pública, interés general y proporcionalidad.",
+        "isCorrect": true,
+        "reason": "Es la doctrina del TC: ni el 18.1 ni el 20 prevalecen siempre. La veracidad es necesaria pero no suficiente para el 20.1.d); también se exige relevancia pública. Sin relevancia pública, suele prevalecer el 18.1."
+      },
+      {
+        "id": "b",
+        "text": "Siempre prevalece la libertad de información del art. 20 CE si la información es veraz.",
+        "isCorrect": false,
+        "reason": "Trampa: la veracidad no basta. El TC exige además que la información sea de relevancia pública y contribuya a formar opinión pública. Publicar datos íntimos veraces sin interés público no está amparado."
+      },
+      {
+        "id": "c",
+        "text": "Siempre prevalece el derecho al honor y a la intimidad del art. 18.1 CE por ser anterior en el texto constitucional.",
+        "isCorrect": false,
+        "reason": "El orden numérico de los artículos no crea jerarquía. Ambos son derechos fundamentales de la Sección 1ª y se ponderan."
+      },
+      {
+        "id": "d",
+        "text": "Se resuelve aplicando la LOPDGDD, que deroga el art. 20 CE en caso de conflicto.",
+        "isCorrect": false,
+        "reason": "La LOPDGDD no deroga la Constitución. El conflicto entre dos derechos fundamentales se resuelve por ponderación constitucional, no por una ley orgánica."
+      }
+    ]
+  },
+  {
+    "id": "art18-13",
+    "topic": "Art. 18 CE - Caso práctico GSI / Videovigilancia",
+    "statement": "Una Administración instala cámaras de videovigilancia en una oficina que graban de forma continua a los empleados, sin informarles y sin evaluar la proporcionalidad. ¿Qué derechos pueden verse afectados?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Derecho a la intimidad (art. 18.1 CE) y derecho a la protección de datos (art. 18.4 CE), además de la infracción de la LOPDGDD y del RGPD.",
+        "isCorrect": true,
+        "reason": "Caso típico GSI: la imagen captada es dato personal y afecta a la intimidad. La videovigilancia debe cumplir principios RGPD/LOPDGDD: información, minimización, limitación de finalidad, proporcionalidad y plazo de conservación. Grabar sin informar y sin ponderar vulnera ambos derechos."
+      },
+      {
+        "id": "b",
+        "text": "Solo el derecho al honor del art. 18.1 CE, porque la videovigilancia no trata datos personales.",
+        "isCorrect": false,
+        "reason": "La imagen de una persona identificable ES un dato personal según el art. 4 RGPD. Decir que la videovigilancia no trata datos es un error de concepto que cae mucho en test."
+      },
+      {
+        "id": "c",
+        "text": "Solo el secreto de las comunicaciones del art. 18.3 CE.",
+        "isCorrect": false,
+        "reason": "La videovigilancia en una oficina no intercepta comunicaciones. El precepto aplicable es 18.1 (intimidad/imagen) y 18.4 (protección de datos), no 18.3."
+      },
+      {
+        "id": "d",
+        "text": "Ninguno, porque la Administración puede grabar sin límites en sus dependencias por el art. 18.2 CE.",
+        "isCorrect": false,
+        "reason": "El art. 18.2 CE protege el domicilio, no habilita a grabar. La Administración también está sometida a la Constitución y a la normativa de protección de datos. No existe una habilitación ilimitada para videovigilar."
+      }
+    ]
+  },
+  {
+    "id": "art18-14",
+    "topic": "Art. 18 CE - Repaso mixto / Trampas combinadas",
+    "statement": "Señale la afirmación CORRECTA sobre el art. 18 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 18.2 exige consentimiento del titular, resolución judicial o flagrante delito; el art. 18.3 solo admite resolución judicial; y el art. 18.4 ordena limitar por ley el uso de la informática.",
+        "isCorrect": true,
+        "reason": "Resume en una frase las tres trampas más rentables: 18.2 tiene tres supuestos, 18.3 tiene uno solo, y 18.4 es un mandato al legislador. Si dominas esta frase, dominas la mitad del artículo."
+      },
+      {
+        "id": "b",
+        "text": "El art. 18.2 y el art. 18.3 admiten ambos la entrada o interceptación en caso de flagrante delito.",
+        "isCorrect": false,
+        "reason": "Error de contaminación: solo el 18.2 admite flagrante delito. El 18.3 no lo admite."
+      },
+      {
+        "id": "c",
+        "text": "El art. 18.4 CE garantiza directamente el derecho al honor y a la propia imagen.",
+        "isCorrect": false,
+        "reason": "El honor y la propia imagen están en el 18.1. El 18.4 es el mandato de limitar la informática para garantizar honor, intimidad y pleno ejercicio de derechos, base de la protección de datos."
+      },
+      {
+        "id": "d",
+        "text": "El art. 18.1 CE protege la intimidad personal, pero no la familiar, que se protege en el art. 20 CE.",
+        "isCorrect": false,
+        "reason": "La intimidad familiar está expresamente en el 18.1 CE ('personal y familiar'). El art. 20 CE protege libertad de expresión e información, no la intimidad familiar."
+      }
+    ]
+  }
+]

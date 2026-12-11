@@ -1,0 +1,436 @@
+[
+  {
+    "id": "art19-01",
+    "topic": "Artículo 19 CE - Titular del derecho",
+    "statement": "Según el artículo 19 CE, ¿quiénes tienen derecho a elegir libremente su residencia y a circular por el territorio nacional?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los españoles",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 19 CE: 'Los españoles tienen derecho a elegir libremente su residencia y a circular por el territorio nacional'. El tribunal exige el titular exacto. Los extranjeros no son titulares por este artículo, sino por el art. 13 CE y la LO 4/2000."
+      },
+      {
+        "id": "b",
+        "text": "Todas las personas que se encuentren en España",
+        "isCorrect": false,
+        "reason": "Distractor plausible porque otros derechos del Título I sí se reconocen a 'todos'. El art. 19, sin embargo, reserva expresamente la titularidad a 'los españoles'. Es la trampa más frecuente en test."
+      },
+      {
+        "id": "c",
+        "text": "Los ciudadanos de la Unión Europea residentes en España",
+        "isCorrect": false,
+        "reason": "Los ciudadanos UE tienen derecho a circular y residir por el art. 21 TFUE y la Directiva 2004/38/CE, no por el art. 19 CE. Confundir la fuente del derecho (Derecho UE vs Constitución española) es un error de tribunal."
+      },
+      {
+        "id": "d",
+        "text": "Los españoles y los extranjeros con autorización de residencia",
+        "isCorrect": false,
+        "reason": "Los extranjeros con autorización tienen libertad de circulación y residencia conforme a la LO 4/2000 (arts. 5 y 6), en los términos que establezca la ley. No se les aplica el art. 19 CE como titulares directos."
+      }
+    ]
+  },
+  {
+    "id": "art19-02",
+    "topic": "Artículo 19 CE - Contenido completo",
+    "statement": "El artículo 19 CE reconoce:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Únicamente la libertad de residencia y de circulación por el territorio nacional",
+        "isCorrect": false,
+        "reason": "Respuesta incompleta y por tanto falsa en test literalista. El art. 19 reconoce tres derechos, no dos. Omitir el tercero es la trampa clásica."
+      },
+      {
+        "id": "b",
+        "text": "La libertad de residencia, la libertad de circulación por el territorio nacional y el derecho a entrar y salir libremente de España",
+        "isCorrect": true,
+        "reason": "Contenido completo del art. 19 CE: 1) elegir libremente su residencia, 2) circular por el territorio nacional, 3) entrar y salir libremente de España. Hay que memorizar los tres."
+      },
+      {
+        "id": "c",
+        "text": "La libertad de residencia, de circulación y la inviolabilidad del domicilio",
+        "isCorrect": false,
+        "reason": "La inviolabilidad del domicilio es el art. 18.2 CE, no el 19. Mezclar artículos vecinos (18 y 19) es un distractor típico: residencia no es domicilio."
+      },
+      {
+        "id": "d",
+        "text": "La libertad de circulación y el derecho a fijar el domicilio en cualquier Comunidad Autónoma",
+        "isCorrect": false,
+        "reason": "El art. 19 no habla de domicilio ni de Comunidades Autónomas. Además, el art. 139 CE garantiza igualdad de derechos en todo el territorio, que es distinto de la libertad de circulación del art. 19."
+      }
+    ]
+  },
+  {
+    "id": "art19-03",
+    "topic": "Artículo 19 CE - En los términos que la ley establezca",
+    "statement": "Según el texto literal del art. 19 CE, ¿qué derecho se ejerce 'en los términos que la ley establezca'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elegir libremente la residencia",
+        "isCorrect": false,
+        "reason": "El primer párrafo ('elegir libremente su residencia y circular por el territorio nacional') no lleva esa coletilla. Atribuirla al primer párrafo es un error de lectura literal."
+      },
+      {
+        "id": "b",
+        "text": "Circular por el territorio nacional",
+        "isCorrect": false,
+        "reason": "Tampoco lleva esa coletilla en el texto literal. La circulación se enuncia sin remisión expresa a la ley en el primer párrafo."
+      },
+      {
+        "id": "c",
+        "text": "Entrar y salir libremente de España",
+        "isCorrect": true,
+        "reason": "Texto literal, segundo párrafo: 'Asimismo, tienen derecho a entrar y salir libremente de España en los términos que la ley establezca'. La coletilla va unida gramaticalmente solo a entrar/salir."
+      },
+      {
+        "id": "d",
+        "text": "Todos los derechos reconocidos en el art. 19",
+        "isCorrect": false,
+        "reason": "Distractor de generalización. Aunque doctrinalmente todos los derechos pueden desarrollarse por ley, el examen GSI es literalista: la frase aparece solo en el segundo párrafo, para entrar/salir."
+      }
+    ]
+  },
+  {
+    "id": "art19-04",
+    "topic": "Artículo 19 CE - Límite por motivos políticos o ideológicos",
+    "statement": "El art. 19 CE establece que 'este derecho no podrá ser limitado por motivos políticos o ideológicos'. ¿A qué derecho se refiere 'este derecho' en el texto literal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A la libertad de residencia",
+        "isCorrect": false,
+        "reason": "La frase cierra el segundo párrafo, no el primero. Aplicarla a la residencia es una extensión que el tribunal no admite en preguntas literales."
+      },
+      {
+        "id": "b",
+        "text": "A la libertad de circulación por el territorio nacional",
+        "isCorrect": false,
+        "reason": "Mismo error: la frase no está en el primer párrafo. La circulación no lleva en el texto literal esa prohibición específica."
+      },
+      {
+        "id": "c",
+        "text": "A entrar y salir libremente de España",
+        "isCorrect": true,
+        "reason": "Texto literal: 'Asimismo, tienen derecho a entrar y salir libremente de España en los términos que la ley establezca. Este derecho no podrá ser limitado por motivos políticos o ideológicos'. 'Este derecho' remite al derecho inmediatamente anterior: entrar/salir."
+      },
+      {
+        "id": "d",
+        "text": "A todos los derechos del Título I",
+        "isCorrect": false,
+        "reason": "Generalización incorrecta. La prohibición de limitación por motivos políticos o ideológicos está anclada en el art. 19, segundo párrafo, no en todo el Título I."
+      }
+    ]
+  },
+  {
+    "id": "art19-05",
+    "topic": "Artículo 19 CE - Ubicación sistemática",
+    "statement": "¿Dónde se ubica el art. 19 CE dentro de la Constitución?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Título I, Capítulo II, Sección 1ª (arts. 14 a 29)",
+        "isCorrect": true,
+        "reason": "Ubicación correcta: Título I 'De los derechos y deberes fundamentales', Capítulo II 'Derechos y libertades', Sección 1ª 'De los derechos fundamentales y de las libertades públicas'. Por eso tiene la protección reforzada del art. 53 CE."
+      },
+      {
+        "id": "b",
+        "text": "Título I, Capítulo II, Sección 2ª (arts. 30 a 38)",
+        "isCorrect": false,
+        "reason": "La Sección 2ª es 'De los derechos y deberes de los ciudadanos' (arts. 30-38). El art. 19 no está ahí. Confundir secciones es un fallo de ubicación sistemática muy penalizado."
+      },
+      {
+        "id": "c",
+        "text": "Título Preliminar (arts. 1 a 9)",
+        "isCorrect": false,
+        "reason": "El Título Preliminar contiene principios generales (Estado social, soberanía, etc.), no el catálogo de derechos fundamentales. El art. 19 no puede estar ahí."
+      },
+      {
+        "id": "d",
+        "text": "Título I, Capítulo III (arts. 39 a 52)",
+        "isCorrect": false,
+        "reason": "El Capítulo III son los principios rectores de la política social y económica, que no tienen la misma garantía que la Sección 1ª. El art. 19 tiene garantía reforzada, luego no es Capítulo III."
+      }
+    ]
+  },
+  {
+    "id": "art19-06",
+    "topic": "Artículo 19 CE - Garantía y desarrollo",
+    "statement": "¿Cómo se desarrolla y garantiza el art. 19 CE conforme a los arts. 53 y 81 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Por ley ordinaria y con recurso de amparo solo si lo decide el legislador",
+        "isCorrect": false,
+        "reason": "Falso. Al estar en la Sección 1ª, su desarrollo exige Ley Orgánica (art. 81 CE) y tiene amparo constitucional (art. 53.2 CE). No es ley ordinaria."
+      },
+      {
+        "id": "b",
+        "text": "Por Ley Orgánica, respetando su contenido esencial, con tutela preferente y sumaria y recurso de amparo",
+        "isCorrect": true,
+        "reason": "Art. 53.1 CE: solo por ley que en todo caso deberá respetar su contenido esencial y que vincula a todos los poderes públicos. Art. 53.2 CE: tutela por procedimiento preferente y sumario + recurso de amparo. Art. 81 CE: desarrollo por Ley Orgánica."
+      },
+      {
+        "id": "c",
+        "text": "Por Real Decreto y sin posibilidad de recurso de amparo",
+        "isCorrect": false,
+        "reason": "Un Real Decreto no puede desarrollar un derecho de la Sección 1ª. Además, el art. 53.2 CE reconoce expresamente el amparo para los arts. 14 a 29."
+      },
+      {
+        "id": "d",
+        "text": "Por Ley Orgánica pero sin necesidad de respetar su contenido esencial",
+        "isCorrect": false,
+        "reason": "El art. 53.1 CE exige que la ley que regule el ejercicio de estos derechos respete en todo caso su contenido esencial. Omitir ese límite es el distractor."
+      }
+    ]
+  },
+  {
+    "id": "art19-07",
+    "topic": "Artículo 19 CE - Suspensión art. 55.1",
+    "statement": "¿Puede suspenderse el derecho reconocido en el art. 19 CE cuando se declare el estado de excepción o de sitio?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, nunca puede suspenderse",
+        "isCorrect": false,
+        "reason": "Falso. El art. 55.1 CE incluye expresamente el art. 19 entre los derechos suspendibles en excepción o sitio."
+      },
+      {
+        "id": "b",
+        "text": "Sí, conforme al art. 55.1 CE, en estado de excepción o de sitio",
+        "isCorrect": true,
+        "reason": "Art. 55.1 CE: 'Los derechos reconocidos en los artículos 17, 18, apartados 2 y 3, artículos 19, 20... podrán ser suspendidos cuando se acuerde la declaración del estado de excepción o de sitio'. El 19 está en la lista."
+      },
+      {
+        "id": "c",
+        "text": "Sí, también en estado de alarma",
+        "isCorrect": false,
+        "reason": "El art. 55.1 CE solo prevé excepción y sitio. El estado de alarma (art. 116 CE) no permite suspender derechos fundamentales, solo limitarlos en los términos de su ley orgánica. Es una trampa habitual."
+      },
+      {
+        "id": "d",
+        "text": "Solo en estado de sitio, no en estado de excepción",
+        "isCorrect": false,
+        "reason": "El art. 55.1 CE dice 'estado de excepción o de sitio'. Ambas declaraciones permiten suspender el art. 19. Restringirlo solo a sitio es incorrecto."
+      }
+    ]
+  },
+  {
+    "id": "art19-08",
+    "topic": "Artículo 19 CE - Suspensión individual art. 55.2 CORREGIDO",
+    "statement": "¿Puede suspenderse el art. 19 CE de forma individual, para personas determinadas, en relación con investigaciones de bandas armadas o elementos terroristas, conforme al art. 55.2 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, junto con los arts. 17.2 y 18.2 y 18.3",
+        "isCorrect": false,
+        "reason": "ERROR CLÁSICO Y MUY PENALIZADO. El art. 55.2 CE solo permite suspender individualmente los arts. 17.2 y 18.2 y 18.3. El art. 19 NO está en esa lista. Incluirlo es la trampa que más cae."
+      },
+      {
+        "id": "b",
+        "text": "No, el art. 55.2 CE solo permite suspender individualmente los arts. 17.2 y 18.2 y 18.3",
+        "isCorrect": true,
+        "reason": "Texto literal del art. 55.2 CE: 'los derechos reconocidos en los artículos 17, apartado 2, y 18, apartados 2 y 3, pueden ser suspendidos para personas determinadas...'. El 19 solo se suspende por vía general del 55.1 (excepción o sitio), nunca por vía individual del 55.2."
+      },
+      {
+        "id": "c",
+        "text": "Sí, todos los derechos del art. 55.1 pueden suspenderse también por la vía del 55.2",
+        "isCorrect": false,
+        "reason": "Falso por generalización. El 55.1 y el 55.2 tienen listas diferentes. El 55.1 es suspensión general (excepción/sitio) con lista amplia; el 55.2 es suspensión individual (terrorismo) con lista reducida a 17.2 y 18.2-18.3."
+      },
+      {
+        "id": "d",
+        "text": "Sí, pero solo con autorización del Congreso sin intervención judicial",
+        "isCorrect": false,
+        "reason": "Doble error: 1) el 19 no es suspendible por 55.2; 2) el 55.2 exige 'necesaria intervención judicial y el adecuado control parlamentario'. Omitir la intervención judicial es otro distractor."
+      }
+    ]
+  },
+  {
+    "id": "art19-09",
+    "topic": "Comparación - Art. 13 CE y extranjeros",
+    "statement": "Un ciudadano marroquí con residencia legal en España quiere cambiar de ciudad de residencia dentro de España. ¿Qué norma fundamenta su derecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 19 CE directamente, porque dice 'los españoles'",
+        "isCorrect": false,
+        "reason": "Contradicción interna: si el art. 19 dice 'los españoles', no puede fundamentar directamente el derecho de un extranjero. Es la trampa de aplicar el 19 a quien no es titular."
+      },
+      {
+        "id": "b",
+        "text": "El art. 13 CE en relación con la LO 4/2000, que reconoce a los extranjeros la libertad de circulación y residencia en los términos de la ley",
+        "isCorrect": true,
+        "reason": "Art. 13 CE: los extranjeros gozarán en España de las libertades públicas del Título I en los términos que establezcan los tratados y la ley. La LO 4/2000 (arts. 5 y 6) concreta ese derecho para extranjeros, condicionado a su situación administrativa."
+      },
+      {
+        "id": "c",
+        "text": "El art. 19 de la LO 4/2000",
+        "isCorrect": false,
+        "reason": "Trampa de número de artículo. El art. 19 LO 4/2000 regula los efectos de la reagrupación familiar en circunstancias especiales, no la libertad de circulación. No confundir art. 19 CE con art. 19 LO 4/2000."
+      },
+      {
+        "id": "d",
+        "text": "Ninguna norma, los extranjeros no pueden cambiar de residencia",
+        "isCorrect": false,
+        "reason": "Falso. Los extranjeros con autorización sí tienen derecho a elegir residencia y circular, conforme a la LO 4/2000. Negarlo es desconocer el art. 13 CE."
+      }
+    ]
+  },
+  {
+    "id": "art19-10",
+    "topic": "Comparación - LO 4/2000 y art. 19 LO 4/2000",
+    "statement": "¿Qué regula el art. 19 de la Ley Orgánica 4/2000 de Extranjería?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La libertad de residencia y circulación de los españoles",
+        "isCorrect": false,
+        "reason": "Esa es la materia del art. 19 CE, no del art. 19 LO 4/2000. Confundir la ley a la que pertenece el artículo es un error de tribunal."
+      },
+      {
+        "id": "b",
+        "text": "Los efectos de la reagrupación familiar en circunstancias especiales",
+        "isCorrect": true,
+        "reason": "Art. 19 LO 4/2000: efectos de la reagrupación familiar en circunstancias especiales. Nada que ver con residencia/circulación. Si el enunciado no dice 'de la Constitución', hay que leer qué ley cita."
+      },
+      {
+        "id": "c",
+        "text": "El derecho al recurso contra los actos administrativos en extranjería",
+        "isCorrect": false,
+        "reason": "Ese fue el contenido del art. 19 LO 4/2000 en su texto original de 2000, pero tras las reformas ya no es ese. En la versión vigente, el art. 19 es reagrupación familiar. Distractor para quien estudia con temario desactualizado."
+      },
+      {
+        "id": "d",
+        "text": "La entrada y salida de España de los extranjeros",
+        "isCorrect": false,
+        "reason": "La entrada y salida de extranjeros se regula en otros artículos de la LO 4/2000 (arts. 25 y ss.), no en el art. 19. Además, la entrada/salida de españoles es el art. 19 CE, segundo párrafo."
+      }
+    ]
+  },
+  {
+    "id": "art19-11",
+    "topic": "Comparación - Derecho de la UE y Schengen",
+    "statement": "Un ciudadano francés residente en España invoca su derecho a circular libremente por España y a residir en Madrid. ¿Cuál es la fuente principal de ese derecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art. 19 CE, porque reside en España",
+        "isCorrect": false,
+        "reason": "El art. 19 CE es para 'los españoles'. Un ciudadano francés no es titular por esa vía, aunque resida en España."
+      },
+      {
+        "id": "b",
+        "text": "El art. 21 TFUE y la Directiva 2004/38/CE, como ciudadano de la Unión",
+        "isCorrect": true,
+        "reason": "Art. 21 TFUE: todo ciudadano de la Unión tiene derecho a circular y residir libremente en el territorio de los Estados miembros. La Directiva 2004/38/CE lo desarrolla. Es Derecho UE, no Constitución española."
+      },
+      {
+        "id": "c",
+        "text": "El Acuerdo de Schengen, que crea el derecho a residir",
+        "isCorrect": false,
+        "reason": "Schengen suprime controles en fronteras interiores, es operativo/policial. No crea el derecho de residencia, que viene del TFUE y la Directiva. Confundir supresión de controles con derecho de residencia es un error frecuente."
+      },
+      {
+        "id": "d",
+        "text": "El art. 13 CE exclusivamente, sin aplicación del Derecho UE",
+        "isCorrect": false,
+        "reason": "El art. 13 CE es la puerta constitucional para extranjeros, pero para ciudadanos UE se aplica preferentemente el Derecho UE (TFUE + Directiva), que tiene primacía y efecto directo. Omitirlo es incompleto."
+      }
+    ]
+  },
+  {
+    "id": "art19-12",
+    "topic": "Comparación - Artículos vecinos 17, 18, 21",
+    "statement": "La policía entra en el domicilio de una persona sin su consentimiento y sin autorización judicial para detenerla. ¿Qué artículo se vulnera principalmente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 19 CE, porque no pudo elegir libremente su residencia",
+        "isCorrect": false,
+        "reason": "Residencia (art. 19) no es domicilio (art. 18). Que te impidan vivir donde quieras es 19; que entren en tu casa sin autorización es 18.2. Mezclarlos es la trampa de artículos vecinos."
+      },
+      {
+        "id": "b",
+        "text": "Art. 18.2 CE (inviolabilidad del domicilio) y, en su caso, art. 17 CE (libertad personal)",
+        "isCorrect": true,
+        "reason": "Art. 18.2 CE: el domicilio es inviolable, ninguna entrada sin consentimiento o resolución judicial, salvo flagrante delito. La detención afecta al art. 17 CE (libertad y seguridad). Ninguno es el art. 19."
+      },
+      {
+        "id": "c",
+        "text": "Art. 21 CE, porque se impide la reunión en su domicilio",
+        "isCorrect": false,
+        "reason": "El art. 21 CE es reunión y manifestación pacífica. Una entrada domiciliaria no es una reunión. Distractor de artículo vecino."
+      },
+      {
+        "id": "d",
+        "text": "Art. 19 CE, porque se limita su circulación por el territorio nacional",
+        "isCorrect": false,
+        "reason": "La circulación es desplazarse por el territorio nacional. Una entrada domiciliaria no limita circular por España. Es 18.2, no 19."
+      }
+    ]
+  },
+  {
+    "id": "art19-13",
+    "topic": "Comparación - Art. 139 CE",
+    "statement": "¿Qué diferencia al art. 19 CE del art. 139 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Son idénticos, ambos reconocen la libertad de circulación",
+        "isCorrect": false,
+        "reason": "Falso. El 19 reconoce el derecho subjetivo a residir y circular. El 139 establece un principio de igualdad: todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado."
+      },
+      {
+        "id": "b",
+        "text": "El 19 reconoce el derecho a residir y circular; el 139 garantiza que todos los españoles tengan los mismos derechos en cualquier parte del territorio",
+        "isCorrect": true,
+        "reason": "Distinción clave para GSI: art. 19 = libertad (derecho fundamental, Sección 1ª). Art. 139 = igualdad territorial y unidad de mercado, en el Título VIII (Organización Territorial). No son intercambiables."
+      },
+      {
+        "id": "c",
+        "text": "El 139 es un derecho fundamental y el 19 un principio rector",
+        "isCorrect": false,
+        "reason": "Al revés: el 19 está en la Sección 1ª (derecho fundamental, con amparo). El 139 está en el Título VIII, no es derecho fundamental con amparo del 53.2 CE."
+      },
+      {
+        "id": "d",
+        "text": "El 19 se aplica a las Comunidades Autónomas y el 139 a los extranjeros",
+        "isCorrect": false,
+        "reason": "Inversión de titulares. El 19 se aplica a españoles (personas). El 139 se aplica a la organización territorial (igualdad entre territorios). Ninguno es específico de extranjeros."
+      }
+    ]
+  },
+  {
+    "id": "art19-14",
+    "topic": "Artículo 19 CE - Pregunta de tribunal con texto modificado",
+    "statement": "Señale la opción que reproduce CORRECTAMENTE el art. 19 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los ciudadanos tienen derecho a elegir libremente su residencia y a circular por el territorio nacional. Asimismo, tienen derecho a entrar y salir libremente de España en los términos que la ley establezca.",
+        "isCorrect": false,
+        "reason": "Cambia 'Los españoles' por 'Los ciudadanos' y omite la última frase. En test literalista, cambiar el titular o suprimir 'Este derecho no podrá ser limitado por motivos políticos o ideológicos' hace la opción falsa."
+      },
+      {
+        "id": "b",
+        "text": "Los españoles tienen derecho a elegir libremente su residencia y a circular por el territorio nacional. Asimismo, tienen derecho a entrar y salir libremente de España en los términos que la ley establezca. Este derecho no podrá ser limitado por motivos políticos o ideológicos.",
+        "isCorrect": true,
+        "reason": "Reproducción literal e íntegra del art. 19 CE. Es la única opción que conserva titular, los tres derechos, la coletilla 'en los términos que la ley establezca' y la prohibición de limitación por motivos políticos o ideológicos."
+      },
+      {
+        "id": "c",
+        "text": "Los españoles tienen derecho a elegir libremente su residencia y a circular por el territorio nacional. Asimismo, tienen derecho a entrar y salir libremente de España. Este derecho no podrá ser limitado por motivos políticos, ideológicos o de orden público.",
+        "isCorrect": false,
+        "reason": "Añade 'o de orden público' y omite 'en los términos que la ley establezca'. Añadir o quitar una palabra en el texto constitucional hace la opción incorrecta en GSI."
+      },
+      {
+        "id": "d",
+        "text": "Los españoles tienen derecho a elegir libremente su domicilio y a circular por el territorio nacional. Asimismo, tienen derecho a entrar y salir libremente de España en los términos que la ley establezca. Este derecho no podrá ser limitado por motivos políticos o ideológicos.",
+        "isCorrect": false,
+        "reason": "Cambia 'residencia' por 'domicilio'. Residencia (art. 19) no es domicilio (art. 18.2). Es la trampa de vocabulario: una sola palabra cambia el artículo."
+      }
+    ]
+  }
+]

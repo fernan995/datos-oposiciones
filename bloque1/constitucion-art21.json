@@ -1,0 +1,374 @@
+[
+  {
+    "id": 1,
+    "topic": "Artículo 21 CE - Naturaleza del derecho",
+    "statement": "Según el art. 21.1 CE, el ejercicio del derecho de reunión pacífica y sin armas:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Necesitará autorización previa de la autoridad gubernativa en todo caso.",
+        "isCorrect": false,
+        "reason": "Trampa clásica del tribunal. El art. 21.1 CE dice expresamente lo contrario: 'El ejercicio de este derecho no necesitará autorización previa'. La autorización previa está prohibida constitucionalmente."
+      },
+      {
+        "id": "b",
+        "text": "No necesitará autorización previa.",
+        "isCorrect": true,
+        "reason": "Correcta. Literal del art. 21.1 CE: 'Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio de este derecho no necesitará autorización previa'. La comunicación previa del art. 21.2 CE es otra cosa distinta."
+      },
+      {
+        "id": "c",
+        "text": "Necesitará comunicación previa en todo caso, incluso en lugares cerrados.",
+        "isCorrect": false,
+        "reason": "Falso. La comunicación previa del art. 21.2 CE solo se exige 'en los casos de reuniones en lugares de tránsito público y manifestaciones'. Las reuniones en lugar cerrado no la requieren."
+      },
+      {
+        "id": "d",
+        "text": "Solo se reconoce a los españoles, excluyendo a los extranjeros.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 21 CE no limita la titularidad a españoles. La LO 4/2000 reconoce el derecho de reunión a los extranjeros, aunque con las modulaciones de su estatuto. No confundir con el art. 13 CE, que sí modula derechos políticos."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Artículo 21 CE - Requisitos del derecho",
+    "statement": "¿Cuáles son los dos requisitos que el art. 21.1 CE exige para que una reunión esté amparada por el derecho fundamental?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que sea pacífica y sin armas.",
+        "isCorrect": true,
+        "reason": "Correcta. Literal del art. 21.1 CE: 'reunión pacífica y sin armas'. Si deja de ser pacífica o aparecen armas, deja de estar amparada y la autoridad puede disolverla conforme a la LO 9/1983."
+      },
+      {
+        "id": "b",
+        "text": "Que sea pacífica y con autorización previa.",
+        "isCorrect": false,
+        "reason": "Falso. La autorización previa está expresamente excluida por el art. 21.1 CE. Es la confusión más repetida en examen entre autorización y comunicación."
+      },
+      {
+        "id": "c",
+        "text": "Que tenga un fin lícito y esté inscrita en un registro.",
+        "isCorrect": false,
+        "reason": "Falso. Ese es el régimen del derecho de asociación del art. 22 CE, que sí exige inscripción a efectos de publicidad. El derecho de reunión no exige inscripción ni registro."
+      },
+      {
+        "id": "d",
+        "text": "Que sea convocada por una persona jurídica y sin armas.",
+        "isCorrect": false,
+        "reason": "Falso. Pueden convocar tanto personas físicas como jurídicas. La CE no exige personalidad jurídica para ejercer el derecho de reunión."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Artículo 21.2 CE - Comunicación previa",
+    "statement": "Según el art. 21.2 CE, ¿en qué supuestos se dará comunicación previa a la autoridad?",
+    "options": [
+      {
+        "id": "a",
+        "text": "En todas las reuniones, sean en lugar público o privado.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 21.2 CE limita la comunicación a dos supuestos tasados. Extenderla a toda reunión vaciaría el art. 21.1 CE."
+      },
+      {
+        "id": "b",
+        "text": "En las reuniones en lugares de tránsito público y en las manifestaciones.",
+        "isCorrect": true,
+        "reason": "Correcta. Literal del art. 21.2 CE: 'En los casos de reuniones en lugares de tránsito público y manifestaciones se dará comunicación previa a la autoridad'. Son los únicos supuestos."
+      },
+      {
+        "id": "c",
+        "text": "Solo en las manifestaciones que superen los 100 asistentes.",
+        "isCorrect": false,
+        "reason": "Falso. Ni la CE ni la LO 9/1983 establecen un umbral numérico de asistentes para exigir la comunicación. El criterio es el lugar (tránsito público) o la forma (manifestación)."
+      },
+      {
+        "id": "d",
+        "text": "En las reuniones en locales cerrados abiertos al público.",
+        "isCorrect": false,
+        "reason": "Falso. Las reuniones en lugar cerrado no necesitan comunicación previa, aunque sean abiertas al público. La LO 9/1983 distingue claramente lugar cerrado vs. tránsito público."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Artículo 21.2 CE - Prohibición",
+    "statement": "Según el art. 21.2 CE, la autoridad podrá prohibir una reunión o manifestación cuando:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Existan razones fundadas de alteración del orden público, con peligro para personas o bienes.",
+        "isCorrect": true,
+        "reason": "Correcta. Literal del art. 21.2 CE: 'la que sólo podrá prohibirlas cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes'. Es una causa tasada y restrictiva."
+      },
+      {
+        "id": "b",
+        "text": "El contenido de los lemas no le guste a la autoridad o resulte molesto.",
+        "isCorrect": false,
+        "reason": "Falso y trampa ideológica. El control es de orden público, no de contenido ideológico. Prohibir por el mensaje vulneraría además el art. 20 CE (libertad de expresión) y el art. 16 CE (libertad ideológica)."
+      },
+      {
+        "id": "c",
+        "text": "No se haya solicitado autorización previa con 30 días de antelación.",
+        "isCorrect": false,
+        "reason": "Falso. Doble error: no se exige autorización, sino comunicación, y el plazo no es de solicitud de autorización. La falta de comunicación tiene otro régimen en la LO 9/1983."
+      },
+      {
+        "id": "d",
+        "text": "Cuando coincida con otra manifestación ya comunicada.",
+        "isCorrect": false,
+        "reason": "Falso. La coincidencia no es causa de prohibición. La autoridad puede proponer modificación de itinerario, hora o lugar, pero no prohibir por mera coincidencia si no hay peligro para personas o bienes."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "LO 9/1983 - Plazo de comunicación",
+    "statement": "Según la LO 9/1983, reguladora del derecho de reunión, ¿con qué antelación debe comunicarse una reunión en lugar de tránsito público?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Con una antelación mínima de 10 días naturales y máxima de 30 días naturales.",
+        "isCorrect": true,
+        "reason": "Correcta. Art. 8 LO 9/1983: la comunicación se presentará con una antelación mínima de 10 días naturales y máxima de 30 días naturales. Es el plazo ordinario que el tribunal pregunta siempre."
+      },
+      {
+        "id": "b",
+        "text": "Con una antelación mínima de 15 días hábiles y máxima de 20 días.",
+        "isCorrect": false,
+        "reason": "Falso. Confunde días naturales con hábiles y altera los plazos. La LO 9/1983 habla de días naturales, no hábiles, y el rango es 10-30."
+      },
+      {
+        "id": "c",
+        "text": "Con 72 horas de antelación, salvo urgencia.",
+        "isCorrect": false,
+        "reason": "Falso. Las 72 horas no son el plazo ordinario. Solo en caso de urgencia el art. 8 LO 9/1983 permite comunicar con 24 horas de antelación, y debe justificarse la urgencia."
+      },
+      {
+        "id": "d",
+        "text": "Con 48 horas de antelación en todo caso.",
+        "isCorrect": false,
+        "reason": "Falso. El plazo general es 10-30 días naturales. Las 24 horas son solo para supuestos de urgencia debidamente justificada."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "LO 9/1983 - Comunicación urgente",
+    "statement": "Si existen causas extraordinarias y graves que justifiquen la urgencia, la comunicación de una manifestación podrá hacerse según la LO 9/1983:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Con una antelación mínima de 24 horas, justificando la urgencia.",
+        "isCorrect": true,
+        "reason": "Correcta. Art. 8.2 LO 9/1983: cuando existan causas extraordinarias y graves que justifiquen la urgencia, la comunicación podrá hacerse con una antelación mínima de 24 horas."
+      },
+      {
+        "id": "b",
+        "text": "Sin necesidad de comunicación, por tratarse de un caso urgente.",
+        "isCorrect": false,
+        "reason": "Falso. La urgencia reduce el plazo, pero no elimina la obligación de comunicar. La comunicación sigue siendo exigible."
+      },
+      {
+        "id": "c",
+        "text": "Con 10 días naturales, sin excepción.",
+        "isCorrect": false,
+        "reason": "Falso. El plazo de 10 días es el ordinario, pero la LO 9/1983 prevé expresamente la excepción de urgencia de 24 horas."
+      },
+      {
+        "id": "d",
+        "text": "Solo mediante autorización expresa de la Delegación del Gobierno.",
+        "isCorrect": false,
+        "reason": "Falso. No se necesita autorización. La urgencia solo afecta al plazo de comunicación, no convierte el régimen en autorizatorio."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "LO 9/1983 - Contenido de la comunicación",
+    "statement": "¿Qué debe contener la comunicación previa de una reunión según la LO 9/1983?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nombre, apellidos, domicilio y documento de identidad de los organizadores, lugar, fecha, hora, itinerario y fin de la reunión.",
+        "isCorrect": true,
+        "reason": "Correcta. Art. 8 LO 9/1983 exige identificar a organizadores o promotores, lugar, fecha, hora de celebración, itinerario previsto y objeto o fin de la reunión. Es el contenido mínimo que el tribunal exige memorizar."
+      },
+      {
+        "id": "b",
+        "text": "Solo el itinerario y el número estimado de asistentes.",
+        "isCorrect": false,
+        "reason": "Falso. Es incompleto. La LO 9/1983 exige además la identificación de los organizadores y el fin de la reunión. El número de asistentes no es un dato obligatorio."
+      },
+      {
+        "id": "c",
+        "text": "El texto íntegro de los discursos y lemas que se van a utilizar.",
+        "isCorrect": false,
+        "reason": "Falso. Exigir los discursos sería control previo de contenido, prohibido por el art. 20.2 CE. Solo se exige el fin genérico de la reunión."
+      },
+      {
+        "id": "d",
+        "text": "La autorización de la Junta Electoral si hay elecciones.",
+        "isCorrect": false,
+        "reason": "Falso. La comunicación se dirige a la autoridad gubernativa (Delegación/Subdelegación del Gobierno), no a la Junta Electoral. Otra cosa es la normativa electoral durante campaña, que es régimen distinto."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "LO 9/1983 - Prohibición y modificación",
+    "statement": "Ante una comunicación de manifestación, ¿qué puede hacer la autoridad gubernativa si existen razones fundadas de alteración del orden público?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prohibirla o proponer la modificación de fecha, lugar, duración o itinerario, mediante resolución motivada.",
+        "isCorrect": true,
+        "reason": "Correcta. Art. 10 LO 9/1983: si existen razones fundadas de alteración del orden público, con peligro para personas o bienes, la autoridad puede prohibirla o proponer modificación de fecha, lugar, duración o itinerario, siempre con resolución motivada y notificada."
+      },
+      {
+        "id": "b",
+        "text": "Prohibirla verbalmente sin motivar, por razones de seguridad.",
+        "isCorrect": false,
+        "reason": "Falso. La prohibición debe ser por resolución motivada y notificada. La falta de motivación la hace inválida y recurrible. El tribunal insiste en este requisito formal."
+      },
+      {
+        "id": "c",
+        "text": "Exigir una fianza a los organizadores para autorizarla.",
+        "isCorrect": false,
+        "reason": "Falso. La LO 9/1983 no prevé fianza alguna. Imponerla sería una carga no prevista que desnaturalizaría el derecho fundamental."
+      },
+      {
+        "id": "d",
+        "text": "Suspenderla indefinidamente hasta que los organizadores cambien el lema.",
+        "isCorrect": false,
+        "reason": "Falso. No se puede condicionar el ejercicio al cambio de lema. Solo se puede modificar fecha, lugar, duración o itinerario por orden público, nunca el contenido ideológico."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Comparación - Art. 21 vs Art. 22 CE",
+    "statement": "¿Cuál es la diferencia clave entre el derecho de reunión (art. 21 CE) y el derecho de asociación (art. 22 CE)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La reunión es un derecho de ejercicio colectivo y puntual; la asociación implica una unión estable y permanente con personalidad jurídica.",
+        "isCorrect": true,
+        "reason": "Correcta. Esta es la distinción doctrinal y jurisprudencial que pide el tribunal: reunión = agrupación transitoria para un fin concreto; asociación = entidad estable, con organización y vocación de permanencia, que se inscribe en registro."
+      },
+      {
+        "id": "b",
+        "text": "La reunión necesita autorización previa y la asociación no.",
+        "isCorrect": false,
+        "reason": "Falso, al revés en cuanto a la lógica: ninguna necesita autorización previa. La reunión necesita comunicación en ciertos casos; la asociación necesita inscripción a efectos de publicidad, pero no autorización."
+      },
+      {
+        "id": "c",
+        "text": "La reunión está en la Sección 1ª del Capítulo II y la asociación en la Sección 2ª.",
+        "isCorrect": false,
+        "reason": "Falso. Ambos están en la Sección 1ª del Capítulo Segundo del Título I (arts. 14 a 29 CE), por lo que ambos gozan de la protección reforzada del art. 53.2 CE (recurso de amparo) y reserva de ley orgánica."
+      },
+      {
+        "id": "d",
+        "text": "La asociación es un derecho fundamental y la reunión es un derecho ordinario.",
+        "isCorrect": false,
+        "reason": "Falso. Ambos son derechos fundamentales de la Sección 1ª, con la misma protección: reserva de ley orgánica (art. 81 CE), recurso de amparo y contenido esencial intangible (art. 53.1 CE)."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Comparación - Reunión vs Manifestación",
+    "statement": "En la LO 9/1983, ¿qué distingue a la manifestación de la reunión en lugar de tránsito público?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La manifestación es una reunión en movimiento, con itinerario; la reunión en tránsito público es estática (concentración).",
+        "isCorrect": true,
+        "reason": "Correcta. Distinción clásica de la LO 9/1983 y de la jurisprudencia del TC: manifestación = desplazamiento colectivo por vía pública; concentración = reunión estática en lugar de tránsito público. Ambas exigen comunicación previa."
+      },
+      {
+        "id": "b",
+        "text": "La manifestación no necesita comunicación y la concentración sí.",
+        "isCorrect": false,
+        "reason": "Falso. El art. 21.2 CE exige comunicación previa para ambas: 'reuniones en lugares de tránsito público y manifestaciones'."
+      },
+      {
+        "id": "c",
+        "text": "La manifestación solo puede ser convocada por sindicatos.",
+        "isCorrect": false,
+        "reason": "Falso. Cualquier persona física o jurídica puede convocar una manifestación. Los sindicatos tienen legitimación reforzada en materia laboral, pero no monopolio."
+      },
+      {
+        "id": "d",
+        "text": "La reunión en tránsito público está prohibida siempre.",
+        "isCorrect": false,
+        "reason": "Falso. No está prohibida. Solo se puede prohibir si hay razones fundadas de alteración del orden público con peligro para personas o bienes."
+      }
+    ]
+  },
+  {
+  "id": 11,
+  "topic": "Suspensión - Art. 55 CE y estados",
+  "statement": "¿Puede suspenderse el derecho de reunión del art. 21 CE?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Sí, en estado de excepción y estado de sitio, conforme al art. 55.1 CE, pero no en la suspensión individualizada del art. 55.2 CE.",
+      "isCorrect": true,
+      "reason": "Correcta. El art. 21 CE está enumerado en el art. 55.1 CE, por lo que puede suspenderse en estado de excepción o de sitio. En cambio, el art. 55.2 CE, suspensión individualizada para personas determinadas en relación con bandas armadas o terrorismo, solo permite suspender los arts. 17.2, 18.2 y 18.3 CE. No incluye el art. 21 CE."
+    },
+    {
+      "id": "b",
+      "text": "Sí, en estado de alarma, excepción y sitio, sin excepción.",
+      "isCorrect": false,
+      "reason": "Falso. Trampa habitual. El art. 55.1 CE solo prevé la suspensión en excepción y sitio, no en alarma. En alarma solo cabe limitación, no suspensión, conforme a la LO 4/1981."
+    },
+    {
+      "id": "c",
+      "text": "Sí, también en la suspensión individualizada del art. 55.2 CE para investigados por terrorismo, con intervención judicial.",
+      "isCorrect": false,
+      "reason": "Falso. Esta era la opción que estaba mal redactada como correcta. El art. 55.2 CE es tasado: solo afecta a los arts. 17.2, 18.2 y 18.3 CE. El legislador no puede extenderlo al art. 21 CE."
+    },
+    {
+      "id": "d",
+      "text": "No, nunca puede suspenderse por ser un derecho fundamental.",
+      "isCorrect": false,
+      "reason": "Falso. Aunque es fundamental, el art. 55.1 CE prevé expresamente su suspensión en los supuestos tasados de excepción y sitio. La inviolabilidad no es absoluta."
+    }
+  ]
+},
+  {
+    "id": 12,
+    "topic": "LO 9/1983 - Recurso contra la prohibición",
+    "statement": "Contra la resolución de la autoridad gubernativa que prohíbe o modifica una reunión, los organizadores pueden interponer:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recurso contencioso-administrativo ante la Audiencia Provincial, con tramitación preferente y urgente.",
+        "isCorrect": false,
+        "reason": "Falso. No es la Audiencia Provincial. La LO 9/1983 atribuye el recurso a la jurisdicción contencioso-administrativa, pero ante el Tribunal Superior de Justicia (Sala de lo Contencioso), con procedimiento de protección de derechos fundamentales."
+      },
+      {
+        "id": "b",
+        "text": "Recurso contencioso-administrativo ante el Tribunal Superior de Justicia, por el procedimiento especial de protección de derechos fundamentales.",
+        "isCorrect": true,
+        "reason": "Correcta. Art. 11 LO 9/1983: contra la prohibición o modificación cabe recurso contencioso-administrativo ante la Audiencia Territorial, hoy Tribunal Superior de Justicia, por el procedimiento de la Ley 29/1998 de protección de derechos fundamentales, que es preferente y sumario."
+      },
+      {
+        "id": "c",
+        "text": "Solo recurso de amparo ante el Tribunal Constitucional, sin vía judicial previa.",
+        "isCorrect": false,
+        "reason": "Falso. El amparo es subsidiario: exige agotar la vía judicial previa (art. 44 LOTC). Primero hay que acudir a la jurisdicción contencioso-administrativa."
+      },
+      {
+        "id": "d",
+        "text": "No cabe recurso, la decisión gubernativa es firme.",
+        "isCorrect": false,
+        "reason": "Falso. Sería contrario al art. 24 CE (tutela judicial efectiva) y al art. 53.2 CE. Toda prohibición es recurrible y la LO 9/1983 prevé expresamente el recurso."
+      }
+    ]
+  }
+]
