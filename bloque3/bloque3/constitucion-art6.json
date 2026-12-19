@@ -1,0 +1,746 @@
+[
+  {
+    "id": "ce-art6-01",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Según el artículo 6 CE, los partidos políticos:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política",
+        "isCorrect": true,
+        "reason": "Literal art. 6: expresan, concurren a formación y manifestación, instrumento fundamental."
+      },
+      {
+        "id": "b",
+        "text": "Garantizan el pluralismo político y son el instrumento único para la participación política",
+        "isCorrect": false,
+        "reason": "Trampa: garantizan no, expresan; fundamental no único."
+      },
+      {
+        "id": "c",
+        "text": "Representan al pueblo español y concurren a la formación de la voluntad popular",
+        "isCorrect": false,
+        "reason": "Representar al pueblo es art. 66.1 Cortes Generales."
+      },
+      {
+        "id": "d",
+        "text": "Expresan el pluralismo político y defienden los intereses económicos y sociales que les son propios",
+        "isCorrect": false,
+        "reason": "Defensa intereses económicos y sociales es art. 7 sindicatos y asociaciones empresariales."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-02",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "El pluralismo político, como valor superior del ordenamiento jurídico, se proclama en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El artículo 6 CE",
+        "isCorrect": false,
+        "reason": "El 6 dice que los partidos lo expresan, no lo proclama como valor superior."
+      },
+      {
+        "id": "b",
+        "text": "El artículo 1.1 CE",
+        "isCorrect": true,
+        "reason": "Art. 1.1: libertad, justicia, igualdad y pluralismo político."
+      },
+      {
+        "id": "c",
+        "text": "El artículo 1.2 CE",
+        "isCorrect": false,
+        "reason": "1.2 es soberanía nacional reside en el pueblo español."
+      },
+      {
+        "id": "d",
+        "text": "El artículo 9.2 CE",
+        "isCorrect": false,
+        "reason": "9.2 es promoción de libertad e igualdad reales y efectivas."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-03",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Su creación y el ejercicio de su actividad son libres:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sin limitación alguna",
+        "isCorrect": false,
+        "reason": "La libertad no es absoluta."
+      },
+      {
+        "id": "b",
+        "text": "Dentro del respeto únicamente a la Constitución",
+        "isCorrect": false,
+        "reason": "Falta 'y a la ley'."
+      },
+      {
+        "id": "c",
+        "text": "Dentro del respeto a la Constitución y a la ley",
+        "isCorrect": true,
+        "reason": "Literal art. 6, segunda frase."
+      },
+      {
+        "id": "d",
+        "text": "Previa autorización administrativa",
+        "isCorrect": false,
+        "reason": "No hay autorización previa; hay registro en LO 6/2002."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-04",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Según el art. 6 CE, deberán ser democráticos:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solo su funcionamiento",
+        "isCorrect": false,
+        "reason": "Incompleta."
+      },
+      {
+        "id": "b",
+        "text": "Solo su estructura interna",
+        "isCorrect": false,
+        "reason": "Incompleta."
+      },
+      {
+        "id": "c",
+        "text": "Su estructura interna, funcionamiento y financiación",
+        "isCorrect": false,
+        "reason": "La financiación no se menciona en art. 6; LO 8/2007."
+      },
+      {
+        "id": "d",
+        "text": "Su estructura interna y su funcionamiento",
+        "isCorrect": true,
+        "reason": "Exige ambas: estructura interna y funcionamiento."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-05",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "¿Cuál es la expresión exacta del art. 6?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Instrumento fundamental para la participación política",
+        "isCorrect": true,
+        "reason": "Sin artículo determinado y participación, no representación."
+      },
+      {
+        "id": "b",
+        "text": "El instrumento fundamental para la participación política",
+        "isCorrect": false,
+        "reason": "Añadir 'el' es trampa literal frecuente."
+      },
+      {
+        "id": "c",
+        "text": "Instrumento exclusivo para la participación política",
+        "isCorrect": false,
+        "reason": "No exclusivo: hay agrupaciones de electores, etc."
+      },
+      {
+        "id": "d",
+        "text": "Instrumento fundamental para la representación política",
+        "isCorrect": false,
+        "reason": "Participación política, literal."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-06",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Los partidos políticos concurren a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La formación de la voluntad popular únicamente",
+        "isCorrect": false,
+        "reason": "Falta manifestación."
+      },
+      {
+        "id": "b",
+        "text": "La formación y manifestación de la voluntad popular",
+        "isCorrect": true,
+        "reason": "Formación y manifestación, ambas."
+      },
+      {
+        "id": "c",
+        "text": "La manifestación de la voluntad popular únicamente",
+        "isCorrect": false,
+        "reason": "Falta formación."
+      },
+      {
+        "id": "d",
+        "text": "La expresión de la soberanía nacional",
+        "isCorrect": false,
+        "reason": "Soberanía nacional art. 1.2."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-07",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "La ley que desarrolla el art. 6 en materia de creación, organización y disolución de partidos es:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ley Orgánica 1/2002, reguladora del Derecho de Asociación",
+        "isCorrect": false,
+        "reason": "LO 1/2002 excluye partidos, tienen régimen propio."
+      },
+      {
+        "id": "b",
+        "text": "Ley 21/1976, de Partidos Políticos vigente como norma principal",
+        "isCorrect": false,
+        "reason": "Ley 21/1976 derogada."
+      },
+      {
+        "id": "c",
+        "text": "Ley Orgánica 6/2002, de Partidos Políticos",
+        "isCorrect": true,
+        "reason": "LO 6/2002 es la ley específica."
+      },
+      {
+        "id": "d",
+        "text": "Ley Orgánica 5/1985, del Régimen Electoral General",
+        "isCorrect": false,
+        "reason": "LOREG regula elecciones y candidaturas, no régimen general de partidos."
+      }
+    ]
+  },
+  {
+  "id": "ce-art6-08",
+  "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+  "statement": "La LO 6/2002, de Partidos Políticos, tiene rango de ley orgánica pese a que el art. 6 CE solo habla de 'la ley', porque:",
+  "options": [
+    {
+      "id": "a",
+      "text": "El art. 6 CE exige expresamente una ley orgánica",
+      "isCorrect": false,
+      "reason": "El art. 6 dice 'dentro del respeto a la Constitución y a la ley'. Quien exige ley orgánica expresamente es el art. 8.2 para las Fuerzas Armadas."
+    },
+    {
+      "id": "b",
+      "text": "Desarrolla derechos fundamentales de los arts. 22 y 23 CE, materia reservada a ley orgánica por el art. 81.1 CE",
+      "isCorrect": true,
+      "reason": "El art. 6 está en el Título Preliminar y no es por sí solo derecho fundamental. El rango orgánico viene de desarrollar asociación (22) y participación política (23), art. 81.1."
+    },
+    {
+      "id": "c",
+      "text": "Los partidos políticos son órganos constitucionales del Estado",
+      "isCorrect": false,
+      "reason": "Son asociaciones privadas de relevancia constitucional, no órganos del Estado."
+    },
+    {
+      "id": "d",
+      "text": "Toda norma que afecte a un partido político debe ser ley orgánica",
+      "isCorrect": false,
+      "reason": "Solo el desarrollo de derechos fundamentales y demás materias del art. 81.1. Hay normas ordinarias y reglamentarias que afectan a partidos."
+    }
+  ]
+},
+  {
+    "id": "ce-art6-09",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Un partido político adquiere personalidad jurídica, según LO 6/2002:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Con su inscripción en el Registro de Partidos Políticos",
+        "isCorrect": true,
+        "reason": "Inscripción registral es constitutiva en LO 6/2002, a diferencia art. 22.3."
+      },
+      {
+        "id": "b",
+        "text": "Con la firma del acta fundacional",
+        "isCorrect": false,
+        "reason": "Acta es paso previo."
+      },
+      {
+        "id": "c",
+        "text": "Con la publicación de sus estatutos en el BOE",
+        "isCorrect": false,
+        "reason": "No es requisito constitutivo."
+      },
+      {
+        "id": "d",
+        "text": "Con la autorización del Consejo de Ministros",
+        "isCorrect": false,
+        "reason": "No hay autorización gubernamental."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-10",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "El Registro de Partidos Políticos está en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El Ministerio de Justicia",
+        "isCorrect": false,
+        "reason": "Justicia lleva otros registros, no este."
+      },
+      {
+        "id": "b",
+        "text": "El Ministerio del Interior",
+        "isCorrect": true,
+        "reason": "Registro en Ministerio del Interior."
+      },
+      {
+        "id": "c",
+        "text": "El Congreso de los Diputados",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "La Junta Electoral Central",
+        "isCorrect": false,
+        "reason": "JEC es electoral."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-11",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "La ilegalización de un partido político solo puede acordarla:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El Gobierno, previo dictamen del Consejo de Estado",
+        "isCorrect": false,
+        "reason": "Gobierno no disuelve partidos."
+      },
+      {
+        "id": "b",
+        "text": "El Congreso y el Senado por mayoría absoluta",
+        "isCorrect": false,
+        "reason": "Cortes no ilegalizan."
+      },
+      {
+        "id": "c",
+        "text": "La Sala Especial del Tribunal Supremo prevista en el art. 61 LOPJ, mediante sentencia",
+        "isCorrect": true,
+        "reason": "Solo judicial, Sala Especial TS."
+      },
+      {
+        "id": "d",
+        "text": "El Ministerio del Interior cancelando su inscripción",
+        "isCorrect": false,
+        "reason": "Interior no puede cancelar por ilegalidad de fondo."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-12",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Esto se conecta con el art. 22.4 CE porque:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Las asociaciones se disuelven por resolución administrativa motivada",
+        "isCorrect": false,
+        "reason": "Administrativa es falso."
+      },
+      {
+        "id": "b",
+        "text": "Los partidos son órganos constitucionales",
+        "isCorrect": false,
+        "reason": "No son órganos constitucionales."
+      },
+      {
+        "id": "c",
+        "text": "El registro es a los solos efectos de publicidad para partidos",
+        "isCorrect": false,
+        "reason": "Esa frase 22.3 no describe efecto constitutivo en partidos LO 6/2002."
+      },
+      {
+        "id": "d",
+        "text": "Las asociaciones solo podrán ser disueltas o suspendidas en virtud de resolución judicial motivada",
+        "isCorrect": true,
+        "reason": "Garantía judicial art. 22.4 aplicable."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-13",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Art. 6 frente a art. 7 CE: la defensa y promoción de los intereses económicos y sociales que les son propios corresponde a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sindicatos de trabajadores y asociaciones empresariales, art. 7",
+        "isCorrect": true,
+        "reason": "Literal art. 7."
+      },
+      {
+        "id": "b",
+        "text": "Partidos políticos, art. 6",
+        "isCorrect": false,
+        "reason": "Partidos: pluralismo y participación política."
+      },
+      {
+        "id": "c",
+        "text": "Fuerzas Armadas, art. 8",
+        "isCorrect": false,
+        "reason": "Fuerzas Armadas: soberanía, integridad, ordenamiento constitucional."
+      },
+      {
+        "id": "d",
+        "text": "Colegios profesionales, art. 36",
+        "isCorrect": false,
+        "reason": "Colegios art. 36 otra función."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-14",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "¿Qué comparten arts. 6 y 7 CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ambos expresan el pluralismo político",
+        "isCorrect": false,
+        "reason": "Pluralismo solo partidos."
+      },
+      {
+        "id": "b",
+        "text": "Creación y ejercicio de actividad libres dentro del respeto a la Constitución y a la ley, y estructura interna y funcionamiento democráticos",
+        "isCorrect": true,
+        "reason": "Redacción paralela en ambos."
+      },
+      {
+        "id": "c",
+        "text": "Ambos concurren a la formación de la voluntad popular",
+        "isCorrect": false,
+        "reason": "Voluntad popular solo partidos."
+      },
+      {
+        "id": "d",
+        "text": "Ninguna exigencia de democracia interna",
+        "isCorrect": false,
+        "reason": "Sí exigen democracia interna."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-15",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Art. 8 CE se diferencia del 6 porque las Fuerzas Armadas:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expresan el pluralismo político",
+        "isCorrect": false,
+        "reason": "Eso es art. 6."
+      },
+      {
+        "id": "b",
+        "text": "Su creación es libre",
+        "isCorrect": false,
+        "reason": "No hay creación libre."
+      },
+      {
+        "id": "c",
+        "text": "Tienen misión de garantizar soberanía e independencia, defender integridad territorial y ordenamiento constitucional, y su organización se regula por ley orgánica",
+        "isCorrect": true,
+        "reason": "Literal art. 8.1 y 8.2."
+      },
+      {
+        "id": "d",
+        "text": "Son instrumento fundamental para participación política",
+        "isCorrect": false,
+        "reason": "Eso es art. 6."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-16",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "La financiación de partidos políticos se regula principalmente por:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 6 CE directamente",
+        "isCorrect": false,
+        "reason": "CE no regula financiación."
+      },
+      {
+        "id": "b",
+        "text": "Ley Orgánica 1/2002 de Asociaciones",
+        "isCorrect": false,
+        "reason": "Excluidos de LO 1/2002."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 134 CE de Presupuestos",
+        "isCorrect": false,
+        "reason": "134 es Presupuestos Generales."
+      },
+      {
+        "id": "d",
+        "text": "Ley Orgánica 8/2007, sobre financiación de los partidos políticos",
+        "isCorrect": true,
+        "reason": "LO 8/2007."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-17",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Según CE, ¿deben financiarse los partidos con fondos públicos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La CE no lo impone; es decisión de la ley",
+        "isCorrect": true,
+        "reason": "Silencio constitucional; LO 8/2007 prevé financiación pública y privada."
+      },
+      {
+        "id": "b",
+        "text": "Sí, lo impone el art. 6",
+        "isCorrect": false,
+        "reason": "Art. 6 no menciona financiación."
+      },
+      {
+        "id": "c",
+        "text": "Sí, lo impone el art. 23",
+        "isCorrect": false,
+        "reason": "23 es participación y acceso cargos."
+      },
+      {
+        "id": "d",
+        "text": "No, la CE lo prohíbe",
+        "isCorrect": false,
+        "reason": "No hay prohibición."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-18",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Pueden presentar candidaturas electorales, según LOREG:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solo partidos políticos inscritos",
+        "isCorrect": false,
+        "reason": "También coaliciones y agrupaciones."
+      },
+      {
+        "id": "b",
+        "text": "Partidos, federaciones, coaliciones y agrupaciones de electores",
+        "isCorrect": true,
+        "reason": "Por eso partido no es instrumento único."
+      },
+      {
+        "id": "c",
+        "text": "Solo partidos con representación parlamentaria",
+        "isCorrect": false,
+        "reason": "No exige representación previa."
+      },
+      {
+        "id": "d",
+        "text": "Partidos y sindicatos",
+        "isCorrect": false,
+        "reason": "Sindicatos no presentan como tales."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-19",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "El derecho de los ciudadanos a participar en asuntos públicos directamente o por medio de representantes se reconoce en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 6 CE",
+        "isCorrect": false,
+        "reason": "6 es partidos como instrumento."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 22 CE",
+        "isCorrect": false,
+        "reason": "22 asociación."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 23.1 CE",
+        "isCorrect": true,
+        "reason": "23.1 participación política ciudadana."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 29 CE",
+        "isCorrect": false,
+        "reason": "29 petición."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-20",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Un partido que apoye políticamente la violencia o vulnere principios democráticos puede ser ilegalizado conforme a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 6 CE directamente por el Gobierno",
+        "isCorrect": false,
+        "reason": "Ni directo ni por Gobierno."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 55 CE",
+        "isCorrect": false,
+        "reason": "55 suspensión derechos, no ilegalización."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 22.5 CE por ser paramilitar automáticamente",
+        "isCorrect": false,
+        "reason": "22.5 prohíbe secretas y paramilitares, no es procedimiento."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 9 de la LO 6/2002",
+        "isCorrect": true,
+        "reason": "Causas ilegalización art. 9 LO 6/2002, decisión judicial."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-21",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Los promotores de un partido, según LO 6/2002, deben ser:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Personas físicas, mayores de edad, en pleno ejercicio de sus derechos y no incursas en causas de incapacidad o condena previstas",
+        "isCorrect": true,
+        "reason": "Requisitos promotores LO 6/2002."
+      },
+      {
+        "id": "b",
+        "text": "Personas jurídicas únicamente",
+        "isCorrect": false,
+        "reason": "Personas físicas."
+      },
+      {
+        "id": "c",
+        "text": "Ciudadanos con representación parlamentaria",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Mayores de 16 años",
+        "isCorrect": false,
+        "reason": "Mayoría de edad."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-22",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "¿Son los partidos políticos órganos del Estado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, órganos constitucionales como el Gobierno",
+        "isCorrect": false,
+        "reason": "No están en Título IV como Gobierno."
+      },
+      {
+        "id": "b",
+        "text": "No, son asociaciones privadas de relevancia constitucional",
+        "isCorrect": true,
+        "reason": "Relevancia constitucional no equivale a órgano estatal."
+      },
+      {
+        "id": "c",
+        "text": "Sí, parte de las Cortes Generales",
+        "isCorrect": false,
+        "reason": "Grupos parlamentarios no son partidos."
+      },
+      {
+        "id": "d",
+        "text": "Sí, Administración pública especial",
+        "isCorrect": false,
+        "reason": "No son Administración."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-23",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Señala la afirmación FALSA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expresan el pluralismo político",
+        "isCorrect": false,
+        "reason": "Verdadera literal."
+      },
+      {
+        "id": "b",
+        "text": "Su estructura interna deberá ser democrática",
+        "isCorrect": false,
+        "reason": "Verdadera."
+      },
+      {
+        "id": "c",
+        "text": "Su creación es libre sin respeto a la ley si respeta la Constitución",
+        "isCorrect": true,
+        "reason": "Debe respetar Constitución y ley."
+      },
+      {
+        "id": "d",
+        "text": "Concurren a la manifestación de la voluntad popular",
+        "isCorrect": false,
+        "reason": "Verdadera."
+      }
+    ]
+  },
+  {
+    "id": "ce-art6-24",
+    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+    "statement": "Caso: Ministerio del Interior deniega inscripción porque no le gusta el ideario, cumpliendo requisitos formales. Según sistema art. 6 + LO 6/2002:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Puede denegar por interés general",
+        "isCorrect": false,
+        "reason": "No discrecionalidad ideológica."
+      },
+      {
+        "id": "b",
+        "text": "Puede suspenderlo cautelarmente el Gobierno",
+        "isCorrect": false,
+        "reason": "Suspensión judicial."
+      },
+      {
+        "id": "c",
+        "text": "Debe pedir autorización a Cortes",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "No puede denegar por ideario; inscripción es reglada si cumple requisitos, y la ilegalización es judicial",
+        "isCorrect": true,
+        "reason": "Libertad creación, registro reglado, control judicial."
+      }
+    ]
+  }
+]
