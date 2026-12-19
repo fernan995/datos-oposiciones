@@ -1,0 +1,746 @@
+[
+  {
+    "id": "ce-art10-01",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Son fundamento del orden político y de la paz social, según 10.1:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dignidad de la persona, derechos inviolables que le son inherentes, libre desarrollo de la personalidad, respeto a la ley y a los derechos de los demás",
+        "isCorrect": true,
+        "reason": "Lista completa 10.1."
+      },
+      {
+        "id": "b",
+        "text": "Libertad, justicia, igualdad y pluralismo político",
+        "isCorrect": false,
+        "reason": "1.1 valores superiores."
+      },
+      {
+        "id": "c",
+        "text": "Dignidad humana y libre desarrollo únicamente",
+        "isCorrect": false,
+        "reason": "Incompleta."
+      },
+      {
+        "id": "d",
+        "text": "Legalidad, seguridad jurídica y publicidad normas",
+        "isCorrect": false,
+        "reason": "9.3."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-02",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Art. 10 se ubica en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Título Preliminar",
+        "isCorrect": false,
+        "reason": "Preliminar termina 9."
+      },
+      {
+        "id": "b",
+        "text": "Título I, De los derechos y deberes fundamentales",
+        "isCorrect": true,
+        "reason": "10 abre Título I; Preliminar 1-9."
+      },
+      {
+        "id": "c",
+        "text": "Capítulo II Sección 1ª",
+        "isCorrect": false,
+        "reason": "Sección 1ª 15-29."
+      },
+      {
+        "id": "d",
+        "text": "Título II De la Corona",
+        "isCorrect": false,
+        "reason": "Corona 56-65."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-03",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Derechos del 10.1 son:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fundamentales que le son propios",
+        "isCorrect": false,
+        "reason": "Propios art7."
+      },
+      {
+        "id": "b",
+        "text": "Inviolables que le son propios",
+        "isCorrect": false,
+        "reason": "Propios no."
+      },
+      {
+        "id": "c",
+        "text": "Inviolables que le son inherentes",
+        "isCorrect": true,
+        "reason": "Literal inherentes."
+      },
+      {
+        "id": "d",
+        "text": "Inherentes a los ciudadanos españoles únicamente",
+        "isCorrect": false,
+        "reason": "Persona, no solo españoles."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-04",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Libre desarrollo de la personalidad en 10.1 es:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Derecho fundamental art. 18",
+        "isCorrect": false,
+        "reason": "18 honor intimidad imagen."
+      },
+      {
+        "id": "b",
+        "text": "Valor superior 1.1",
+        "isCorrect": false,
+        "reason": "No 1.1."
+      },
+      {
+        "id": "c",
+        "text": "Derecho suspendible 55",
+        "isCorrect": false,
+        "reason": "No listado 55."
+      },
+      {
+        "id": "d",
+        "text": "Fundamento orden político y paz social, principio interpretativo, no derecho amparo autónomo Sección 1ª",
+        "isCorrect": true,
+        "reason": "No amparo solo 10.1."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-05",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Según 10.2 se interpretarán de conformidad con DUDH y tratados:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normas relativas a derechos fundamentales y libertades que Constitución reconoce",
+        "isCorrect": true,
+        "reason": "Ámbito literal 10.2."
+      },
+      {
+        "id": "b",
+        "text": "Toda la Constitución",
+        "isCorrect": false,
+        "reason": "Solo derechos libertades."
+      },
+      {
+        "id": "c",
+        "text": "Todas las leyes españolas",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Normas organización territorial",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-06",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Texto expresamente mencionado en 10.2 es:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Convenio Europeo de Derechos Humanos únicamente",
+        "isCorrect": false,
+        "reason": "CEDH entra como tratado, no mención expresa."
+      },
+      {
+        "id": "b",
+        "text": "Declaración Universal de Derechos Humanos",
+        "isCorrect": true,
+        "reason": "DUDH expresa; otros vía tratados ratificados."
+      },
+      {
+        "id": "c",
+        "text": "Carta Derechos Fundamentales UE únicamente",
+        "isCorrect": false,
+        "reason": "UE vía tratados."
+      },
+      {
+        "id": "d",
+        "text": "Pacto Internacional Derechos Civiles únicamente",
+        "isCorrect": false,
+        "reason": "PIDCP vía tratados."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-07",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Tratados del 10.2 deben ser:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Firmados aunque no ratificados",
+        "isCorrect": false,
+        "reason": "Ratificados."
+      },
+      {
+        "id": "b",
+        "text": "Sobre cualquier materia",
+        "isCorrect": false,
+        "reason": "Mismas materias."
+      },
+      {
+        "id": "c",
+        "text": "Sobre las mismas materias ratificados por España",
+        "isCorrect": true,
+        "reason": "Mismas materias + ratificados."
+      },
+      {
+        "id": "d",
+        "text": "Solo europeos",
+        "isCorrect": false,
+        "reason": "No solo europeos."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-08",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "10.2 establece principalmente:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Supremacía DUDH sobre Constitución",
+        "isCorrect": false,
+        "reason": "No supraconstitucional."
+      },
+      {
+        "id": "b",
+        "text": "Aplicación directa DUDH como ley orgánica",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "c",
+        "text": "Incorporación tratados al ordenamiento",
+        "isCorrect": false,
+        "reason": "96.1 incorporación."
+      },
+      {
+        "id": "d",
+        "text": "Cláusula de interpretación conforme",
+        "isCorrect": true,
+        "reason": "Interpretar de conformidad."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-09",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Tratados válidamente celebrados, publicados oficialmente, forman parte ordenamiento interno según:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 96.1 CE",
+        "isCorrect": true,
+        "reason": "96.1 publicación oficial."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 10.2 CE",
+        "isCorrect": false,
+        "reason": "Interpretación."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 93 CE",
+        "isCorrect": false,
+        "reason": "Cesión competencias LO."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 94 CE",
+        "isCorrect": false,
+        "reason": "Autorización Cortes."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-10",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Autorización tratados cesión ejercicio competencias organización internacional por ley orgánica es:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 10.2 CE",
+        "isCorrect": false,
+        "reason": "Interpretación."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 93 CE",
+        "isCorrect": true,
+        "reason": "93 UE."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 94.1.c CE",
+        "isCorrect": false,
+        "reason": "Autorización Cortes derechos Título I."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 96.2 CE",
+        "isCorrect": false,
+        "reason": "Denuncia tratados."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-11",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Autorización previa Cortes tratados afecten derechos y deberes fundamentales Título I:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 93 CE",
+        "isCorrect": false,
+        "reason": "93 cesión competencias."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 10.2 CE",
+        "isCorrect": false,
+        "reason": "Interpretación."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 94.1.c CE",
+        "isCorrect": true,
+        "reason": "94.1.c."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 95 CE",
+        "isCorrect": false,
+        "reason": "95 tratados contrarios CE revisión previa."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-12",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Valores superiores 1.1 frente fundamento 10.1:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Son listas idénticas",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "b",
+        "text": "10.1 incluye pluralismo político",
+        "isCorrect": false,
+        "reason": "Pluralismo 1.1/6."
+      },
+      {
+        "id": "c",
+        "text": "1.1 incluye dignidad persona",
+        "isCorrect": false,
+        "reason": "Dignidad 10.1."
+      },
+      {
+        "id": "d",
+        "text": "1.1 libertad justicia igualdad pluralismo; 10.1 dignidad derechos inviolables libre desarrollo respeto ley y derechos demás",
+        "isCorrect": true,
+        "reason": "Listas distintas."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-13",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Tortura y tratos inhumanos o degradantes se prohíben en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 15 CE",
+        "isCorrect": true,
+        "reason": "15 vida integridad."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 10.1 CE literal",
+        "isCorrect": false,
+        "reason": "Dignidad general 10."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 18.1 CE",
+        "isCorrect": false,
+        "reason": "Honor intimidad imagen."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 17 CE",
+        "isCorrect": false,
+        "reason": "Libertad personal."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-14",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Honor, intimidad personal y familiar y propia imagen:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 10.1 CE",
+        "isCorrect": false,
+        "reason": "Fundamento general."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 18.1 CE",
+        "isCorrect": true,
+        "reason": "18.1."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 20 CE",
+        "isCorrect": false,
+        "reason": "Expresión información."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 15 CE",
+        "isCorrect": false,
+        "reason": "Vida integridad."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-15",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Garantías derechos Capítulo II, contenido esencial y amparo, están en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 10.2 CE",
+        "isCorrect": false,
+        "reason": "Interpretación."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 9.3 CE",
+        "isCorrect": false,
+        "reason": "Principios ordenamiento."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 53 CE",
+        "isCorrect": true,
+        "reason": "53 garantías."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 54 CE Defensor Pueblo",
+        "isCorrect": false,
+        "reason": "54 Defensor Pueblo."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-16",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Recurso amparo protege en general:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Todo Título I incluido 10.1 solo",
+        "isCorrect": false,
+        "reason": "10 no autónomo."
+      },
+      {
+        "id": "b",
+        "text": "Arts. 1-9 Título Preliminar",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "c",
+        "text": "Capítulo III principios rectores 39-52 directamente",
+        "isCorrect": false,
+        "reason": "Principios rectores 53.3."
+      },
+      {
+        "id": "d",
+        "text": "Art. 14, Sección 1ª Capítulo II Título I (15-29) y objeción conciencia 30.2",
+        "isCorrect": true,
+        "reason": "53.2 amparo."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-17",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Tribunal Europeo Derechos Humanos tiene sede en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrasburgo, Consejo de Europa, CEDH",
+        "isCorrect": true,
+        "reason": "TEDH Estrasburgo."
+      },
+      {
+        "id": "b",
+        "text": "Luxemburgo, UE",
+        "isCorrect": false,
+        "reason": "TJUE Luxemburgo."
+      },
+      {
+        "id": "c",
+        "text": "La Haya, ONU",
+        "isCorrect": false,
+        "reason": "CIJ La Haya."
+      },
+      {
+        "id": "d",
+        "text": "Bruselas, UE",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-18",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Tribunal Justicia UE está en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estrasburgo",
+        "isCorrect": false,
+        "reason": "TEDH Estrasburgo."
+      },
+      {
+        "id": "b",
+        "text": "Luxemburgo",
+        "isCorrect": true,
+        "reason": "TJUE Luxemburgo."
+      },
+      {
+        "id": "c",
+        "text": "Bruselas únicamente sede judicial",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Madrid",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-19",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Respeto en 10.1 es a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La Constitución únicamente",
+        "isCorrect": false,
+        "reason": "Literal ley y derechos demás."
+      },
+      {
+        "id": "b",
+        "text": "Los poderes públicos",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "c",
+        "text": "La ley y a los derechos de los demás",
+        "isCorrect": true,
+        "reason": "Ambos respeto."
+      },
+      {
+        "id": "d",
+        "text": "La ley únicamente",
+        "isCorrect": false,
+        "reason": "Falta derechos demás."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-20",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Señala FALSA:",
+    "options": [
+      {
+        "id": "a",
+        "text": "10.1 dignidad persona",
+        "isCorrect": false,
+        "reason": "Verdadera."
+      },
+      {
+        "id": "b",
+        "text": "10.2 menciona DUDH",
+        "isCorrect": false,
+        "reason": "Verdadera."
+      },
+      {
+        "id": "c",
+        "text": "10 abre Título I",
+        "isCorrect": false,
+        "reason": "Verdadera."
+      },
+      {
+        "id": "d",
+        "text": "10.2 dice tratados firmados sobre cualquier materia interpretan toda la Constitución",
+        "isCorrect": true,
+        "reason": "Falsa ámbito y ratificación."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-21",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Capítulo I Título I, españoles y extranjeros, comprende arts.:",
+    "options": [
+      {
+        "id": "a",
+        "text": "11 a 13",
+        "isCorrect": true,
+        "reason": "11-13 Capítulo I."
+      },
+      {
+        "id": "b",
+        "text": "10 a 13",
+        "isCorrect": false,
+        "reason": "10 previo capítulo."
+      },
+      {
+        "id": "c",
+        "text": "14 a 29",
+        "isCorrect": false,
+        "reason": "Capítulo II 14-38."
+      },
+      {
+        "id": "d",
+        "text": "15 a 29",
+        "isCorrect": false,
+        "reason": "Sección1ª 15-29."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-22",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "DUDH fue aprobada por ONU en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1950 Roma",
+        "isCorrect": false,
+        "reason": "CEDH 1950."
+      },
+      {
+        "id": "b",
+        "text": "1948",
+        "isCorrect": true,
+        "reason": "DUDH 1948."
+      },
+      {
+        "id": "c",
+        "text": "1978",
+        "isCorrect": false,
+        "reason": "CE 1978."
+      },
+      {
+        "id": "d",
+        "text": "1945 Carta ONU misma fecha DUDH",
+        "isCorrect": false,
+        "reason": "Carta ONU 1945."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-23",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "CEDH es de:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1948 ONU",
+        "isCorrect": false,
+        "reason": "DUDH."
+      },
+      {
+        "id": "b",
+        "text": "2000 Carta UE Niza proclamación",
+        "isCorrect": false,
+        "reason": "Carta UE."
+      },
+      {
+        "id": "c",
+        "text": "1950, Roma, Consejo de Europa",
+        "isCorrect": true,
+        "reason": "CEDH Roma 1950."
+      },
+      {
+        "id": "d",
+        "text": "1966 Pactos ONU",
+        "isCorrect": false,
+        "reason": "PIDCP/PIDESC 1966."
+      }
+    ]
+  },
+  {
+    "id": "ce-art10-24",
+    "topic": "Constitución Española - Artículo 10",
+    "statement": "Caso: invocar solo 10.1 en amparo sin derecho 14/15-29 concreto:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Procede siempre",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "b",
+        "text": "Procede ante TEDH directamente sin agotar vía interna",
+        "isCorrect": false,
+        "reason": "TEDH exige agotamiento."
+      },
+      {
+        "id": "c",
+        "text": "Es valor superior 1.1",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "En principio no procede amparo autónomo, debe conectarse derecho protegido",
+        "isCorrect": true,
+        "reason": "10.1 principio fundamento."
+      }
+    ]
+  }
+]

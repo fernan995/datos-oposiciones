@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "topic": "Artículo 3.1 CE - Lengua oficial del Estado",
+    "statement": "Según el artículo 3.1 CE, la lengua española oficial del Estado es:",
+    "options": [
+      { "id": "a", "text": "El español", "isCorrect": false, "reason": "Trampa literal. La CE no dice 'el español es la lengua oficial', dice 'el castellano es la lengua española oficial del Estado'." },
+      { "id": "b", "text": "El castellano", "isCorrect": true, "reason": "Correcta. Literalidad del 3.1: 'El castellano es la lengua española oficial del Estado'." },
+      { "id": "c", "text": "El castellano y las demás lenguas españolas", "isCorrect": false, "reason": "Las demás lenguas son también oficiales en sus respectivas CCAA según el 3.2, no lengua oficial del Estado en el 3.1." },
+      { "id": "d", "text": "La lengua española", "isCorrect": false, "reason": "Es una expresión genérica. La CE nombra expresamente al castellano." }
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Artículo 3.1 CE - Deber y derecho",
+    "statement": "Respecto al castellano, el artículo 3.1 CE establece para todos los españoles:",
+    "options": [
+      { "id": "a", "text": "El derecho de conocerla y el deber de usarla", "isCorrect": false, "reason": "Invierte los términos. Es deber de conocerla y derecho a usarla." },
+      { "id": "b", "text": "El deber de conocerla y el derecho a usarla", "isCorrect": true, "reason": "Correcta. Literal: 'Todos los españoles tienen el deber de conocerla y el derecho a usarla'." },
+      { "id": "c", "text": "El deber de conocerla y de usarla", "isCorrect": false, "reason": "Usarla es un derecho, no un deber según el 3.1." },
+      { "id": "d", "text": "El derecho de conocerla y a usarla", "isCorrect": false, "reason": "Conocerla es un deber, no solo un derecho. Es la trampa principal del 3.1." }
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Artículo 3.1 CE - Titulares",
+    "statement": "El deber de conocer el castellano y el derecho a usarlo se predican en el artículo 3.1 CE de:",
+    "options": [
+      { "id": "a", "text": "Todos los ciudadanos", "isCorrect": false, "reason": "Ciudadanos es expresión típica del artículo 23 CE. Aquí dice todos los españoles." },
+      { "id": "b", "text": "Todas las personas", "isCorrect": false, "reason": "Todas las personas aparece en otros derechos, como el 24.1. No es la literalidad del 3.1." },
+      { "id": "c", "text": "Todos los españoles", "isCorrect": true, "reason": "Correcta. Literal: 'Todos los españoles tienen el deber de conocerla y el derecho a usarla'." },
+      { "id": "d", "text": "Todos los residentes en España", "isCorrect": false, "reason": "La CE no dice residentes en el 3.1." }
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Artículo 3.2 CE - Demás lenguas españolas",
+    "statement": "Según el artículo 3.2 CE, las demás lenguas españolas:",
+    "options": [
+      { "id": "a", "text": "Serán también oficiales en todo el Estado de acuerdo con sus Estatutos", "isCorrect": false, "reason": "No en todo el Estado. Serán también oficiales en las respectivas Comunidades Autónomas." },
+      { "id": "b", "text": "Serán también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos", "isCorrect": true, "reason": "Correcta. Es la literalidad completa del artículo 3.2 CE." },
+      { "id": "c", "text": "Podrán ser oficiales en las respectivas Comunidades Autónomas si así lo establece una ley estatal", "isCorrect": false, "reason": "La CE dice 'serán también oficiales... de acuerdo con sus Estatutos', no 'podrán' ni ley estatal." },
+      { "id": "d", "text": "Serán cooficiales en las respectivas provincias de acuerdo con sus Estatutos", "isCorrect": false, "reason": "El ámbito es la Comunidad Autónoma, no la provincia, y la CE dice 'también oficiales', no usa el término cooficiales en el 3.2." }
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Artículo 3.2 CE - Estatutos",
+    "statement": "La oficialidad de las demás lenguas españolas en sus Comunidades Autónomas se determina:",
+    "options": [
+      { "id": "a", "text": "De acuerdo con la Constitución directamente, sin intervención del Estatuto", "isCorrect": false, "reason": "El 3.2 remite expresamente a los Estatutos: 'de acuerdo con sus Estatutos'." },
+      { "id": "b", "text": "De acuerdo con sus Estatutos", "isCorrect": true, "reason": "Correcta. Es la remisión literal del artículo 3.2 CE." },
+      { "id": "c", "text": "De acuerdo con una ley orgánica estatal de lenguas", "isCorrect": false, "reason": "No es lo que dice el 3.2. La clave es el Estatuto de Autonomía." },
+      { "id": "d", "text": "De acuerdo con lo que establezca cada Ayuntamiento", "isCorrect": false, "reason": "No es competencia municipal según el 3.2." }
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Artículo 3.3 CE - Modalidades lingüísticas",
+    "statement": "Según el artículo 3.3 CE, la riqueza de las distintas modalidades lingüísticas de España es:",
+    "options": [
+      { "id": "a", "text": "Un patrimonio histórico que será objeto de especial respeto y protección", "isCorrect": false, "reason": "Cambia cultural por histórico. Literal: patrimonio cultural." },
+      { "id": "b", "text": "Un patrimonio cultural que será objeto de especial respeto y protección", "isCorrect": true, "reason": "Correcta. Literalidad del artículo 3.3 CE." },
+      { "id": "c", "text": "Un valor superior del ordenamiento jurídico", "isCorrect": false, "reason": "Los valores superiores son los del 1.1: libertad, justicia, igualdad y pluralismo político." },
+      { "id": "d", "text": "Un derecho fundamental de todos los españoles", "isCorrect": false, "reason": "El artículo 3 está en el Título Preliminar, no en la Sección 1ª del Capítulo II del Título I." }
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Artículo 3.3 CE - Objeto de protección",
+    "statement": "El artículo 3.3 CE dice que será objeto de especial respeto y protección:",
+    "options": [
+      { "id": "a", "text": "Las demás lenguas españolas oficiales", "isCorrect": false, "reason": "Eso remite al 3.2. El 3.3 habla de la riqueza de las distintas modalidades lingüísticas." },
+      { "id": "b", "text": "La riqueza de las distintas modalidades lingüísticas de España", "isCorrect": true, "reason": "Correcta. Es el sujeto literal del 3.3." },
+      { "id": "c", "text": "El castellano como lengua oficial del Estado", "isCorrect": false, "reason": "El castellano se regula en el 3.1, no como objeto del 3.3." },
+      { "id": "d", "text": "El patrimonio cultural de las Comunidades Autónomas", "isCorrect": false, "reason": "Altera el sujeto. Es la riqueza de las modalidades lingüísticas la que es patrimonio cultural." }
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Artículo 3 CE - Estructura por apartados",
+    "statement": "¿Qué regula el artículo 3.2 CE?",
+    "options": [
+      { "id": "a", "text": "El castellano como lengua española oficial del Estado", "isCorrect": false, "reason": "Eso es el artículo 3.1 CE." },
+      { "id": "b", "text": "La riqueza de las modalidades lingüísticas como patrimonio cultural", "isCorrect": false, "reason": "Eso es el artículo 3.3 CE." },
+      { "id": "c", "text": "La oficialidad de las demás lenguas españolas en las respectivas Comunidades Autónomas", "isCorrect": true, "reason": "Correcta. Es el contenido del 3.2." },
+      { "id": "d", "text": "El deber de conocer el castellano", "isCorrect": false, "reason": "El deber de conocerla está en el 3.1, segunda frase." }
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Artículo 3 CE - Ubicación sistemática",
+    "statement": "El artículo 3 CE se encuentra en:",
+    "options": [
+      { "id": "a", "text": "El Título I, Capítulo II, Sección 1ª", "isCorrect": false, "reason": "Esa sección regula derechos fundamentales, artículos 15 a 29. El artículo 3 no está ahí." },
+      { "id": "b", "text": "El Título Preliminar", "isCorrect": true, "reason": "Correcta. Título Preliminar, artículos 1 a 9 CE." },
+      { "id": "c", "text": "El Título VIII, De la organización territorial del Estado", "isCorrect": false, "reason": "Aunque el 3.2 menciona CCAA y Estatutos, el precepto está en el Título Preliminar." },
+      { "id": "d", "text": "El Título III, De las Cortes Generales", "isCorrect": false, "reason": "El Título III comprende los artículos 66 a 96 CE." }
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Artículo 3 vs 2 CE",
+    "statement": "Señale la afirmación correcta:",
+    "options": [
+      { "id": "a", "text": "El artículo 2 regula las lenguas y el artículo 3 la autonomía", "isCorrect": false, "reason": "Invertido. Artículo 2: unidad, autonomía y solidaridad. Artículo 3: lenguas." },
+      { "id": "b", "text": "El artículo 2 reconoce la autonomía de nacionalidades y regiones y el artículo 3 regula la oficialidad de las lenguas", "isCorrect": true, "reason": "Correcta. Distingue el contenido de ambos preceptos del Título Preliminar." },
+      { "id": "c", "text": "Ambos artículos regulan la oficialidad de las demás lenguas españolas", "isCorrect": false, "reason": "Solo el 3.2 regula esa oficialidad." },
+      { "id": "d", "text": "El artículo 3 reconoce y garantiza el derecho a la autonomía", "isCorrect": false, "reason": "Reconoce y garantiza el derecho a la autonomía es literal del artículo 2." }
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Artículo 3.1 vs 3.2 CE - Deber de conocer",
+    "statement": "El deber constitucional expreso de conocer una lengua se establece en el artículo 3 CE respecto a:",
+    "options": [
+      { "id": "a", "text": "El castellano y las demás lenguas oficiales en cada Comunidad Autónoma", "isCorrect": false, "reason": "El deber expreso del 3.1 es solo respecto al castellano. El 3.2 no impone en la CE un deber simétrico de conocer la otra lengua oficial." },
+      { "id": "b", "text": "Solo el castellano", "isCorrect": true, "reason": "Correcta. El 3.1 dice deber de conocerla referido al castellano. El 3.2 solo dice que las demás serán también oficiales según Estatutos." },
+      { "id": "c", "text": "Solo las demás lenguas españolas en sus CCAA", "isCorrect": false, "reason": "Invierte la regla. El deber expreso es del castellano." },
+      { "id": "d", "text": "Todas las modalidades lingüísticas de España", "isCorrect": false, "reason": "El 3.3 habla de respeto y protección, no de deber de conocerlas." }
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Artículo 3 CE - Lenguas españolas",
+    "statement": "La expresión utilizada por el artículo 3.2 CE es:",
+    "options": [
+      { "id": "a", "text": "Las lenguas cooficiales", "isCorrect": false, "reason": "Cooficial es término habitual en doctrina y Estatutos, pero el 3.2 dice 'las demás lenguas españolas' y 'también oficiales'." },
+      { "id": "b", "text": "Las demás lenguas españolas", "isCorrect": true, "reason": "Correcta. Literalidad del inicio del 3.2." },
+      { "id": "c", "text": "Las lenguas autonómicas", "isCorrect": false, "reason": "No es la expresión constitucional del 3.2." },
+      { "id": "d", "text": "Las lenguas propias de cada Comunidad Autónoma", "isCorrect": false, "reason": "Lengua propia es expresión estatutaria frecuente, no literal del 3.2 CE." }
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Artículo 3 CE vs Ley 39/2015 - Lengua en procedimiento",
+    "statement": "La lengua de los procedimientos administrativos se regula, con carácter general, en:",
+    "options": [
+      { "id": "a", "text": "El artículo 3 CE, que establece el castellano como lengua de todos los procedimientos", "isCorrect": false, "reason": "El artículo 3 CE establece oficialidad, pero no regula la lengua del procedimiento administrativo." },
+      { "id": "b", "text": "El artículo 15 de la Ley 39/2015", "isCorrect": true, "reason": "Correcta. El artículo 15 de la Ley 39/2015 regula la lengua de los procedimientos: castellano en la AGE y reglas para CCAA con lengua cooficial." },
+      { "id": "c", "text": "El artículo 3 de la Ley 40/2015", "isCorrect": false, "reason": "El artículo 3 de la Ley 40/2015 regula principios generales de actuación de las Administraciones, no lengua del procedimiento." },
+      { "id": "d", "text": "El artículo 103 CE", "isCorrect": false, "reason": "El 103 regula principios de la Administración, no la lengua procedimental." }
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Artículo 3 CE vs Ley 39/2015 art. 15",
+    "statement": "Según la Ley 39/2015, en los procedimientos tramitados por la Administración General del Estado, la lengua será:",
+    "options": [
+      { "id": "a", "text": "La lengua oficial de la Comunidad Autónoma donde resida el interesado", "isCorrect": false, "reason": "Esa regla no es la general para la AGE. El interesado puede usar la lengua cooficial en su territorio, con reglas de traducción." },
+      { "id": "b", "text": "El castellano", "isCorrect": true, "reason": "Correcta. Artículo 15.1 Ley 39/2015: la lengua de los procedimientos tramitados por la AGE será el castellano." },
+      { "id": "c", "text": "La que elija libremente la Administración actuante", "isCorrect": false, "reason": "No hay libre elección administrativa. Hay reglas en el artículo 15 Ley 39/2015." },
+      { "id": "d", "text": "Siempre la lengua cooficial si existe en el territorio", "isCorrect": false, "reason": "En la AGE la lengua es el castellano, sin perjuicio del derecho del interesado a usar la cooficial en los términos del 15.1." }
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Artículo 3 CE - Pregunta en negativo",
+    "statement": "¿Cuál de las siguientes expresiones NO aparece literalmente en el artículo 3 CE?",
+    "options": [
+      { "id": "a", "text": "Lengua española oficial del Estado", "isCorrect": false, "reason": "Sí aparece en el 3.1 referida al castellano." },
+      { "id": "b", "text": "Deber de conocerla y el derecho a usarla", "isCorrect": false, "reason": "Sí aparece en el 3.1." },
+      { "id": "c", "text": "Lenguas cooficiales", "isCorrect": true, "reason": "Correcta en negativo. La CE dice 'demás lenguas españolas' y 'también oficiales'. No usa 'cooficiales' en el artículo 3." },
+      { "id": "d", "text": "Especial respeto y protección", "isCorrect": false, "reason": "Sí aparece en el 3.3." }
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Artículo 3.3 vs 46 CE - Patrimonio",
+    "statement": "Señale la afirmación correcta:",
+    "options": [
+      { "id": "a", "text": "El artículo 3.3 habla de patrimonio histórico y el 46 de patrimonio cultural lingüístico", "isCorrect": false, "reason": "Invertido y mezclado. El 3.3 habla de patrimonio cultural referido a modalidades lingüísticas." },
+      { "id": "b", "text": "El artículo 3.3 califica la riqueza de las modalidades lingüísticas como patrimonio cultural y el artículo 46 regula la conservación del patrimonio histórico, cultural y artístico", "isCorrect": true, "reason": "Correcta. Distingue 3.3, Título Preliminar, y 46, principio rector del Capítulo III del Título I." },
+      { "id": "c", "text": "Ambos preceptos están en el Título Preliminar", "isCorrect": false, "reason": "El artículo 46 está en el Título I, Capítulo III." },
+      { "id": "d", "text": "El artículo 46 establece el deber de conocer el castellano", "isCorrect": false, "reason": "Ese deber está en el 3.1." }
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Artículo 3 CE - Número de apartados",
+    "statement": "El artículo 3 CE consta de:",
+    "options": [
+      { "id": "a", "text": "Un solo apartado, como el artículo 2", "isCorrect": false, "reason": "El artículo 2 sí es un solo párrafo. El artículo 3 tiene tres apartados." },
+      { "id": "b", "text": "Dos apartados", "isCorrect": false, "reason": "Olvida el 3.3 sobre modalidades lingüísticas." },
+      { "id": "c", "text": "Tres apartados", "isCorrect": true, "reason": "Correcta. 3.1 castellano, 3.2 demás lenguas, 3.3 modalidades lingüísticas." },
+      { "id": "d", "text": "Cuatro apartados", "isCorrect": false, "reason": "No hay artículo 3.4 CE." }
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Artículo 3.1 CE - Oficial del Estado",
+    "statement": "Complete literalmente: 'El castellano es la lengua española oficial ___'",
+    "options": [
+      { "id": "a", "text": "de España", "isCorrect": false, "reason": "Plausible, pero literal es 'del Estado'." },
+      { "id": "b", "text": "del Estado", "isCorrect": true, "reason": "Correcta. Literalidad del 3.1." },
+      { "id": "c", "text": "en todo el territorio nacional", "isCorrect": false, "reason": "No es la redacción del 3.1." },
+      { "id": "d", "text": "de la Nación española", "isCorrect": false, "reason": "Nación española es expresión del artículo 2, no del 3.1." }
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Artículo 3 CE vs Estatutos de Autonomía",
+    "statement": "Si un Estatuto declara oficial una lengua distinta del castellano en su Comunidad Autónoma, su fundamento constitucional directo es:",
+    "options": [
+      { "id": "a", "text": "El artículo 3.1 CE", "isCorrect": false, "reason": "El 3.1 es el castellano como lengua oficial del Estado." },
+      { "id": "b", "text": "El artículo 3.2 CE", "isCorrect": true, "reason": "Correcta. El 3.2 prevé que las demás lenguas españolas serán también oficiales en las respectivas CCAA de acuerdo con sus Estatutos." },
+      { "id": "c", "text": "El artículo 3.3 CE", "isCorrect": false, "reason": "El 3.3 es respeto y protección de modalidades lingüísticas, no declaración de oficialidad." },
+      { "id": "d", "text": "El artículo 2 CE únicamente, sin el artículo 3", "isCorrect": false, "reason": "El artículo 2 reconoce autonomía, pero la oficialidad lingüística se fundamenta en el 3.2." }
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Artículo 3 CE - Pregunta integrada tribunal",
+    "statement": "Señale la afirmación correcta sobre el artículo 3 CE:",
+    "options": [
+      { "id": "a", "text": "El español es la lengua oficial del Estado y todos los españoles tienen el derecho de conocerla y el deber de usarla", "isCorrect": false, "reason": "Doble trampa: es castellano, y es deber de conocerla y derecho a usarla." },
+      { "id": "b", "text": "Las demás lenguas españolas serán también oficiales en todo el Estado de acuerdo con sus Estatutos", "isCorrect": false, "reason": "Serán también oficiales en las respectivas Comunidades Autónomas, no en todo el Estado." },
+      { "id": "c", "text": "La riqueza de las distintas modalidades lingüísticas de España es un patrimonio cultural objeto de especial respeto y protección", "isCorrect": true, "reason": "Correcta. Es la literalidad del artículo 3.3 CE." },
+      { "id": "d", "text": "Todos los ciudadanos tienen el deber de conocer el castellano y las demás lenguas oficiales", "isCorrect": false, "reason": "Dice todos los españoles, y el deber expreso es solo respecto al castellano." }
+    ]
+  }
+]
