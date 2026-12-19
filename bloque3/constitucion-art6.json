@@ -217,36 +217,36 @@
     ]
   },
   {
-    "id": "ce-art6-08",
-    "topic": "Constitución Española - Artículo 6 - Partidos políticos",
-    "statement": "¿Por qué la regulación de partidos es por Ley Orgánica?",
-    "options": [
-      {
-        "id": "a",
-        "text": "Porque lo dice expresamente el art. 6 CE",
-        "isCorrect": false,
-        "reason": "Art. 6 no menciona ley orgánica, solo 'la ley'."
-      },
-      {
-        "id": "b",
-        "text": "Porque regula órganos del Estado",
-        "isCorrect": false,
-        "reason": "No son órganos del Estado."
-      },
-      {
-        "id": "c",
-        "text": "Porque así lo exige el art. 8.2 CE",
-        "isCorrect": false,
-        "reason": "8.2 es Fuerzas Armadas."
-      },
-      {
-        "id": "d",
-        "text": "Porque desarrolla un derecho fundamental, el de asociación en su vertiente política, art. 81.1 CE",
-        "isCorrect": true,
-        "reason": "Art. 81.1: desarrollo derechos fundamentales y libertades públicas."
-      }
-    ]
-  },
+  "id": "ce-art6-08",
+  "topic": "Constitución Española - Artículo 6 - Partidos políticos",
+  "statement": "La LO 6/2002, de Partidos Políticos, tiene rango de ley orgánica pese a que el art. 6 CE solo habla de 'la ley', porque:",
+  "options": [
+    {
+      "id": "a",
+      "text": "El art. 6 CE exige expresamente una ley orgánica",
+      "isCorrect": false,
+      "reason": "El art. 6 dice 'dentro del respeto a la Constitución y a la ley'. Quien exige ley orgánica expresamente es el art. 8.2 para las Fuerzas Armadas."
+    },
+    {
+      "id": "b",
+      "text": "Desarrolla derechos fundamentales de los arts. 22 y 23 CE, materia reservada a ley orgánica por el art. 81.1 CE",
+      "isCorrect": true,
+      "reason": "El art. 6 está en el Título Preliminar y no es por sí solo derecho fundamental. El rango orgánico viene de desarrollar asociación (22) y participación política (23), art. 81.1."
+    },
+    {
+      "id": "c",
+      "text": "Los partidos políticos son órganos constitucionales del Estado",
+      "isCorrect": false,
+      "reason": "Son asociaciones privadas de relevancia constitucional, no órganos del Estado."
+    },
+    {
+      "id": "d",
+      "text": "Toda norma que afecte a un partido político debe ser ley orgánica",
+      "isCorrect": false,
+      "reason": "Solo el desarrollo de derechos fundamentales y demás materias del art. 81.1. Hay normas ordinarias y reglamentarias que afectan a partidos."
+    }
+  ]
+},
   {
     "id": "ce-art6-09",
     "topic": "Constitución Española - Artículo 6 - Partidos políticos",
