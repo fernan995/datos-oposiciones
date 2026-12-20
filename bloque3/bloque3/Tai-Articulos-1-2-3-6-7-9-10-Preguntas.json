@@ -1,0 +1,1087 @@
+[
+  {
+    "id": 1,
+    "topic": "CE Art. 1",
+    "statement": "Según el art. 1.1 CE, España se constituye en un Estado:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Social y democrático de Derecho",
+        "isCorrect": true,
+        "reason": "Correcta: literalidad del 1.1."
+      },
+      {
+        "id": "b",
+        "text": "Social, democrático y federal de Derecho",
+        "isCorrect": false,
+        "reason": "Trampa: federal no aparece; España no se define federal en la CE."
+      },
+      {
+        "id": "c",
+        "text": "Democrático y autonómico de Derecho",
+        "isCorrect": false,
+        "reason": "Autonómico describe la organización territorial del art. 2 y Título VIII, no la fórmula del 1.1."
+      },
+      {
+        "id": "d",
+        "text": "Social y parlamentario de Derecho",
+        "isCorrect": false,
+        "reason": "Parlamentario califica a la Monarquía en el 1.3, no al Estado en el 1.1."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "CE Art. 1",
+    "statement": "Los valores superiores del ordenamiento jurídico del art. 1.1 son:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Libertad, justicia, igualdad y solidaridad",
+        "isCorrect": false,
+        "reason": "Solidaridad es principio del art. 2, no valor superior del 1.1."
+      },
+      {
+        "id": "b",
+        "text": "Libertad, justicia, igualdad y pluralismo político",
+        "isCorrect": true,
+        "reason": "Correcta: los cuatro exactos. Pluralismo político, no solo pluralismo."
+      },
+      {
+        "id": "c",
+        "text": "Libertad, igualdad, fraternidad y pluralismo político",
+        "isCorrect": false,
+        "reason": "Fraternidad es lema francés, no texto CE."
+      },
+      {
+        "id": "d",
+        "text": "Justicia, igualdad, seguridad jurídica y pluralismo político",
+        "isCorrect": false,
+        "reason": "Seguridad jurídica es principio del 9.3, no valor del 1.1."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "CE Art. 1",
+    "statement": "La soberanía nacional, según el art. 1.2:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reside en las Cortes Generales, de las que emanan los poderes del Estado",
+        "isCorrect": false,
+        "reason": "Las Cortes representan al pueblo (66.1), no son titular de la soberanía."
+      },
+      {
+        "id": "b",
+        "text": "Reside en la Nación española, de la que emanan los poderes del Estado",
+        "isCorrect": false,
+        "reason": "Confunde Nación del Preámbulo/art.2 con titular del 1.2."
+      },
+      {
+        "id": "c",
+        "text": "Reside en el pueblo español, del que emanan los poderes del Estado",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "d",
+        "text": "Reside en el Rey como Jefe del Estado",
+        "isCorrect": false,
+        "reason": "El Rey es Jefe del Estado (56), no titular de soberanía."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "CE Art. 1",
+    "statement": "La forma política del Estado español es, art. 1.3:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Monarquía constitucional",
+        "isCorrect": false,
+        "reason": "Constitucional es descripción doctrinal, no literal."
+      },
+      {
+        "id": "b",
+        "text": "Monarquía parlamentaria",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "c",
+        "text": "Monarquía democrática",
+        "isCorrect": false,
+        "reason": "Democrática califica al Estado en 1.1."
+      },
+      {
+        "id": "d",
+        "text": "República parlamentaria",
+        "isCorrect": false,
+        "reason": "Contradice directamente el 1.3."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "CE Art. 1",
+    "statement": "¿Cuál afirmación sobre el art. 1 es correcta en comparación con otros preceptos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El pluralismo político del 1.1 se concreta, entre otros, en los partidos del art. 6",
+        "isCorrect": true,
+        "reason": "Correcta: art.6 dice que los partidos expresan el pluralismo político."
+      },
+      {
+        "id": "b",
+        "text": "El pluralismo político obliga a un sistema electoral proporcional puro",
+        "isCorrect": false,
+        "reason": "La CE exige representación proporcional en Congreso (68.3), no proporcionalidad pura."
+      },
+      {
+        "id": "c",
+        "text": "La igualdad del 1.1 es solo igualdad formal ante la ley del art. 14",
+        "isCorrect": false,
+        "reason": "La igualdad también es material por el 9.2, no solo formal del 14."
+      },
+      {
+        "id": "d",
+        "text": "El Estado social implica que todos los derechos del Capítulo III son directamente exigibles sin ley",
+        "isCorrect": false,
+        "reason": "Los principios del Capítulo III informan legislación y práctica (53.3), no son exigibles sin desarrollo como los de Sección 1ª."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "CE Art. 2",
+    "statement": "El art. 2 CE se fundamenta en:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La unidad indisoluble de la Nación española",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "b",
+        "text": "La unidad divisible de las nacionalidades históricas",
+        "isCorrect": false,
+        "reason": "Indisoluble, no divisible; y no limita a históricas."
+      },
+      {
+        "id": "c",
+        "text": "La soberanía compartida entre Estado y Comunidades Autónomas",
+        "isCorrect": false,
+        "reason": "La soberanía es del pueblo español (1.2), no compartida."
+      },
+      {
+        "id": "d",
+        "text": "El pacto federal entre nacionalidades y regiones",
+        "isCorrect": false,
+        "reason": "No hay pacto federal en la CE."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "CE Art. 2",
+    "statement": "El art. 2 reconoce y garantiza:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El derecho a la autodeterminación de nacionalidades y regiones",
+        "isCorrect": false,
+        "reason": "Autodeterminación no aparece; trampa clásica."
+      },
+      {
+        "id": "b",
+        "text": "El derecho a la autonomía de las nacionalidades y regiones que la integran",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "c",
+        "text": "El derecho a la independencia pactada de las nacionalidades",
+        "isCorrect": false,
+        "reason": "Independencia contradice unidad indisoluble."
+      },
+      {
+        "id": "d",
+        "text": "La autonomía solo de las nacionalidades, no de las regiones",
+        "isCorrect": false,
+        "reason": "Reconoce a nacionalidades Y regiones."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "CE Art. 2",
+    "statement": "La solidaridad en el art. 2 se refiere a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solidaridad entre todas las nacionalidades y regiones",
+        "isCorrect": true,
+        "reason": "Correcta: cierre literal del art.2."
+      },
+      {
+        "id": "b",
+        "text": "Solidaridad internacional de España",
+        "isCorrect": false,
+        "reason": "No es ese precepto."
+      },
+      {
+        "id": "c",
+        "text": "Solidaridad solo económica del art. 138",
+        "isCorrect": false,
+        "reason": "El 138 la desarrolla territorialmente, pero el 2 es más amplio."
+      },
+      {
+        "id": "d",
+        "text": "Solidaridad entre partidos políticos",
+        "isCorrect": false,
+        "reason": "Sin relación."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "CE Art. 2",
+    "statement": "Comparado con el Título VIII, el art. 2:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Crea directamente las Comunidades Autónomas y fija su número",
+        "isCorrect": false,
+        "reason": "La CE no crea ni enumera CCAA."
+      },
+      {
+        "id": "b",
+        "text": "Es principio general; el acceso a la autonomía se regula en arts. 143 y 151, entre otros",
+        "isCorrect": true,
+        "reason": "Correcta: art.2 principio, Título VIII procedimiento."
+      },
+      {
+        "id": "c",
+        "text": "Exige que toda autonomía sea por la vía del 151",
+        "isCorrect": false,
+        "reason": "Hay vías 143 y 151 y otras."
+      },
+      {
+        "id": "d",
+        "text": "Prohíbe la autonomía de las regiones que no sean nacionalidades",
+        "isCorrect": false,
+        "reason": "Ambas tienen derecho a autonomía."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "CE Art. 2",
+    "statement": "¿Qué término NO aparece en el art. 2?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nacionalidades",
+        "isCorrect": false,
+        "reason": "Sí aparece."
+      },
+      {
+        "id": "b",
+        "text": "Regiones",
+        "isCorrect": false,
+        "reason": "Sí aparece."
+      },
+      {
+        "id": "c",
+        "text": "Autonomía",
+        "isCorrect": false,
+        "reason": "Sí aparece."
+      },
+      {
+        "id": "d",
+        "text": "Federalismo",
+        "isCorrect": true,
+        "reason": "Correcta: federalismo no aparece en todo el texto constitucional como forma de Estado."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "CE Art. 3",
+    "statement": "Según el art. 3.1, el castellano es la lengua española oficial del Estado y:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Todos los españoles tienen el deber de conocerla y el derecho a usarla",
+        "isCorrect": true,
+        "reason": "Correcta literal: deber conocer, derecho usar."
+      },
+      {
+        "id": "b",
+        "text": "Todos los españoles tienen el deber de usarla y el derecho a conocerla",
+        "isCorrect": false,
+        "reason": "Invierte deber/derecho, trampa típica."
+      },
+      {
+        "id": "c",
+        "text": "Solo los funcionarios tienen el deber de conocerla",
+        "isCorrect": false,
+        "reason": "El deber es de todos los españoles."
+      },
+      {
+        "id": "d",
+        "text": "Su conocimiento es un derecho, nunca un deber",
+        "isCorrect": false,
+        "reason": "Sí hay deber expreso."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "CE Art. 3",
+    "statement": "Las demás lenguas españolas, art. 3.2:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serán también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "b",
+        "text": "Serán oficiales en todo el Estado si lo aprueba una ley ordinaria",
+        "isCorrect": false,
+        "reason": "Oficialidad territorial y vía Estatuto, no estatal por ley ordinaria."
+      },
+      {
+        "id": "c",
+        "text": "Serán cooficiales solo si lo reconoce el Gobierno",
+        "isCorrect": false,
+        "reason": "No depende del Gobierno."
+      },
+      {
+        "id": "d",
+        "text": "Tienen el mismo deber constitucional de conocimiento que el castellano en toda España",
+        "isCorrect": false,
+        "reason": "El deber del 3.1 es solo para el castellano; deberes de lenguas cooficiales pueden venir de Estatutos/leyes autonómicas."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "CE Art. 3",
+    "statement": "La riqueza de las distintas modalidades lingüísticas de España, art. 3.3:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es un patrimonio cultural que será objeto de especial respeto y protección",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "b",
+        "text": "Es un patrimonio histórico regulado solo por el art. 46",
+        "isCorrect": false,
+        "reason": "El 46 protege patrimonio histórico, cultural y artístico, pero el 3.3 es específico lingüístico."
+      },
+      {
+        "id": "c",
+        "text": "Debe protegerse solo si es lengua oficial",
+        "isCorrect": false,
+        "reason": "Modalidades incluye también no oficiales."
+      },
+      {
+        "id": "d",
+        "text": "Queda fuera de protección constitucional",
+        "isCorrect": false,
+        "reason": "Sí tiene protección expresa."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "CE Art. 3",
+    "statement": "En relación con el art. 20 CE, el art. 3:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Limita la libertad de expresión a las lenguas oficiales",
+        "isCorrect": false,
+        "reason": "El 20 no impone lengua oficial."
+      },
+      {
+        "id": "b",
+        "text": "No impide expresarse en cualquier lengua; el 20 protege expresión y difusión de pensamientos ideas y opiniones",
+        "isCorrect": true,
+        "reason": "Correcta: oficialidad no es prohibición de otras lenguas."
+      },
+      {
+        "id": "c",
+        "text": "Exige usar castellano en medios de comunicación",
+        "isCorrect": false,
+        "reason": "No existe esa exigencia general."
+      },
+      {
+        "id": "d",
+        "text": "Convierte el uso de lengua cooficial en derecho fundamental de Sección 1ª",
+        "isCorrect": false,
+        "reason": "El art.3 está en Título Preliminar, no en Sección 1ª Capítulo II Título I."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "CE Art. 3",
+    "statement": "¿Cuál es la trampa correcta sobre oficialidad?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oficial en una CCAA significa oficial en todo el territorio nacional",
+        "isCorrect": false,
+        "reason": "Oficialidad del 3.2 es territorial."
+      },
+      {
+        "id": "b",
+        "text": "El Estatuto puede declarar oficial una lengua en su CCAA, pero no imponerla como oficial en otra",
+        "isCorrect": true,
+        "reason": "Correcta: alcance autonómico."
+      },
+      {
+        "id": "c",
+        "text": "Una lengua cooficial desplaza al castellano como oficial del Estado en esa CCAA",
+        "isCorrect": false,
+        "reason": "Coexisten; no desplaza."
+      },
+      {
+        "id": "d",
+        "text": "El castellano deja de ser oficial donde hay lengua cooficial",
+        "isCorrect": false,
+        "reason": "El castellano sigue oficial del Estado en todo el territorio."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "CE Art. 6",
+    "statement": "Los partidos políticos, según el art. 6:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expresan el pluralismo político y concurren a la formación y manifestación de la voluntad popular",
+        "isCorrect": true,
+        "reason": "Correcta literal, además son instrumento fundamental para participación política."
+      },
+      {
+        "id": "b",
+        "text": "Representan al pueblo español en las Cortes Generales",
+        "isCorrect": false,
+        "reason": "Quien representa al pueblo son las Cortes (66.1)."
+      },
+      {
+        "id": "c",
+        "text": "Son órganos constitucionales del Estado",
+        "isCorrect": false,
+        "reason": "Son asociaciones cualificadas, no órganos del Estado."
+      },
+      {
+        "id": "d",
+        "text": "Ejercen la soberanía nacional",
+        "isCorrect": false,
+        "reason": "Soberanía reside en el pueblo (1.2)."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "CE Art. 6",
+    "statement": "La creación y el ejercicio de la actividad de los partidos son libres:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sin límite alguno",
+        "isCorrect": false,
+        "reason": "Hay límites CE y ley."
+      },
+      {
+        "id": "b",
+        "text": "Dentro del respeto a la Constitución y a la ley",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "c",
+        "text": "Solo con autorización previa del Gobierno",
+        "isCorrect": false,
+        "reason": "No hay autorización previa; inscripción registral según LO 6/2002 no es autorización discrecional."
+      },
+      {
+        "id": "d",
+        "text": "Solo si obtienen representación parlamentaria",
+        "isCorrect": false,
+        "reason": "No se exige representación para existir."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "CE Art. 6",
+    "statement": "Su estructura interna y funcionamiento deberán ser:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jerárquicos",
+        "isCorrect": false,
+        "reason": "Contrario al texto."
+      },
+      {
+        "id": "b",
+        "text": "Democráticos",
+        "isCorrect": true,
+        "reason": "Correcta literal; misma exigencia que sindicatos en art.7."
+      },
+      {
+        "id": "c",
+        "text": "Asamblearios en todo caso",
+        "isCorrect": false,
+        "reason": "Democrático no equivale necesariamente a asambleario."
+      },
+      {
+        "id": "d",
+        "text": "Determinados por el Ministerio del Interior",
+        "isCorrect": false,
+        "reason": "No; autonomía organizativa con control judicial/legal."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "CE Art. 6",
+    "statement": "Comparación art. 6 con art. 22 y LO 1/2002:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los partidos se regulan por la LO 1/2002 de Asociaciones",
+        "isCorrect": false,
+        "reason": "Trampa clásica: LO 1/2002 excluye partidos."
+      },
+      {
+        "id": "b",
+        "text": "Los partidos tienen ley propia, LO 6/2002, y quedan excluidos del régimen general de asociaciones",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Un partido es una fundación del art. 34",
+        "isCorrect": false,
+        "reason": "Fundación es patrimonio afectado a fin (34), no partido."
+      },
+      {
+        "id": "d",
+        "text": "La disolución de un partido puede acordarla la Administración",
+        "isCorrect": false,
+        "reason": "Disolución judicial conforme LO 6/2002, no administrativa."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "CE Art. 6",
+    "statement": "En relación con el art. 23 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El art.6 reconoce el derecho de sufragio activo y pasivo",
+        "isCorrect": false,
+        "reason": "Sufragio está en 23, no 6."
+      },
+      {
+        "id": "b",
+        "text": "El art.23 reconoce participar en asuntos públicos directamente o por representantes; el 6 regula partidos como instrumento",
+        "isCorrect": true,
+        "reason": "Correcta distinción."
+      },
+      {
+        "id": "c",
+        "text": "Solo se puede participar políticamente a través de partidos",
+        "isCorrect": false,
+        "reason": "También participación directa y candidaturas independientes según ley electoral."
+      },
+      {
+        "id": "d",
+        "text": "Los partidos son titulares del derecho del art.23 en lugar de los ciudadanos",
+        "isCorrect": false,
+        "reason": "Titulares son ciudadanos."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "CE Art. 7",
+    "statement": "El art. 7 regula:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sindicatos de trabajadores y asociaciones empresariales",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "b",
+        "text": "Solo sindicatos de trabajadores",
+        "isCorrect": false,
+        "reason": "Incluye también asociaciones empresariales, olvido típico."
+      },
+      {
+        "id": "c",
+        "text": "Colegios profesionales y sindicatos",
+        "isCorrect": false,
+        "reason": "Colegios son art.36."
+      },
+      {
+        "id": "d",
+        "text": "Partidos políticos y sindicatos",
+        "isCorrect": false,
+        "reason": "Partidos son art.6."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "CE Art. 7",
+    "statement": "Sindicatos y asociaciones empresariales contribuyen a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La defensa y promoción de los intereses económicos y sociales que les son propios",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "b",
+        "text": "La formación de la voluntad popular",
+        "isCorrect": false,
+        "reason": "Eso es partidos art.6."
+      },
+      {
+        "id": "c",
+        "text": "La representación del pueblo español",
+        "isCorrect": false,
+        "reason": "Eso es Cortes 66.1."
+      },
+      {
+        "id": "d",
+        "text": "El ejercicio de la potestad legislativa",
+        "isCorrect": false,
+        "reason": "Potestad legislativa Cortes 66.2."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "CE Art. 7",
+    "statement": "Su creación y ejercicio de actividad son libres dentro del respeto a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La Constitución y a la ley, con estructura interna y funcionamiento democráticos",
+        "isCorrect": true,
+        "reason": "Correcta, paralelismo con art.6."
+      },
+      {
+        "id": "b",
+        "text": "Solo a sus estatutos",
+        "isCorrect": false,
+        "reason": "También CE y ley."
+      },
+      {
+        "id": "c",
+        "text": "La autorización del Gobierno",
+        "isCorrect": false,
+        "reason": "No autorización previa."
+      },
+      {
+        "id": "d",
+        "text": "La Constitución, sin necesidad de ley",
+        "isCorrect": false,
+        "reason": "Texto dice CE y ley."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "CE Art. 7",
+    "statement": "Comparación art. 7 con art. 28:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El 7 reconoce el derecho fundamental a sindicarse libremente",
+        "isCorrect": false,
+        "reason": "Derecho fundamental es 28."
+      },
+      {
+        "id": "b",
+        "text": "El 28.1 reconoce el derecho a sindicarse libremente; el 7 es norma institucional en Título Preliminar",
+        "isCorrect": true,
+        "reason": "Correcta: ubicación y naturaleza distintas."
+      },
+      {
+        "id": "c",
+        "text": "El 28 regula asociaciones empresariales",
+        "isCorrect": false,
+        "reason": "Asociaciones empresariales están en 7, no 28."
+      },
+      {
+        "id": "d",
+        "text": "Ambos están en Sección 1ª del Capítulo II",
+        "isCorrect": false,
+        "reason": "El 7 está en Título Preliminar; el 28 en Sección 1ª."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "CE Art. 7",
+    "statement": "La ley de desarrollo típica asociada al sindicato del art. 7/28 es:",
+    "options": [
+      {
+        "id": "a",
+        "text": "LO 1/2002 de Asociaciones",
+        "isCorrect": false,
+        "reason": "Excluye sindicatos con régimen propio."
+      },
+      {
+        "id": "b",
+        "text": "LO 11/1985 de Libertad Sindical",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "LO 6/2002 de Partidos Políticos",
+        "isCorrect": false,
+        "reason": "Es partidos."
+      },
+      {
+        "id": "d",
+        "text": "Ley 39/2015 de Procedimiento Administrativo",
+        "isCorrect": false,
+        "reason": "Es procedimiento administrativo común."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "CE Art. 9",
+    "statement": "Según el art. 9.1, están sujetos a la Constitución y al resto del ordenamiento jurídico:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solo los poderes públicos",
+        "isCorrect": false,
+        "reason": "También ciudadanos."
+      },
+      {
+        "id": "b",
+        "text": "Los ciudadanos y los poderes públicos",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "c",
+        "text": "Solo los ciudadanos",
+        "isCorrect": false,
+        "reason": "También poderes públicos."
+      },
+      {
+        "id": "d",
+        "text": "Solo la Administración General del Estado",
+        "isCorrect": false,
+        "reason": "Todos los poderes públicos."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "CE Art. 9",
+    "statement": "El art. 9.2 impone a los poderes públicos promover que la libertad e igualdad sean:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Formales y abstractas",
+        "isCorrect": false,
+        "reason": "Es igualdad material, no solo formal."
+      },
+      {
+        "id": "b",
+        "text": "Reales y efectivas",
+        "isCorrect": true,
+        "reason": "Correcta literal, remover obstáculos y facilitar participación."
+      },
+      {
+        "id": "c",
+        "text": "Solo jurídicas",
+        "isCorrect": false,
+        "reason": "Va más allá de lo jurídico formal."
+      },
+      {
+        "id": "d",
+        "text": "Idénticas en resultados para todos",
+        "isCorrect": false,
+        "reason": "No impone igualdad de resultados absoluta."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "CE Art. 9",
+    "statement": "El art. 9.2 también ordena facilitar la participación de todos los ciudadanos en la vida:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Política, económica, cultural y social",
+        "isCorrect": true,
+        "reason": "Correcta enumeración literal."
+      },
+      {
+        "id": "b",
+        "text": "Solo política y electoral",
+        "isCorrect": false,
+        "reason": "Incompleta."
+      },
+      {
+        "id": "c",
+        "text": "Política, religiosa y militar",
+        "isCorrect": false,
+        "reason": "Religiosa/militar no están."
+      },
+      {
+        "id": "d",
+        "text": "Económica y deportiva",
+        "isCorrect": false,
+        "reason": "Incompleta e inventa deportiva."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "CE Art. 9",
+    "statement": "¿Cuál principio NO está en el art. 9.3?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Legalidad y jerarquía normativa",
+        "isCorrect": false,
+        "reason": "Sí está."
+      },
+      {
+        "id": "b",
+        "text": "Publicidad de las normas e irretroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales",
+        "isCorrect": false,
+        "reason": "Sí está literal."
+      },
+      {
+        "id": "c",
+        "text": "Seguridad jurídica, responsabilidad e interdicción de la arbitrariedad de los poderes públicos",
+        "isCorrect": false,
+        "reason": "Sí está."
+      },
+      {
+        "id": "d",
+        "text": "Eficacia, jerarquía, descentralización y coordinación de la Administración",
+        "isCorrect": true,
+        "reason": "Correcta: eso es art.103.1, trampa de comparación."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "CE Art. 9",
+    "statement": "Sobre irretroactividad del 9.3:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prohíbe toda retroactividad, también la favorable",
+        "isCorrect": false,
+        "reason": "La favorable no está prohibida por 9.3; en penal rige retroactividad favorable art.2.2 CP."
+      },
+      {
+        "id": "b",
+        "text": "Garantiza irretroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "c",
+        "text": "Permite retroactividad sancionadora desfavorable si hay ley",
+        "isCorrect": false,
+        "reason": "Contradice garantía."
+      },
+      {
+        "id": "d",
+        "text": "Solo se aplica a normas reglamentarias",
+        "isCorrect": false,
+        "reason": "Aplica a disposiciones en general, no solo reglamentos."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "topic": "CE Art. 10",
+    "statement": "El art. 10.1 considera fundamento del orden político y de la paz social:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás",
+        "isCorrect": true,
+        "reason": "Correcta enumeración completa."
+      },
+      {
+        "id": "b",
+        "text": "Solo la dignidad de la persona",
+        "isCorrect": false,
+        "reason": "Incompleta."
+      },
+      {
+        "id": "c",
+        "text": "La unidad de la Nación y la solidaridad territorial",
+        "isCorrect": false,
+        "reason": "Eso remite art.2."
+      },
+      {
+        "id": "d",
+        "text": "La libertad, justicia, igualdad y pluralismo político",
+        "isCorrect": false,
+        "reason": "Eso es art.1.1 valores superiores."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "topic": "CE Art. 10",
+    "statement": "El art. 10.2 ordena interpretar las normas relativas a derechos fundamentales y libertades reconocidos por la CE de conformidad con:",
+    "options": [
+      {
+        "id": "a",
+        "text": "La jurisprudencia del Tribunal Supremo únicamente",
+        "isCorrect": false,
+        "reason": "No es solo TS; TC es intérprete supremo CE art.123? en realidad LOTC."
+      },
+      {
+        "id": "b",
+        "text": "La Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "c",
+        "text": "Cualquier tratado firmado aunque no ratificado",
+        "isCorrect": false,
+        "reason": "Exige ratificados por España."
+      },
+      {
+        "id": "d",
+        "text": "El Derecho de la Unión Europea exclusivamente",
+        "isCorrect": false,
+        "reason": "UE relevante pero texto dice DUDH y tratados ratificados."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "topic": "CE Art. 10",
+    "statement": "Ubicación del art. 10:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Título Preliminar",
+        "isCorrect": false,
+        "reason": "Preliminar es arts.1-9."
+      },
+      {
+        "id": "b",
+        "text": "Título I, antes del Capítulo I, como pórtico de derechos y deberes fundamentales",
+        "isCorrect": true,
+        "reason": "Correcta: abre Título I."
+      },
+      {
+        "id": "c",
+        "text": "Sección 1ª del Capítulo II del Título I",
+        "isCorrect": false,
+        "reason": "Sección 1ª es 15-29."
+      },
+      {
+        "id": "d",
+        "text": "Capítulo III del Título I",
+        "isCorrect": false,
+        "reason": "Capítulo III es 39-52 principios rectores."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "topic": "CE Art. 10",
+    "statement": "Comparación 10.2 con art. 96 CE:",
+    "options": [
+      {
+        "id": "a",
+        "text": "El 10.2 convierte todo tratado en norma constitucional",
+        "isCorrect": false,
+        "reason": "No hay rango constitucional automático; son criterio interpretativo."
+      },
+      {
+        "id": "b",
+        "text": "El 96 regula incorporación de tratados válidamente celebrados al ordenamiento interno una vez publicados oficialmente; el 10.2 es criterio interpretativo de derechos",
+        "isCorrect": true,
+        "reason": "Correcta distinción examen."
+      },
+      {
+        "id": "c",
+        "text": "El 96 exige interpretar derechos conforme a DUDH",
+        "isCorrect": false,
+        "reason": "Eso es 10.2."
+      },
+      {
+        "id": "d",
+        "text": "Los tratados no ratificados se incorporan por el 96",
+        "isCorrect": false,
+        "reason": "96 exige válidamente celebrados y publicación oficial."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "topic": "CE Art. 10",
+    "statement": "¿Cuál afirmación es correcta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La dignidad del 10.1 es un derecho fundamental autónomo de Sección 1ª invocable en amparo como tal",
+        "isCorrect": false,
+        "reason": "No está en 15-29; amparo es por arts.14-29 y 30.2 según 53.2."
+      },
+      {
+        "id": "b",
+        "text": "El 10.1 actúa como fundamento y criterio interpretativo, concretándose en derechos como vida e integridad del art.15 o libertad del 17",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "El libre desarrollo de la personalidad permite incumplir cualquier ley",
+        "isCorrect": false,
+        "reason": "También hay respeto a la ley en el propio 10.1."
+      },
+      {
+        "id": "d",
+        "text": "El respeto a derechos de los demás no aparece en el 10.1",
+        "isCorrect": false,
+        "reason": "Sí aparece al final."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1087 @@
+[
+  {
+    "id": 1,
+    "topic": "Caso CE 1-6",
+    "statement": "Un partido se presenta como 'único representante del pueblo español y titular de la soberanía'. ¿Qué respuesta es correcta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es correcto por el art. 6",
+        "isCorrect": false,
+        "reason": "El 6 no atribuye soberanía ni representación exclusiva."
+      },
+      {
+        "id": "b",
+        "text": "Incorrecto: la soberanía reside en el pueblo español (1.2) y las Cortes lo representan (66.1); el partido expresa pluralismo (6)",
+        "isCorrect": true,
+        "reason": "Correcta: distingue 1.2, 66.1 y 6."
+      },
+      {
+        "id": "c",
+        "text": "Incorrecto solo porque debe decir Nación española",
+        "isCorrect": false,
+        "reason": "El problema no es terminológico, es de titularidad."
+      },
+      {
+        "id": "d",
+        "text": "Correcto si obtiene mayoría absoluta",
+        "isCorrect": false,
+        "reason": "La mayoría no transfiere soberanía al partido."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Caso CE 1-9",
+    "statement": "Una ley trata igual situaciones desiguales y el recurrente invoca solo igualdad formal. ¿Qué precepto refuerza igualdad material?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 1.1 y 9.2: igualdad como valor y promoción de igualdad real y efectiva",
+        "isCorrect": true,
+        "reason": "Correcta: 1.1 valor, 9.2 mandato a poderes públicos, 14 igualdad formal."
+      },
+      {
+        "id": "b",
+        "text": "Art. 3.3",
+        "isCorrect": false,
+        "reason": "Modalidades lingüísticas, no."
+      },
+      {
+        "id": "c",
+        "text": "Art. 10.2 únicamente",
+        "isCorrect": false,
+        "reason": "Interpretación de derechos, no mandato de igualdad material."
+      },
+      {
+        "id": "d",
+        "text": "Art. 2 solidaridad",
+        "isCorrect": false,
+        "reason": "Solidaridad territorial, no igualdad material general."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Caso CE 2-1",
+    "statement": "Una CCAA aprueba una ley declarando su derecho a la autodeterminación invocando el art. 2. ¿Valoración?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Válida, el art. 2 reconoce autodeterminación",
+        "isCorrect": false,
+        "reason": "Autodeterminación no aparece."
+      },
+      {
+        "id": "b",
+        "text": "Inválida: el art. 2 reconoce autonomía dentro de la unidad indisoluble; soberanía es del pueblo español (1.2)",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Válida si la aprueba su Parlamento por mayoría absoluta",
+        "isCorrect": false,
+        "reason": "Mayoría autonómica no crea soberanía."
+      },
+      {
+        "id": "d",
+        "text": "Inválida solo por falta de solidaridad",
+        "isCorrect": false,
+        "reason": "El vicio principal es unidad/soberanía."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Caso CE 2-9",
+    "statement": "El Estado crea un fondo para corregir desequilibrios territoriales. ¿Base más directa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 2 solidaridad y art. 138 equilibrio económico adecuado y justo",
+        "isCorrect": true,
+        "reason": "Correcta comparación 2-138."
+      },
+      {
+        "id": "b",
+        "text": "Art. 6 pluralismo",
+        "isCorrect": false,
+        "reason": "Partidos."
+      },
+      {
+        "id": "c",
+        "text": "Art. 7 intereses sociales",
+        "isCorrect": false,
+        "reason": "Sindicatos/empresarios."
+      },
+      {
+        "id": "d",
+        "text": "Art. 10.1 dignidad",
+        "isCorrect": false,
+        "reason": "Fundamento general, no específico territorial."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Caso CE 3-9",
+    "statement": "Una Administración autonómica exige conocer lengua cooficial para un puesto de atención al público, proporcionado. ¿Qué afirmación es correcta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La CE impone en el 3.1 deber de conocer todas las lenguas cooficiales en toda España",
+        "isCorrect": false,
+        "reason": "Solo castellano en 3.1."
+      },
+      {
+        "id": "b",
+        "text": "El deber constitucional expreso del 3.1 es conocer el castellano; exigencias de lengua cooficial pueden derivar de Estatuto/ley y deben respetar igualdad y proporcionalidad",
+        "isCorrect": true,
+        "reason": "Correcta matiz examen."
+      },
+      {
+        "id": "c",
+        "text": "Nunca puede exigirse lengua cooficial",
+        "isCorrect": false,
+        "reason": "La jurisprudencia admite requisitos lingüísticos proporcionados."
+      },
+      {
+        "id": "d",
+        "text": "Puede exigirse aunque impida usar castellano",
+        "isCorrect": false,
+        "reason": "Castellano sigue oficial, derecho a usarlo."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Caso CE 3-20",
+    "statement": "Un ciudadano publica un blog en una lengua no oficial. La Administración lo sanciona por no usar lengua oficial. ¿Qué ocurre?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Correcto por art. 3",
+        "isCorrect": false,
+        "reason": "Art.3 no impone uso exclusivo."
+      },
+      {
+        "id": "b",
+        "text": "Incorrecto: oficialidad no prohíbe otras lenguas; protege expresión art. 20",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Correcto si es en internet",
+        "isCorrect": false,
+        "reason": "Medio no cambia."
+      },
+      {
+        "id": "d",
+        "text": "Incorrecto solo si es lengua cooficial en otra CCAA",
+        "isCorrect": false,
+        "reason": "También lenguas no oficiales están amparadas en expresión."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Caso CE 6-22",
+    "statement": "Un partido no inscrito en el Registro de Partidos pretende presentarse a elecciones. ¿Régimen aplicable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LO 1/2002 de Asociaciones, basta acta fundacional",
+        "isCorrect": false,
+        "reason": "Partidos excluidos de LO 1/2002."
+      },
+      {
+        "id": "b",
+        "text": "LO 6/2002 de Partidos; la inscripción registral es requisito para adquirir personalidad y concurrir conforme a ley electoral",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Art. 34 fundaciones",
+        "isCorrect": false,
+        "reason": "No es fundación."
+      },
+      {
+        "id": "d",
+        "text": "No necesita ningún registro por art. 22",
+        "isCorrect": false,
+        "reason": "Partido tiene régimen específico art.6."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Caso CE 6-9",
+    "statement": "El Gobierno disuelve por decreto un partido por vulnerar la CE. ¿Valoración?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Válida por art. 9.1 sujeción a la CE",
+        "isCorrect": false,
+        "reason": "Sujeción no atribuye competencia al Gobierno."
+      },
+      {
+        "id": "b",
+        "text": "Inválida: disolución de partido es judicial conforme LO 6/2002, no gubernativa",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Válida si hay urgencia",
+        "isCorrect": false,
+        "reason": "Urgencia no altera competencia judicial."
+      },
+      {
+        "id": "d",
+        "text": "Válida si lo ratifica el Congreso",
+        "isCorrect": false,
+        "reason": "Congreso no sustituye al juez."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Caso CE 7-28",
+    "statement": "Un trabajador es despedido por afiliarse a un sindicato. ¿Precepto de derecho fundamental invocable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 7 únicamente",
+        "isCorrect": false,
+        "reason": "7 es institucional Título Preliminar."
+      },
+      {
+        "id": "b",
+        "text": "Art. 28.1 derecho a sindicarse libremente, con garantía reforzada del 53.2",
+        "isCorrect": true,
+        "reason": "Correcta: 28 está en Sección 1ª."
+      },
+      {
+        "id": "c",
+        "text": "Art. 6 partidos",
+        "isCorrect": false,
+        "reason": "No es partido."
+      },
+      {
+        "id": "d",
+        "text": "Art. 9.3 legalidad",
+        "isCorrect": false,
+        "reason": "Principio general, no derecho sindical."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Caso CE 7-22",
+    "statement": "Una asociación empresarial pretende regularse solo como asociación común y negar estructura democrática. ¿Qué dice el art. 7?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No exige democracia interna",
+        "isCorrect": false,
+        "reason": "Sí exige."
+      },
+      {
+        "id": "b",
+        "text": "Exige estructura interna y funcionamiento democráticos para sindicatos y asociaciones empresariales",
+        "isCorrect": true,
+        "reason": "Correcta literal."
+      },
+      {
+        "id": "c",
+        "text": "Solo exige democracia a sindicatos",
+        "isCorrect": false,
+        "reason": "Ambos."
+      },
+      {
+        "id": "d",
+        "text": "Solo si recibe subvenciones",
+        "isCorrect": false,
+        "reason": "No depende de subvención."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Caso CE 9-103",
+    "statement": "En un test ponen como principios del 9.3: eficacia, descentralización y coordinación. ¿Error?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hay error",
+        "isCorrect": false,
+        "reason": "Sí hay error de ubicación."
+      },
+      {
+        "id": "b",
+        "text": "Son principios de actuación administrativa del 103.1, no del 9.3",
+        "isCorrect": true,
+        "reason": "Correcta trampa clásica."
+      },
+      {
+        "id": "c",
+        "text": "Son del art. 1.1",
+        "isCorrect": false,
+        "reason": "Valores superiores son otros."
+      },
+      {
+        "id": "d",
+        "text": "Son del art. 10.1",
+        "isCorrect": false,
+        "reason": "Dignidad etc."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Caso CE 9-25",
+    "statement": "Una ley sancionadora nueva agrava sanción por hechos anteriores. ¿Qué garantía se vulnera principalmente?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Irretroactividad de disposiciones sancionadoras no favorables del 9.3 y legalidad sancionadora del 25.1",
+        "isCorrect": true,
+        "reason": "Correcta combinación 9.3-25.1."
+      },
+      {
+        "id": "b",
+        "text": "Publicidad de normas solamente",
+        "isCorrect": false,
+        "reason": "Publicación no cura retroactividad desfavorable."
+      },
+      {
+        "id": "c",
+        "text": "Pluralismo político",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Solidaridad del art. 2",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Caso CE 10-15",
+    "statement": "Un trato degradante se impugna invocando dignidad. ¿Vía más precisa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 10.1 como fundamento y art. 15 derecho a integridad física y moral, sin tratos inhumanos o degradantes",
+        "isCorrect": true,
+        "reason": "Correcta: 10 fundamenta, 15 concreta y es amparable."
+      },
+      {
+        "id": "b",
+        "text": "Solo art. 10.1 en amparo como derecho de Sección 1ª",
+        "isCorrect": false,
+        "reason": "10 no está en 15-29."
+      },
+      {
+        "id": "c",
+        "text": "Art. 3.3 patrimonio cultural",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Art. 9.2 participación",
+        "isCorrect": false,
+        "reason": "No es el núcleo."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Caso CE 10-96",
+    "statement": "España firma pero no ratifica un tratado de derechos humanos y un juez lo aplica como criterio del 10.2. ¿Correcto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, firma basta",
+        "isCorrect": false,
+        "reason": "Firma no equivale ratificación."
+      },
+      {
+        "id": "b",
+        "text": "No: el 10.2 exige tratados ratificados por España; el 96 exige válidamente celebrados y publicados para incorporarse",
+        "isCorrect": true,
+        "reason": "Correcta distinción 10.2-96."
+      },
+      {
+        "id": "c",
+        "text": "Sí, por DUDH",
+        "isCorrect": false,
+        "reason": "DUDH sí es criterio, ese tratado no ratificado no."
+      },
+      {
+        "id": "d",
+        "text": "No, porque tratados nunca interpretan derechos",
+        "isCorrect": false,
+        "reason": "Sí interpretan si ratificados."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Caso CE 1-2",
+    "statement": "Un Estatuto se define como expresión de la soberanía originaria de su nacionalidad. ¿Problema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ninguno, art. 2 reconoce soberanía de nacionalidades",
+        "isCorrect": false,
+        "reason": "Art.2 autonomía, no soberanía."
+      },
+      {
+        "id": "b",
+        "text": "Contradice 1.2 soberanía del pueblo español y 2 unidad indisoluble con autonomía",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Solo contradice art. 3",
+        "isCorrect": false,
+        "reason": "No lingüístico."
+      },
+      {
+        "id": "d",
+        "text": "Es válido si hay solidaridad",
+        "isCorrect": false,
+        "reason": "Solidaridad no salva soberanía separada."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Caso CE 6-7",
+    "statement": "Partido y sindicato adoptan estructura interna no democrática. ¿Qué artículos se vulneran en su formulación constitucional?",
+    "options": [
+      {
+        "id": "a",
+        "text": "6 para partido y 7 para sindicato, ambos exigen democracia interna",
+        "isCorrect": true,
+        "reason": "Correcta paralelismo 6-7."
+      },
+      {
+        "id": "b",
+        "text": "Solo 22 asociación",
+        "isCorrect": false,
+        "reason": "22 no contiene esa exigencia expresa."
+      },
+      {
+        "id": "c",
+        "text": "Solo 28 sindicación",
+        "isCorrect": false,
+        "reason": "28 reconoce derecho, exigencia institucional está en 7."
+      },
+      {
+        "id": "d",
+        "text": "Ninguno, autonomía interna absoluta",
+        "isCorrect": false,
+        "reason": "Hay límite constitucional."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Caso CE 9-1",
+    "statement": "Los poderes públicos alegan que el Estado social les permite actuar sin ley previa en materia restrictiva de derechos. ¿Respuesta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Correcto por art. 1.1",
+        "isCorrect": false,
+        "reason": "Social no elimina Derecho."
+      },
+      {
+        "id": "b",
+        "text": "Incorrecto: Estado de Derecho, legalidad 9.3 y sujeción 9.1 limitan actuación",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Correcto si persigue igualdad real 9.2",
+        "isCorrect": false,
+        "reason": "9.2 no habilita a vulnerar legalidad."
+      },
+      {
+        "id": "d",
+        "text": "Correcto solo para Gobierno",
+        "isCorrect": false,
+        "reason": "Ningún poder está exento."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Caso CE 3-2",
+    "statement": "Una CCAA declara oficial una lengua en otra CCAA mediante su Estatuto. ¿Valoración?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Válida por autonomía art. 2",
+        "isCorrect": false,
+        "reason": "Autonomía no extraterritorial así."
+      },
+      {
+        "id": "b",
+        "text": "Inválida: oficialidad del 3.2 es en la respectiva CCAA según su Estatuto",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Válida si hay solidaridad",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Válida por pluralismo",
+        "isCorrect": false,
+        "reason": "Pluralismo político, no lingüístico territorial."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Caso CE 10-9",
+    "statement": "Una norma restrictiva se interpreta ignorando un tratado ratificado de derechos humanos. ¿Qué precepto se incumple como criterio interpretativo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 10.2",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "b",
+        "text": "Art. 9.3 jerarquía únicamente",
+        "isCorrect": false,
+        "reason": "Jerarquía no sustituye interpretación conforme."
+      },
+      {
+        "id": "c",
+        "text": "Art. 1.3 Monarquía",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Art. 7",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Caso CE 6-23",
+    "statement": "Un ciudadano quiere participar directamente en asuntos públicos sin partido. ¿Precepto clave?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 23.1 participar directamente o por medio de representantes",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "b",
+        "text": "Art. 6 obliga a afiliarse",
+        "isCorrect": false,
+        "reason": "6 no impone afiliación."
+      },
+      {
+        "id": "c",
+        "text": "Art. 7 sindicato",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Art. 2 autonomía",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Caso CE 7-37",
+    "statement": "Un sindicato negocia convenio colectivo. ¿Conexión constitucional más precisa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art. 7 lo reconoce institucionalmente y art. 37.1 garantiza negociación colectiva laboral entre representantes de trabajadores y empresarios",
+        "isCorrect": true,
+        "reason": "Correcta comparación 7-37."
+      },
+      {
+        "id": "b",
+        "text": "Art. 6 voluntad popular",
+        "isCorrect": false,
+        "reason": "Partidos."
+      },
+      {
+        "id": "c",
+        "text": "Art. 22 asociación únicamente",
+        "isCorrect": false,
+        "reason": "Régimen sindical específico."
+      },
+      {
+        "id": "d",
+        "text": "Art. 10.2 tratados",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Caso CE 9-106",
+    "statement": "La Administración actúa arbitrariamente y sin control. ¿Preceptos conectados?",
+    "options": [
+      {
+        "id": "a",
+        "text": "9.3 interdicción de arbitrariedad y 106.1 control judicial de potestad reglamentaria y legalidad administrativa",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "b",
+        "text": "1.3 y 3.2",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "c",
+        "text": "6 y 7",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "10.2 y 2",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Caso CE 1-14-9",
+    "statement": "Una medida de acción positiva busca corregir desigualdad real de un colectivo. ¿Fundamento constitucional discutido?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1.1 igualdad, 9.2 igualdad real y efectiva y 14 igualdad formal deben armonizarse",
+        "isCorrect": true,
+        "reason": "Correcta: no toda diferencia es discriminación si justificada."
+      },
+      {
+        "id": "b",
+        "text": "Solo 14 prohíbe toda diferencia siempre",
+        "isCorrect": false,
+        "reason": "14 no impone ceguera absoluta."
+      },
+      {
+        "id": "c",
+        "text": "Art. 3 oficialidad",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Art. 6 pluralismo",
+        "isCorrect": false,
+        "reason": "No principal."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Caso CE 2-145",
+    "statement": "Dos CCAA pactan federarse entre sí invocando autonomía. ¿Qué dice la CE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Permitido por art. 2",
+        "isCorrect": false,
+        "reason": "Art.2 no lo permite."
+      },
+      {
+        "id": "b",
+        "text": "Prohibida la federación de Comunidades Autónomas por art. 145.1",
+        "isCorrect": true,
+        "reason": "Correcta comparación territorial."
+      },
+      {
+        "id": "c",
+        "text": "Permitido si hay solidaridad",
+        "isCorrect": false,
+        "reason": "Solidaridad no habilita federación."
+      },
+      {
+        "id": "d",
+        "text": "Permitido por 9.2",
+        "isCorrect": false,
+        "reason": "Participación no."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Caso CE 3-46",
+    "statement": "Se protege una modalidad lingüística no oficial como patrimonio. ¿Base?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3.3 especial respeto y protección como patrimonio cultural, en conexión con 46 patrimonio cultural",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "b",
+        "text": "Solo 46, el 3 exige oficialidad",
+        "isCorrect": false,
+        "reason": "3.3 incluye modalidades, no solo oficiales."
+      },
+      {
+        "id": "c",
+        "text": "6 pluralismo político",
+        "isCorrect": false,
+        "reason": "Pluralismo político distinto."
+      },
+      {
+        "id": "d",
+        "text": "10.1 libre desarrollo únicamente",
+        "isCorrect": false,
+        "reason": "Fundamento general insuficiente."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Caso CE 6-22-28",
+    "statement": "Se confunden en un examen partido, asociación y sindicato. ¿Correspondencia correcta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Partido 6/LO6/2002, asociación 22/LO1/2002, sindicato 7 y 28/LO11/1985",
+        "isCorrect": true,
+        "reason": "Correcta mapa completo."
+      },
+      {
+        "id": "b",
+        "text": "Todos LO1/2002",
+        "isCorrect": false,
+        "reason": "Exclusiones régimen específico."
+      },
+      {
+        "id": "c",
+        "text": "Partido 22, sindicato 6, asociación 28",
+        "isCorrect": false,
+        "reason": "Invertido."
+      },
+      {
+        "id": "d",
+        "text": "Todos art.34",
+        "isCorrect": false,
+        "reason": "Fundaciones."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Caso CE 9-53",
+    "statement": "Un ciudadano exige directamente una prestación del Capítulo III sin ley de desarrollo invocando 9.2. ¿Respuesta matizada?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Siempre exigible como derecho Sección 1ª",
+        "isCorrect": false,
+        "reason": "No es Sección 1ª."
+      },
+      {
+        "id": "b",
+        "text": "9.2 orienta a poderes públicos y principios Capítulo III informan legislación/práctica según 53.3; exigibilidad depende de ley que los desarrolle",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Nunca tienen valor jurídico",
+        "isCorrect": false,
+        "reason": "Sí tienen valor informador."
+      },
+      {
+        "id": "d",
+        "text": "Solo exigible ante Rey",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Caso CE 10-18",
+    "statement": "Se invoca libre desarrollo de la personalidad para justificar intromisión en intimidad ajena. ¿Límite en propio 10.1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hay límite",
+        "isCorrect": false,
+        "reason": "Sí hay límite literal."
+      },
+      {
+        "id": "b",
+        "text": "Respeto a la ley y a los derechos de los demás, además intimidad art. 18",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Solo solidaridad",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Solo pluralismo",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Caso CE 1-68",
+    "statement": "Se afirma que pluralismo político exige escaños exactamente proporcionales a votos nacionales. ¿Error?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No hay error",
+        "isCorrect": false,
+        "reason": "Sí hay matiz."
+      },
+      {
+        "id": "b",
+        "text": "1.1 y 6 no imponen proporcionalidad pura; 68.3 exige representación proporcional por circunscripción provincial con correcciones legales",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Error porque sistema es mayoritario puro",
+        "isCorrect": false,
+        "reason": "Congreso es proporcional, no mayoritario puro."
+      },
+      {
+        "id": "d",
+        "text": "Pluralismo prohíbe partidos",
+        "isCorrect": false,
+        "reason": "Contrario art.6."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Caso CE 2-137",
+    "statement": "Se dice que autonomía del art.2 solo afecta a CCAA y no a municipios/provincias. ¿Comparación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Correcto, 137 solo CCAA",
+        "isCorrect": false,
+        "reason": "Incompleto."
+      },
+      {
+        "id": "b",
+        "text": "137 organiza Estado en municipios, provincias y CCAA, todas con autonomía para gestión de sus intereses, aunque distinta naturaleza",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "c",
+        "text": "Municipios tienen soberanía",
+        "isCorrect": false,
+        "reason": "Autonomía no soberanía."
+      },
+      {
+        "id": "d",
+        "text": "Provincias son nacionalidades",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "topic": "Caso CE 9-24",
+    "statement": "Un reglamento sancionador no publicado se aplica a un ciudadano. ¿Principios vulnerados?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Publicidad de las normas y seguridad jurídica del 9.3, además legalidad",
+        "isCorrect": true,
+        "reason": "Correcta."
+      },
+      {
+        "id": "b",
+        "text": "Pluralismo y solidaridad",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "c",
+        "text": "Dignidad únicamente",
+        "isCorrect": false,
+        "reason": "No principal."
+      },
+      {
+        "id": "d",
+        "text": "Oficialidad lingüística",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "topic": "Caso CE 7-6-22",
+    "statement": "Una organización de empresarios se disuelve por la Administración sin juez alegando que es asociación. ¿Qué cautela?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Correcto siempre",
+        "isCorrect": false,
+        "reason": "No siempre."
+      },
+      {
+        "id": "b",
+        "text": "Debe atenderse a su régimen específico y garantías; en asociaciones art.22.4 disolución solo judicial motivada, principio que refuerza control judicial",
+        "isCorrect": true,
+        "reason": "Correcta conexión 7-22."
+      },
+      {
+        "id": "c",
+        "text": "Correcto si es empresarial",
+        "isCorrect": false,
+        "reason": "Ser empresarial no elimina garantías."
+      },
+      {
+        "id": "d",
+        "text": "Solo importa art.3",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "topic": "Caso CE 10-14",
+    "statement": "Un extranjero invoca dignidad e igualdad. ¿Matiz correcto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "10.1 habla de persona; derechos de extranjeros se regulan por Título I y art.13, igualdad 14 se formula para españoles con interpretación conforme 10.2",
+        "isCorrect": true,
+        "reason": "Correcta matiz persona/ciudadano/español."
+      },
+      {
+        "id": "b",
+        "text": "Ningún derecho le ampara",
+        "isCorrect": false,
+        "reason": "Sí hay derechos inherentes."
+      },
+      {
+        "id": "c",
+        "text": "Todos los derechos políticos del 23 sin límite",
+        "isCorrect": false,
+        "reason": "23 tiene límites y 13.2 reciprocidad municipal/europea."
+      },
+      {
+        "id": "d",
+        "text": "Solo art.2",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "topic": "Caso CE 1-9-10",
+    "statement": "Una ley limita un derecho por orden público sin justificación. ¿Marco de control?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Valores 1.1, sujeción y legalidad 9, dignidad y derechos inviolables 10.1 como fundamento, junto al derecho concreto afectado",
+        "isCorrect": true,
+        "reason": "Correcta integración Título Preliminar y 10."
+      },
+      {
+        "id": "b",
+        "text": "Solo Monarquía parlamentaria 1.3",
+        "isCorrect": false,
+        "reason": "Forma política no basta."
+      },
+      {
+        "id": "c",
+        "text": "Solo solidaridad art.2",
+        "isCorrect": false,
+        "reason": "No."
+      },
+      {
+        "id": "d",
+        "text": "Solo oficialidad art.3",
+        "isCorrect": false,
+        "reason": "No."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "topic": "Caso CE final",
+    "statement": "¿Cuál opción resume sin error el bloque 1,2,3,6,7,9,10?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Soberanía del pueblo, unidad con autonomía, castellano oficial con lenguas cooficiales territoriales, partidos y agentes sociales democráticos, sujeción y principios del 9, dignidad e interpretación internacional del 10",
+        "isCorrect": true,
+        "reason": "Correcta síntesis."
+      },
+      {
+        "id": "b",
+        "text": "Soberanía de nacionalidades, federalismo, deber de conocer todas lenguas oficiales, partidos órganos del Estado, sindicatos sin democracia interna, retroactividad desfavorable permitida",
+        "isCorrect": false,
+        "reason": "Acumula trampas."
+      },
+      {
+        "id": "c",
+        "text": "Pluralismo sin partidos, autonomía sin unidad, oficialidad estatal de todas lenguas, igualdad solo formal",
+        "isCorrect": false,
+        "reason": "Contradice textos."
+      },
+      {
+        "id": "d",
+        "text": "Dignidad como derecho de Sección 1ª y tratados no ratificados incorporados por 96",
+        "isCorrect": false,
+        "reason": "Errores 10 y 96."
+      }
+    ]
+  }
+]
