@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "topic": "Artículo 2 CE - Literalidad completa",
+    "statement": "Según el artículo 2 CE, la Constitución se fundamenta en:",
+    "options": [
+      { "id": "a", "text": "La indisoluble unidad de la Nación española", "isCorrect": true, "reason": "Correcta. Es la literalidad inicial del artículo 2 CE: 'La Constitución se fundamenta en la indisoluble unidad de la Nación española...'." },
+      { "id": "b", "text": "La indivisible unidad de la Nación española", "isCorrect": false, "reason": "Trampa de adjetivo. La unidad es indisoluble; indivisible califica a la patria común. No intercambiar." },
+      { "id": "c", "text": "La indisoluble unidad del pueblo español", "isCorrect": false, "reason": "El pueblo español es el titular de la soberanía en el 1.2. En el artículo 2 se habla de Nación española." },
+      { "id": "d", "text": "La unidad indisoluble del Estado español", "isCorrect": false, "reason": "Altera orden y sujeto. Literal: indisoluble unidad de la Nación española." }
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Artículo 2 CE - Patria común",
+    "statement": "Complete literalmente el artículo 2 CE: '...patria común e ___ de todos los españoles...'",
+    "options": [
+      { "id": "a", "text": "indisoluble", "isCorrect": false, "reason": "Indisoluble califica a la unidad de la Nación. La patria es indivisible." },
+      { "id": "b", "text": "indivisible", "isCorrect": true, "reason": "Correcta. Literal: 'patria común e indivisible de todos los españoles'." },
+      { "id": "c", "text": "inseparable", "isCorrect": false, "reason": "Sinónimo plausible, pero no es la palabra constitucional." },
+      { "id": "d", "text": "única", "isCorrect": false, "reason": "No aparece en el artículo 2 CE." }
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Artículo 2 CE - Verbos",
+    "statement": "Respecto al derecho a la autonomía, el artículo 2 CE dice que la Constitución:",
+    "options": [
+      { "id": "a", "text": "Propugna el derecho a la autonomía", "isCorrect": false, "reason": "Propugna es el verbo del artículo 1.1 para los valores superiores." },
+      { "id": "b", "text": "Reconoce y garantiza el derecho a la autonomía", "isCorrect": true, "reason": "Correcta. Literalidad del artículo 2: 'reconoce y garantiza el derecho a la autonomía...'." },
+      { "id": "c", "text": "Garantiza y promueve el derecho a la autonomía", "isCorrect": false, "reason": "Promover es verbo típico del 9.2. Aquí es reconoce y garantiza." },
+      { "id": "d", "text": "Establece y regula el derecho a la autonomía", "isCorrect": false, "reason": "La regulación detallada está en el Título VIII, no en el verbo del artículo 2." }
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Artículo 2 CE - Titulares de la autonomía",
+    "statement": "El derecho a la autonomía reconocido en el artículo 2 CE corresponde a:",
+    "options": [
+      { "id": "a", "text": "Las Comunidades Autónomas y las provincias", "isCorrect": false, "reason": "Comunidades Autónomas es el resultado institucional del Título VIII. El artículo 2 habla de nacionalidades y regiones." },
+      { "id": "b", "text": "Las nacionalidades y regiones que integran la Nación española", "isCorrect": true, "reason": "Correcta. Literal: 'derecho a la autonomía de las nacionalidades y regiones que la integran'." },
+      { "id": "c", "text": "Las nacionalidades históricas y las regiones", "isCorrect": false, "reason": "Históricas es una expresión doctrinal y de la Disposición Transitoria Segunda, no del artículo 2." },
+      { "id": "d", "text": "Los territorios forales y las regiones", "isCorrect": false, "reason": "Los derechos históricos forales se amparan en la Disposición Adicional Primera, no en el artículo 2." }
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Artículo 2 CE - Solidaridad",
+    "statement": "Al final del artículo 2 CE se reconoce y garantiza también:",
+    "options": [
+      { "id": "a", "text": "La igualdad entre todas ellas", "isCorrect": false, "reason": "Igualdad es valor del 1.1 y derecho del 14. Al final del artículo 2 va solidaridad." },
+      { "id": "b", "text": "La solidaridad entre todas ellas", "isCorrect": true, "reason": "Correcta. Literal: '...y la solidaridad entre todas ellas', referido a nacionalidades y regiones." },
+      { "id": "c", "text": "La cooperación entre todas ellas", "isCorrect": false, "reason": "Cooperación es principio de actuación administrativa, por ejemplo en la Ley 40/2015. No es la palabra del artículo 2." },
+      { "id": "d", "text": "La unidad entre todas ellas", "isCorrect": false, "reason": "La unidad ya se proclama al principio referida a la Nación, no al final entre nacionalidades y regiones." }
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Artículo 2 vs 1.1 CE - Solidaridad",
+    "statement": "La solidaridad, en la Constitución Española:",
+    "options": [
+      { "id": "a", "text": "Es un valor superior del ordenamiento jurídico, artículo 1.1", "isCorrect": false, "reason": "Trampa clásica. Los valores del 1.1 son libertad, justicia, igualdad y pluralismo político. Solidaridad no está ahí." },
+      { "id": "b", "text": "Se garantiza entre nacionalidades y regiones en el artículo 2", "isCorrect": true, "reason": "Correcta. La solidaridad del artículo 2 es territorial, entre nacionalidades y regiones." },
+      { "id": "c", "text": "Es un principio garantizado en el artículo 9.3", "isCorrect": false, "reason": "El 9.3 garantiza legalidad, jerarquía normativa, publicidad, irretroactividad, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad." },
+      { "id": "d", "text": "Es fundamento del orden político en el artículo 10.1", "isCorrect": false, "reason": "El 10.1 habla de dignidad, derechos inviolables y libre desarrollo de la personalidad." }
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Artículo 2 vs 1.2 CE - Nación y pueblo",
+    "statement": "Señale la afirmación correcta:",
+    "options": [
+      { "id": "a", "text": "La soberanía nacional reside en la Nación española, artículo 2", "isCorrect": false, "reason": "Mezcla 1.2 y 2. La soberanía reside en el pueblo español, 1.2." },
+      { "id": "b", "text": "La indisoluble unidad se predica del pueblo español, artículo 1.2", "isCorrect": false, "reason": "La indisoluble unidad se predica de la Nación española, artículo 2." },
+      { "id": "c", "text": "La soberanía nacional reside en el pueblo español, artículo 1.2, y la indisoluble unidad es de la Nación española, artículo 2", "isCorrect": true, "reason": "Correcta. Distingue pueblo en el 1.2 y Nación en el 2, que es la trampa principal entre ambos artículos." },
+      { "id": "d", "text": "La patria común e indivisible es el pueblo español, artículo 1.2", "isCorrect": false, "reason": "Patria común e indivisible de todos los españoles es expresión del artículo 2." }
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Artículo 2 CE - Ubicación sistemática",
+    "statement": "El artículo 2 CE se encuentra en:",
+    "options": [
+      { "id": "a", "text": "El Título VIII, De la organización territorial del Estado", "isCorrect": false, "reason": "El Título VIII desarrolla la organización territorial, artículos 137 a 158, pero el artículo 2 está en el Título Preliminar." },
+      { "id": "b", "text": "El Título Preliminar", "isCorrect": true, "reason": "Correcta. Título Preliminar, artículos 1 a 9 CE." },
+      { "id": "c", "text": "El Título I, De los derechos y deberes fundamentales", "isCorrect": false, "reason": "El Título I empieza en el artículo 10 CE." },
+      { "id": "d", "text": "La Disposición Adicional Primera", "isCorrect": false, "reason": "La DA 1ª ampara los derechos históricos de los territorios forales, no es el artículo 2." }
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Artículo 2 vs 137 CE",
+    "statement": "¿Qué precepto dice que el Estado se organiza territorialmente en municipios, provincias y Comunidades Autónomas?",
+    "options": [
+      { "id": "a", "text": "El artículo 2 CE", "isCorrect": false, "reason": "El artículo 2 proclama unidad, autonomía de nacionalidades y regiones y solidaridad. No enumera municipios, provincias y CCAA." },
+      { "id": "b", "text": "El artículo 137 CE", "isCorrect": true, "reason": "Correcta. El 137, ya en el Título VIII, dice que el Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan." },
+      { "id": "c", "text": "El artículo 1.3 CE", "isCorrect": false, "reason": "El 1.3 es la forma política: Monarquía parlamentaria." },
+      { "id": "d", "text": "El artículo 140 CE", "isCorrect": false, "reason": "El 140 garantiza la autonomía de los municipios, pero no contiene la enumeración completa del 137." }
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Artículo 2 vs 138 CE - Solidaridad",
+    "statement": "El principio de solidaridad en materia territorial se desarrolla, entre otros, en:",
+    "options": [
+      { "id": "a", "text": "El artículo 138.1 CE, que vela por un equilibrio económico adecuado y justo entre las diversas partes del territorio español", "isCorrect": true, "reason": "Correcta. El 138.1 desarrolla la solidaridad del artículo 2 en clave de equilibrio económico territorial." },
+      { "id": "b", "text": "El artículo 14 CE, igualdad ante la ley", "isCorrect": false, "reason": "El 14 es igualdad de los españoles ante la ley, no solidaridad territorial." },
+      { "id": "c", "text": "El artículo 9.3 CE, seguridad jurídica", "isCorrect": false, "reason": "El 9.3 no regula solidaridad territorial." },
+      { "id": "d", "text": "El artículo 56.1 CE, Rey como símbolo de unidad", "isCorrect": false, "reason": "El 56.1 habla de unidad y permanencia del Estado, no del equilibrio económico del 138." }
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Artículo 2 vs 138.2 CE",
+    "statement": "Que las diferencias entre Estatutos de Autonomía no podrán implicar privilegios económicos o sociales se establece en:",
+    "options": [
+      { "id": "a", "text": "El artículo 2 CE", "isCorrect": false, "reason": "El artículo 2 garantiza solidaridad, pero la prohibición de privilegios está en el 138.2." },
+      { "id": "b", "text": "El artículo 138.2 CE", "isCorrect": true, "reason": "Correcta. Literal del 138.2 CE." },
+      { "id": "c", "text": "El artículo 139.1 CE", "isCorrect": false, "reason": "El 139.1 dice que todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio." },
+      { "id": "d", "text": "El artículo 1.1 CE", "isCorrect": false, "reason": "El 1.1 proclama valores superiores, no regula Estatutos." }
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Artículo 2 CE - Nacionalidades",
+    "statement": "En el artículo 2 CE, el término nacionalidades:",
+    "options": [
+      { "id": "a", "text": "Equivale a Naciones soberanas con derecho a la autodeterminación", "isCorrect": false, "reason": "Falso. La CE proclama la indisoluble unidad de la Nación española y reconoce autonomía, no soberanía separada ni autodeterminación." },
+      { "id": "b", "text": "Designa, junto a las regiones, a las entidades cuyo derecho a la autonomía se reconoce y garantiza dentro de la unidad de la Nación española", "isCorrect": true, "reason": "Correcta. Esa es la lectura literal y sistemática del artículo 2." },
+      { "id": "c", "text": "Es sinónimo de Comunidades Autónomas en el propio artículo 2", "isCorrect": false, "reason": "El artículo 2 no usa la expresión Comunidades Autónomas. Esa aparece en el Título VIII." },
+      { "id": "d", "text": "Se refiere a la nacionalidad española regulada en el artículo 11 CE", "isCorrect": false, "reason": "Nacionalidad en el artículo 11 es la condición jurídica de español. Nacionalidades en el artículo 2 es concepto territorial." }
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Artículo 2 vs 11 CE - Nacionalidad",
+    "statement": "La nacionalidad española como condición de los españoles se regula en:",
+    "options": [
+      { "id": "a", "text": "El artículo 2 CE", "isCorrect": false, "reason": "El artículo 2 habla de nacionalidades en plural, en sentido territorial. No regula adquisición de nacionalidad española." },
+      { "id": "b", "text": "El artículo 11 CE", "isCorrect": true, "reason": "Correcta. El artículo 11 regula la nacionalidad española, su adquisición, conservación y pérdida." },
+      { "id": "c", "text": "El artículo 1.2 CE", "isCorrect": false, "reason": "El 1.2 habla de soberanía nacional, no de nacionalidad como estatuto personal." },
+      { "id": "d", "text": "El artículo 3 CE", "isCorrect": false, "reason": "El artículo 3 regula las lenguas: castellano oficial y demás lenguas españolas." }
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Artículo 2 CE - Estructura",
+    "statement": "El artículo 2 CE contiene, en un solo precepto:",
+    "options": [
+      { "id": "a", "text": "Solo el principio de unidad", "isCorrect": false, "reason": "Incompleto. También autonomía y solidaridad." },
+      { "id": "b", "text": "Unidad, autonomía y solidaridad", "isCorrect": true, "reason": "Correcta. Son los tres pilares del artículo 2: indisoluble unidad, derecho a la autonomía y solidaridad." },
+      { "id": "c", "text": "Unidad, soberanía y Monarquía parlamentaria", "isCorrect": false, "reason": "Soberanía es 1.2 y Monarquía parlamentaria es 1.3." },
+      { "id": "d", "text": "Autonomía, igualdad y pluralismo político", "isCorrect": false, "reason": "Igualdad y pluralismo político son valores del 1.1." }
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Artículo 2 vs Disposición Adicional Primera",
+    "statement": "El amparo y respeto de los derechos históricos de los territorios forales se encuentra en:",
+    "options": [
+      { "id": "a", "text": "El artículo 2 CE", "isCorrect": false, "reason": "El artículo 2 reconoce autonomía de nacionalidades y regiones, pero no menciona derechos históricos forales." },
+      { "id": "b", "text": "La Disposición Adicional Primera CE", "isCorrect": true, "reason": "Correcta. La DA 1ª ampara y respeta los derechos históricos de los territorios forales." },
+      { "id": "c", "text": "El artículo 143 CE", "isCorrect": false, "reason": "El 143 regula el acceso a la autonomía por la vía general." },
+      { "id": "d", "text": "El artículo 151 CE", "isCorrect": false, "reason": "El 151 regula la vía especial de acceso a la autonomía." }
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Artículo 2 vs 143 y 151 CE",
+    "statement": "Las vías de acceso a la autonomía se regulan principalmente en:",
+    "options": [
+      { "id": "a", "text": "El artículo 2 CE", "isCorrect": false, "reason": "El artículo 2 reconoce el derecho, pero no regula el procedimiento de acceso." },
+      { "id": "b", "text": "Los artículos 143 y 151 CE", "isCorrect": true, "reason": "Correcta. 143 vía general y 151 vía especial, dentro del Título VIII." },
+      { "id": "c", "text": "Los artículos 1.2 y 1.3 CE", "isCorrect": false, "reason": "Esos regulan soberanía y forma política." },
+      { "id": "d", "text": "El artículo 9.2 CE", "isCorrect": false, "reason": "El 9.2 es mandato de igualdad real y efectiva, no vía autonómica." }
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Artículo 2 CE - Todos los españoles",
+    "statement": "Complete literalmente: '...patria común e indivisible de ___'",
+    "options": [
+      { "id": "a", "text": "todos los ciudadanos", "isCorrect": false, "reason": "Ciudadanos es expresión del artículo 23 CE. Aquí dice todos los españoles." },
+      { "id": "b", "text": "todos los españoles", "isCorrect": true, "reason": "Correcta. Literalidad del artículo 2 CE." },
+      { "id": "c", "text": "todo el pueblo español", "isCorrect": false, "reason": "Pueblo español es expresión del 1.2. Aquí es todos los españoles." },
+      { "id": "d", "text": "todas las nacionalidades y regiones", "isCorrect": false, "reason": "Nacionalidades y regiones aparecen después, referidas a la autonomía." }
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Artículo 2 CE vs Ley 40/2015",
+    "statement": "Si en un examen TAI una pregunta sobre el artículo 2 menciona los principios de actuación de las Administraciones Públicas, lo más probable es que se refiera a:",
+    "options": [
+      { "id": "a", "text": "El artículo 2 CE", "isCorrect": false, "reason": "El artículo 2 CE es unidad, autonomía y solidaridad territorial. No regula principios de actuación administrativa." },
+      { "id": "b", "text": "El artículo 3 de la Ley 40/2015", "isCorrect": true, "reason": "Correcta como identificación de la trampa. Los principios generales de actuación están en el artículo 3 de la Ley 40/2015, no en el artículo 2 CE." },
+      { "id": "c", "text": "El artículo 2 de la Ley 39/2015, ámbito subjetivo de aplicación", "isCorrect": false, "reason": "El artículo 2 de la Ley 39/2015 regula ámbito subjetivo, no principios de actuación. Es otro distractor por número." },
+      { "id": "d", "text": "El artículo 103.1 CE únicamente, sin ley de desarrollo", "isCorrect": false, "reason": "El 103.1 sí contiene principios constitucionales de la Administración, pero la pregunta tipo TAI por número suele buscar la Ley 40/2015." }
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Artículo 2 CE - Pregunta en negativo",
+    "statement": "¿Cuál de las siguientes expresiones NO aparece en el artículo 2 CE?",
+    "options": [
+      { "id": "a", "text": "Indisoluble unidad", "isCorrect": false, "reason": "Sí aparece: indisoluble unidad de la Nación española." },
+      { "id": "b", "text": "Patria común e indivisible", "isCorrect": false, "reason": "Sí aparece literalmente." },
+      { "id": "c", "text": "Comunidades Autónomas", "isCorrect": true, "reason": "Correcta en negativo. El artículo 2 dice nacionalidades y regiones. Comunidades Autónomas aparece en el Título VIII." },
+      { "id": "d", "text": "Solidaridad entre todas ellas", "isCorrect": false, "reason": "Sí aparece al final del artículo 2." }
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Artículo 2 CE - Pregunta integrada tribunal",
+    "statement": "Señale la afirmación correcta sobre el artículo 2 CE:",
+    "options": [
+      { "id": "a", "text": "Reconoce y garantiza el derecho a la autonomía de las Comunidades Autónomas y la solidaridad entre todas ellas", "isCorrect": false, "reason": "Casi correcta, pero cambia nacionalidades y regiones por Comunidades Autónomas. En literalidad TAI, es falsa." },
+      { "id": "b", "text": "Se fundamenta en la indivisible unidad de la Nación española, patria común e indisoluble de todos los españoles", "isCorrect": false, "reason": "Intercambia indisoluble e indivisible. Unidad indisoluble, patria indivisible." },
+      { "id": "c", "text": "Se fundamenta en la indisoluble unidad de la Nación española y reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran y la solidaridad entre todas ellas", "isCorrect": true, "reason": "Correcta. Resume fielmente los tres elementos del artículo 2 sin alterar sujetos ni adjetivos." },
+      { "id": "d", "text": "Propugna la unidad, la autonomía y la solidaridad como valores superiores del ordenamiento jurídico", "isCorrect": false, "reason": "Propugna y valores superiores son del 1.1. Unidad, autonomía y solidaridad son del artículo 2, pero no como valores superiores." }
+    ]
+  }
+]
